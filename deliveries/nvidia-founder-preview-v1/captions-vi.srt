@@ -1,0 +1,19 @@
+1
+00:00:00,250 --> 00:00:03,151
+Bạn có 40.000 đô và hai người bạn.
+
+2
+00:00:03,601 --> 00:00:08,785
+Theo Fortune, NVIDIA bắt đầu với ba nhà sáng lập và số tiền ấy trong ngân hàng.
+
+3
+00:00:09,235 --> 00:00:11,134
+Bạn được trao cùng mức ngân sách khởi đầu.
+
+4
+00:00:11,584 --> 00:00:14,720
+Nhưng làm ra con chip mới chỉ là vấn đề đầu tiên.
+
+5
+00:00:15,170 --> 00:00:17,431
+Bạn sẽ sửa tiếp, hay bắt đầu lại?

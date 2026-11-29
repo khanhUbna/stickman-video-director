@@ -1,0 +1,32 @@
+{
+  "provider": "Local Kokoro ONNX",
+  "voice": "am_michael",
+  "paid_api_calls": 0,
+  "cues": [
+    {
+      "start": 0.25,
+      "end": 3.1513333333333335,
+      "text": "You have forty thousand dollars and two friends."
+    },
+    {
+      "start": 3.6013333333333337,
+      "end": 8.785333333333334,
+      "text": "NVIDIA began with three founders and that much in the bank, according to Fortune."
+    },
+    {
+      "start": 9.235333333333333,
+      "end": 11.134,
+      "text": "You get the same starting budget."
+    },
+    {
+      "start": 11.584,
+      "end": 14.719999999999999,
+      "text": "But building the chip is only your first problem."
+    },
+    {
+      "start": 15.169999999999998,
+      "end": 17.43133333333333,
+      "text": "Would you fix it, or start again?"
+    }
+  ]
+}

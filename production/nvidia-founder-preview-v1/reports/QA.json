@@ -1,0 +1,19 @@
+{
+  "duration": 20,
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": 30,
+  "frames": 600,
+  "full_decode_passed": true,
+  "articulated_poses_checked": 1800,
+  "arm_length_error_max": 2.1316282072803006e-13,
+  "voice": "Kokoro am_michael local generic demo",
+  "paid_api_calls": 0,
+  "creator_approved_static_board": true,
+  "creator_approved_motion": false,
+  "review": "Encoded sample frames, full decode and fixed-length arm checks. Not independent full-speed human viewing or an assertion of perfect natural motion.",
+  "sha256": "de2ca1b6d45093d8dc68c8868f8896265ff0f63a278d037edfad69ae0c88f9b3",
+  "bytes": 791761
+}

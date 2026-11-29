@@ -1,0 +1,19 @@
+1
+00:00:00,250 --> 00:00:03,151
+You have forty thousand dollars and two friends.
+
+2
+00:00:03,601 --> 00:00:08,785
+NVIDIA began with three founders and that much in the bank, according to Fortune.
+
+3
+00:00:09,235 --> 00:00:11,134
+You get the same starting budget.
+
+4
+00:00:11,584 --> 00:00:14,720
+But building the chip is only your first problem.
+
+5
+00:00:15,170 --> 00:00:17,431
+Would you fix it, or start again?
