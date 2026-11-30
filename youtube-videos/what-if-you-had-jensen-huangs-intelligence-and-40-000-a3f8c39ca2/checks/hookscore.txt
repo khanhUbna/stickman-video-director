@@ -1,5 +1,4 @@
-
-  You copy the budget. You match the intelligence. You still don't get NVIDIA. What did you forget to copy? Start in nineteen ninety-three, before anyone can show you how this story ends.
+You copy the budget. You match the intelligence. You still don't get NVIDIA. What did you forget to copy? Start in nineteen ninety-three, before anyone can show you how this story ends.
   ------------------------------------------------------------------------
     SPECIFICITY  100  ####################
     ADDRESS      100  ####################
@@ -55,4 +54,3 @@
     weakest      BREVITY - 9 to 24 words. Read it out loud and stop where you run out of breath
 
   winner: You copy the budget. You match the intelligence. You still don't get NVIDIA. What did you forget to copy? Start in nineteen ninety-three, before anyone can show you how this story ends.  (60, WORKABLE)
-

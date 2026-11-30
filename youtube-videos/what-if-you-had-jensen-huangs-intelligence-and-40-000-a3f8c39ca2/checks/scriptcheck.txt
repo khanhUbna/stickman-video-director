@@ -1,5 +1,3 @@
-
-  /workspace/stickman-video-director/youtube-videos/what-if-you-had-jensen-huangs-intelligence-and-40-000-a3f8c39ca2/script/script.json: 626 words, 12 paragraphs, 1 errors, 0 warnings
+/workspace/stickman-video-director/youtube-videos/what-if-you-had-jensen-huangs-intelligence-and-40-000-a3f8c39ca2/script/script.json: 626 words, 12 paragraphs, 1 errors, 0 warnings
 
     x  opening scores 49 on hookscore.py (need 60): 'You copy the budget. You match the intelligence. You still don't get N'
-
