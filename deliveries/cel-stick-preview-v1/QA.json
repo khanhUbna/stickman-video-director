@@ -1,0 +1,27 @@
+{
+  "duration_seconds": 20,
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": 30,
+  "frames": 600,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "full_decode_passed": true,
+  "pose_samples": 600,
+  "unreachable_frames": 0,
+  "maximum_stance_ankle_drift_world_units": 0,
+  "maximum_seated_body_to_seat_gap_world_units": 0,
+  "maximum_folder_to_owner_offset_error_world_units": 0,
+  "maximum_bone_length_error_world_units": 4.440892098500626e-16,
+  "renderer": "Local Three.js WebGL, software Chromium capture",
+  "animation_pose_rate_hz": 30,
+  "voices": false,
+  "sound": "Original synthesized Foley/reaction notes",
+  "paid_service_calls": 0,
+  "youtube_published": false,
+  "bytes": 1283357,
+  "sha256": "088bb3a41836020602d5b3e09b87601447e7231df28e292252f8b1760840e9fd",
+  "review_scope": "Technical full decode, all source poses and sampled encoded stills. Not independent human full-speed viewing or creator approval."
+}
