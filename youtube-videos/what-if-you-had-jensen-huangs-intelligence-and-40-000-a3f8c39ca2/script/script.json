@@ -1,0 +1,53 @@
+{
+  "title": "What If You Had Jensen Huang\u2019s Intelligence and $40,000?",
+  "names": [
+    "NVIDIA",
+    "Jensen Huang",
+    "Huang",
+    "Fortune",
+    "Chris Malachowsky",
+    "Curtis Priem",
+    "LSI Logic",
+    "Sun",
+    "Microsoft",
+    "DirectX",
+    "CUDA",
+    "AI",
+    "Jensen",
+    "Chris",
+    "Malachowsky",
+    "Curtis",
+    "Priem",
+    "Direct"
+  ],
+  "text": "You copy the budget. You match the intelligence. You still don't get NVIDIA. What did you forget to copy? Imagine you're as smart as Jensen Huang, with forty thousand dollars and two empty chairs across the table. Let's find out what happens when nobody gives you the ending.\n\nOne rule. You don't get his memories. You can't look up which technology wins. It's nineteen ninety-three, and the future hasn't happened yet. Fortune reports that NVIDIA began with forty thousand dollars in the bank. Starting cash, not all the money it would ever need. Your first purchase won't be a chip.\n\nYou need people willing to build one with you. Huang cofounded NVIDIA with Chris Malachowsky and Curtis Priem. They brought industry experience. Huang had worked at LSI Logic. His cofounders were engineers at Sun. In our experiment, those chairs are still empty. Who trusts you enough to leave a job and sit down?\n\nSuppose you find your team. You choose graphics for video games. Customers exist. The machines need better pictures. You build something difficult. Now comes the part intelligence was supposed to solve. NVIDIA's first product, released in nineteen ninety-five, didn't sell well. You can solve an engineering problem and still end up with a product that doesn't sell well.\n\nOpen your notebook. You've spent time, money, and credibility on this design. Now imagine discovering that the market is moving toward an approach your architecture doesn't fit. Huang later described that problem with Microsoft's DirectX. You have two choices. Defend the work you've already done. Or tell your team you're changing direction.\n\nWhich choice feels smarter when the design you're abandoning is yours? NVIDIA changed course. But recognizing the wrong road doesn't refill the bank account. In Huang's account of the nineteen ninety-seven crisis, the company had about six months. Now your problem isn't whether you can design a better chip. It's whether you can finish before time runs out.\n\nNormally, you manufacture a chip, run software, find bugs, and revise it. A sensible process. Except, Huang recalled, that cycle would have put NVIDIA out of business. Here's your next decision. Follow the process that reduces engineering risk, while accepting that you may run out of cash before it finishes?\n\nThe team changed the order. Using emulation equipment, they could run software against a representation of the chip before manufacturing it. When you hear that NVIDIA went straight to production, it sounds like a reckless bet. Huang's explanation is almost the reverse. They moved testing forward. The gamble was smaller because of work you couldn't see.\n\nYou survive. Close the notebook. You've done it. Except you haven't built today's NVIDIA. You've kept a graphics company alive. Years later comes another question. Should a company making chips for games also make those chips useful to scientists? NVIDIA unveiled CUDA in two thousand six, opening its GPUs to broader computing work.\n\nImagine paying for that work while your existing customers still need better graphics. Today's AI boom cannot approve your budget. It hasn't happened yet. This is the advantage our experiment keeps taking away from you. The ending. A decision looks obvious when someone shows you the result first.\n\nSo what are you missing? Maybe teammates you haven't met. Industry knowledge you haven't earned. Financing you haven't secured. Or customers whose needs you haven't understood. Intelligence helps you reason through those problems. It doesn't supply the people, money, timing, or adoption. Even getting those things right cannot guarantee another NVIDIA.\n\nLook at the table again. At the beginning, NVIDIA was the answer. Now it's a question. Back at the start, you still have the money. You still have the ability. But there's no finished company to copy. Two chairs are empty. Who's the first person you call?\n",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://fortune.com/2017/11/16/nvidia-ceo-jensen-huang/",
+      "access_status": "read",
+      "kind": "Reported profile with interviews",
+      "title": "This Man Is Leading an AI Revolution in Silicon Valley\u2014And He\u2019s Just Getting Started",
+      "sections_read": "Relevant founder, NV1, RIVA 128 and CUDA passages saved locally; see brief for locators",
+      "limitations": "Reported 2017 profile; initial bank balance is not total financing"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.acquired.fm/episodes/jensen-huang",
+      "access_status": "read",
+      "kind": "Direct participant interview",
+      "title": "NVIDIA CEO Jensen Huang \u2014 Acquired, 2023",
+      "sections_read": "Relevant founder, NV1, RIVA 128 and CUDA passages saved locally; see brief for locators",
+      "limitations": "Retrospective account, not independently audited financial data"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+      "access_status": "read",
+      "kind": "Corporate history",
+      "title": "NVIDIA corporate timeline",
+      "sections_read": "Relevant founder, NV1, RIVA 128 and CUDA passages saved locally; see brief for locators",
+      "limitations": "Company-selected historical highlights"
+    }
+  ]
+}

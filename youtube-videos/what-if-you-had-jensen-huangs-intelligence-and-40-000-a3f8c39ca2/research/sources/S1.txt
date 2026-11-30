@@ -1,0 +1,241 @@
+Nvidia CEO Jensen Huang Is Fortune's 2017 Businessperson of the Year | Fortune
+Search
+Subscribe
+Home
+Latest
+Fortune 500
+Finance
+Tech
+Leadership
+Lifestyle
+Rankings
+Multimedia
+For Subscribers
+Trending
+now
+1
+Magic Johnson's former insurer put $12.3 billion into businesses tied to Dodgers owner Mark Walter, who is now under federal investigation
+2
+Paris Hilton took out a mortgage on the $63 million mansion she bought from Mark Wahlberg. Here’s why that’s actually a smart financial decision
+3
+In 2026, many employers are ditching merit-based pay bumps in favor of ‘peanut butter raises’
+1
+Magic Johnson's former insurer put $12.3 billion into businesses tied to Dodgers owner Mark Walter, who is now under federal investigation
+2
+Paris Hilton took out a mortgage on the $63 million mansion she bought from Mark Wahlberg. Here’s why that’s actually a smart financial decision
+3
+In 2026, many employers are ditching merit-based pay bumps in favor of ‘peanut butter raises’
+Tech
+Businessperson of the Year
+This Man Is Leading an AI Revolution in Silicon Valley—And He’s Just Getting Started
+By
+Andrew Nusca
+Andrew Nusca
+Editorial Director, Brainstorm
+Down Arrow Button Icon
+By
+Andrew Nusca
+Andrew Nusca
+Editorial Director, Brainstorm
+Down Arrow Button Icon
+November 16, 2017, 6:30 AM ET
+Google source logo
+Add Fortune on Google for similar content.
+Add us on Google
+Add us on Google
+The cofounder and CEO of semiconductor and software maker
+Nvidia
+saw the future of computing more than a decade ago, and began developing products that could power the artificial intelligence era. Thanks to that vision, and relentless execution, his chipmaker today is perhaps the hottest company in Silicon Valley. And it may just be getting started.
+Halfway through dinner at Evvia, a bustling Greek restaurant in downtown Palo Alto that
+Apple
+cofounder Steve Jobs used to frequent, Jen-Hsun “Jensen” Huang rolls up his shirtsleeve to show me his tattoo. It’s tribal in style, with thick curves extending across his shoulder cap. The black ink gleams in the warm glow of the restaurant’s low lights.
+“So, I really want to extend it,” he says with a glint in his eye, gesturing along the length of his arm. “I actually kinda do. I would love to. But getting it really, really hurt. I was crying like a baby. My kids were with me, and they’re like, ‘Dad, you’ve gotta control yourself.’ ”
+Huang’s two adult children, speakeasy proprietor ­Spencer and hospitality professional Madison, also have tattoos. But at 54, their father, cofounder and CEO of the red-hot Silicon Valley semiconductor and software company Nvidia (NVDA), so far has only this one, an abstract version of the company’s logo. He got it about a decade ago.
+“Every six months we have an off-site,” Huang says, leaning back in his chair to tell the story. “And at one, someone said, ‘What are we gonna do when the stock price hits $100?’ That was two splits ago. One person said they’d shave their head, or paint their hair blue, or get a mohawk, or something. And another said they’d get a nipple ring. And then by the time they come around to me, it was already at tattoo level. So I said, ‘Yeah all right, I’ll get a tattoo.’ And then the stock price hit $100.” He pauses and grimaces a little, remembering. “And it hurt so bad.”
+Jen-Hsun “Jensen” Huang, photographed at Nvidia headquarters on Nov. 3, 2017.
+Winni Wintermeyer
+Winni Wintermeyer
+Most
+Fortune
+500
+CEOs over 50 don’t have tattoos, let alone of the logos of the companies they run. But Huang, who was born in Taiwan, isn’t most
+Fortune
+500 CEOs. For starters, he’s the rare cofounder still running his company 24 years later. He is both a trained electrical engineer (Oregon State; Stanford), and a formidable executive who leads employees with encouragement, inquiry, and often flurries of vacation emails. (Sent during his, not theirs.) And he is, according to many people in the industry, a visionary who foresaw a blossoming market for a new kind of computing early enough to reposition his company years in advance.
+That vision and his company’s incredible financial performance make Huang the clear choice as
+Fortune
+’s
+Businessperson of the Year for 2017
+.
+“Jensen is one of those rare individuals who combines incredible vision with ruthless focus on execution,” says
+Adobe
+CEO Shantanu Narayen. “Now with Nvidia’s focus on artificial intelligence, the opportunities for leadership are endless.”
+“Jeff Bezos, Elon Musk—I put Jensen in that group,” says Todd Mostak, CEO of MapD, a San Francisco database company in which Nvidia has thrice invested.
+Nvidia is developing artificial intelligence systems that can take advantage of the more than 1 billion video cameras in cities to help manage everything from traffic congestion to parking.
+Courtesy of Nvidia
+Courtesy of Nvidia
+If you haven’t heard of Nvidia, you can be forgiven. It doesn’t make a chat app or a search service or another kind of technology meant to appeal to the average smartphone-toting consumer. No, Nvidia makes the muscular mystery stuff that powers all of it. Its GPUs, or “graphics processing units,” crunch the complex calculations necessary for cryptocurrency markets, so-called deep neural networks, and the visual fireworks you see on the big screen. The same technology that makes brutally realistic shooter games come alive helps self-driving cars take an “S” curve without assistance—enabling computers to see, hear, understand, and learn.
+Booming demand for its products has
+supercharged growth at Nvidia
+. Over the past three full fiscal years, it has increased sales by an average of 19% and profits by an astonishing 56% annually. In early November the company
+reported results
+that once again blew past Wall Street’s estimates, with earnings per share 24% higher than expected. In its past four quarters, it has generated total sales of $9 billion and profits of $2.6 billion.
+Such results have made Huang’s company a darling of investors. Nvidia’s share price, just two years ago hovering around $30, was
+recently over $200
+. Its market capitalization, at about $130 billion, is approaching that of IBM (IBM) and McDonald’s (MCD).
+Nic Rapp
+Nic Rapp
+Nvidia meanwhile has so far managed to retain its roughly 70% market share in GPUs despite
+competition from formidable rivals
+—among them
+Intel
+(INTC) and
+AMD
+(AMD)—who want their share of the billions in chip sales to come from this new tech revolution. “IBM dominated in the 1950s with the mainframe computer, Digital Equipment Corp. in the mid-1960s with the transition to mini-computers,
+Microsoft
+and Intel as PCs ramped, and finally Apple and Google as cellphones became ubiquitous,” wrote Jefferies equity analyst Mark Lipacis in a July note to clients. “We believe the next tectonic shift is happening now and Nvidia stands to benefit.”
+Or as Jim Cramer, host of CNBC’s
+Mad Money,
+put it on air in November: “Nvidia is one of the great companies of our time.”
+Battling with the world’s biggest tech companies for A.I. supremacy was far from Jensen Huang’s mind when he cofounded Nvidia with friends Chris Malachowsky and Curtis Priem in 1993. At the time, Malachowsky and Priem were engineers at Sun Microsystems, and Huang was a director at San Jose chipmaker LSI Logic. Malachowsky and Priem had lost a political battle within Sun over the direction of its technological development and were itching to leave. Huang, just 29 years old, was on firmer ground. The three men met at a Denny’s restaurant near Huang’s home to discuss what they believed was the proper direction for the next wave of computing: accelerated, or graphics-based, computing. Huang walked away from the meal with enough conviction to leave his position at LSI.
+“We believed this model of computing could solve problems that general-purpose computing fundamentally couldn’t,” Huang says. “We also observed that video games were simultaneously one of the most computationally challenging problems and would have incredibly high sales volume. Those two conditions don’t happen very often. Video games was our killer app—a flywheel to reach large markets funding huge R&D to solve massive computational problems.”
+With $40,000 in the bank, Nvidia was born. The company initially had no name. “We couldn’t think of one, so we named all of our files NV, as in ‘next version,’ ” Huang says. A need to incorporate the company prompted the cofounders to review all words with those two letters, leading them to “invidia,” the Latin word for “envy.” It stuck.
+Nvidia’s early employees moved into an office in Sunnyvale, Calif., by the Lawrence Expressway. “It was a small office. We had lunch around a Ping-Pong table. We shared a bathroom with another company,” recalls Jeff Fisher, the company’s first salesman and currently an executive vice president. “The
+Wells Fargo
+bank that shared our parking lot got robbed two or three times.”
+Nvidia’s first product, a multimedia card for personal computers called NV1, arrived in 1995 at a time when three-dimensional games began to gain traction. The card didn’t sell well, but the company kept tinkering with its technology over four more releases, gaining sales—and traction vs. rivals 3dfx, ATi, and S3—each time.
+“We knew that in order for us to scale as a company, we had to provide more value than just a replaceable component in a PC,” says Fisher. “We had so much more value to add than just a commodity.”
+Courtesy of Nvidia
+Courtesy of Nvidia
+A successful IPO on the Nasdaq in 1999 set in motion a flurry of milestones for Nvidia. That year it released the GeForce 256, billed as the world’s first GPU. In 2006 it introduced CUDA, a parallel computing architecture that allowed researchers to run extremely complex exercises on thousands of GPUs, taking the chips out of the sole realm of video games and making them accessible for all types of computing. In 2014, the company revived a failing bid for the smartphone business by repositioning those chips, called Tegra, for automotive use. Over time, these moves proved prescient, unlocking new revenue streams for Nvidia in industries such as defense, energy, finance, health care, manufacturing, and security.
+“There were some rough years there,” says Rev Lebaredian, a Hollywood veteran who serves as vice president of Nvidia’s GameWorks and LightSpeed Studios units. “Look at our stock price, say, 10 years ago. The world didn’t quite realize what we were building. What we’re doing is foundational to humanity. This form of computing is too important for it not to be valuable.”
+Key to Nvidia’s ability to endure years of market doubt, Lebaredian adds, is Huang—a leader with deep conviction in the potential of graphics technology and an ability to think in 10-year time horizons.
+While Huang says he didn’t anticipate how self-driving cars would evolve or when A.I. would arrive, he had utter conviction in the superiority of graphical computing. So he invested to make sure his company was ready to capitalize on the opportunities created by a major shift in tech. “I’ve been talking about the same story for 15 years,” Huang tells me. “I’ve barely had to change my slides.”
+Dozens of people patiently stand outside awaiting the grand opening of Endeavor, Nvidia’s massive new headquarters in Santa Clara, Calif. The 500,000-square-foot structure is nothing less than imposing. A triangular foil to Apple’s circular new headquarters six miles away—its shape is drawn from the building block of computer graphics, the triangle—Endeavor’s glassy facade rises up over the San Tomas Expressway like the bow of a starship coming into port.
+Unofficially, Endeavor has been open for a month, allowing more than 2,000 employees to acclimate to its tree-house-like structure. (Staffers enter from an underground parking garage and ascend at its center.) Today some 8,000 people are expected to stream through the doors for an open house for employees and their families. There are stations prepped with lines of finger food and beverages. Face painters await an inevitable onslaught of children. The smell of sawdust and paint lingers in the halls.
+Inside, triangles abound. Floor tiles, privacy screens, lobby couches, window decals, skylights, cafeteria counters, even cross braces for the structure itself—all in shapes with three points. In a continuation of the theme set by Endeavor’s name, the building is bursting with rooms nodding to science fiction: Altair IV, Skaro, Skynet, Vogsphere, Hoth, Mordor.
+Huang doesn’t keep an office, preferring to move around the building nomad-like, setting up shop in a variety of conference rooms. When
+Fortune
+visits, he’s taken up temporary residence in one called Metropolis, after the 1927 silent film—but the CEO is not present. A container stuffed with Clif Bars rests at the center of the table. Rolls of blueprints lie across a chair to the side.
+Nvidia demonstrated its A.I. for self-driving cars at the Consumer Electronics Show in January 2017.
+Courtesy of Nvidia
+Courtesy of Nvidia
+When I finally locate Huang, he is wearing his signature leather moto jacket and nibbling on breaded chicken strips from a cup as he strides across the sprawling cafeteria with at least two dozen employees and their families in tow. At Huang’s side are his wife, Lori, as well as his son and daughter, who flew in from Taipei and Paris, respectively, to surprise their father. The CEO is apparently in a bind. He is trying, but failing, to complete a design review of Endeavor that was scheduled before the doors opened. But he’s already inundated with guests seeking handshakes and selfies, and he can’t resist a single one.
+Daughter Madison plays photographer as Huang moves to take a photo with a family of four. He takes one knee to get on the same level as their two kids. “You built this,” he says to the parents after the photo is taken, gesturing to the space around them. “Have a good time today.”
+Huang will repeat a version of this exchange hundreds of times during the open house, sometimes with handshakes, sometimes with hugs. Indeed, over the course of four hours, the CEO sits only once, for a photo with a young girl who resists her mother’s calls for a smile. (In a fatherly feat, Huang manages to wring one out of her.) The line to greet him never subsides.
+The spectacle is a vivid example of what many former and current Nvidia employees say is the company’s secret sauce: its culture. For a publicly traded technology company with more than 11,000 employees, Nvidia is surprisingly tight-knit. It’s a credit to the many long-serving staffers who remain at the company (badge numbers are issued in serial; the lower the number, the longer the tenure) and the business battles they’ve endured together. It’s also the product of a founder CEO who embraces community, strategic alignment, and a core value system that promotes the pursuit of excellence through intellectual honesty.
+Rene Haas, a senior executive at British semiconductor design company ARM, recalls six-hour meetings where Nvidia’s general managers would offer the CEO status updates for their lines of business. If Huang didn’t like what he heard—a roadblock, a missed goal—he would move to solve the problem then and there. “A head of software, a mid-level engineer, it didn’t matter—he would call those people and bring them to the conference room and determine the root cause of the issue,” Haas says. “If something had to be reprioritized and rescheduled to get it back on track, he would do it in real time, and the rest of the meeting was aborted. It was incredibly liberating. And he would never do it in a way that was diminishing. It might feel like that at the beginning, but then you’d realize that he’s trying to expedite the process by getting the right people in the room.”
+The scientific pursuit of truth resonates at all levels of the company, employees say, helping tamp down on the organizational politics that obstruct other companies’ progress.
+Or as Huang explains it: “Nobody is the boss. The project is the boss.”
+Nvidia’s CEO takes off his wire-rimmed glasses and rubs his bloodshot eyes, fatigued after hours of slapping backs and pumping palms. He plops down at a wooden table where his wife and two kids are seated as the last of the open house attendees exit the building. Staffers working the event begin to sweep up the area around him, picking up plastic cups, wiping surfaces, arranging chairs. His security guards stand alert.
+Huang leans toward me and asks me to pose the questions I had intended to get to earlier, when he was still busy working the rope line. I ask him what he believes is the next major application of artificial intelligence technology—the next billion-dollar opportunity for Nvidia, category competitors like Intel and
+Qualcomm
+(QCOM), and players like Google (GOOGL), Facebook (FB), and Baidu.
+“Nobody is the boss,” says Huang, explaining his egalitarian approach to problem-solving. “The project is the boss.”
+“The thing that I believe is going to be really incredible that’s going to happen next is the ability for artificial intelligence to write artificial intelligence by itself,” he replies.
+My eyes widen at the prospect as Huang continues. “In the future, companies will have an A.I. that is watching every single transaction—every business process—that is happening, all day long,” he says. “Certain transactions or patterns that are being repeated. The process could be very complicated. It could go through sales to engineering, supply chain, logistics, business operations, finance, customer service. And it could be observed that this pattern is happening all the time. As a result of this observation, the artificial intelligence software writes an artificial intelligence software to automate that business process. Because we won’t be able to do it. It’s too complicated.”
+By now my head is spinning, lost in a bizarre vision that somehow combines the films
+Office
+Space,
+The Matrix,
+and
+Inception.
+But Huang is still rolling. “We’re seeing early indications of it now,” he adds. “Generative adversarial networks, or GAN. I think over the next several years we’re going to see a lot of neural networks that develop neural networks. For the next couple of decades, the greatest contribution of A.I. is writing software that humans simply can’t write. Solving the unsolvable problems.”
+Suddenly, a massive thud rips through the room, followed by the clatter of plastic cups. The space falls to a hush and Huang pauses, losing his train of thought. In one corner, two employees with overfilled arms had been precariously juggling the remnants of the wine and beer station. Gravity won.
+“Lots and lots of perfectly good beer,” Huang says, breaking the silence. If only the humans in the room had detected the pattern; if only we were intelligent enough. “I felt that he was in an awkward position,” Huang says, hamming it up to giggles from the rest of his family. “My intelligence … I saw it coming. That’s why I was watching him. My eyes were getting bigger. It happened, exactly as I thought.”
+It’s merely more evidence of Huang’s ability to see into the future.
+A version of this article appears in the Dec. 1, 2017 issue of Fortune.
+About the Author
+By
+Andrew Nusca
+Editorial Director, Brainstorm
+Instagram icon
+LinkedIn icon
+Twitter icon
+Andrew Nusca is the editorial director of Brainstorm,
+Fortune
+'s innovation-obsessed community and event series. He also authors
+Fortune Tech
+,
+Fortune
+’s flagship tech newsletter.
+See full bio
+Right Arrow Button Icon
+Latest in Tech
+Most Popular
+Fortune Secondary Logo
+Rankings
+100 Best Companies
+Fortune 500
+Global 500
+Fortune 500 Europe
+Most Powerful Women
+World's Most Admired Companies
+See All Rankings
+Lists Calendar
+Sections
+Finance
+Fortune Crypto
+Features
+Leadership
+Health
+Commentary
+Success
+Retail
+Mpw
+Tech
+Lifestyle
+CEO Initiative
+Asia
+Politics
+Conferences
+Europe
+Newsletters
+Personal Finance
+Environment
+Magazine
+Education
+Customer Support
+Frequently Asked Questions
+Customer Service Portal
+Privacy Policy
+Terms Of Use
+Single Issues For Purchase
+International Print
+Commercial Services
+Advertising
+Fortune Brand Studio
+Fortune Analytics
+Fortune Conferences
+Business Development
+Group Subscriptions
+About Us
+About Us
+Press Center
+Work At Fortune
+Terms And Conditions
+Site Map
+Rankings
+Sections
+Customer Support
+Commercial Services
+About Us
+Press Center
+Work At Fortune
+Terms And Conditions
+Site Map
+Facebook icon
+Twitter icon
+LinkedIn icon
+Instagram icon
+TikTok icon
+YouTube icon
+Recommended For You
+© 2026 Fortune Media IP Limited. All Rights Reserved. Use of this site constitutes acceptance of our
+Terms of Use
+and
+Privacy Policy
+|
+CA Notice at Collection and Privacy Notice
+|
+Do Not Sell/Share My Personal Information
+FORTUNE is a trademark of Fortune Media IP Limited, registered in the U.S. and other countries. FORTUNE may receive compensation for some links to products and services on this website. Offers may be subject to change without notice.

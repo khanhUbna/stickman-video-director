@@ -1,0 +1,58 @@
+
+  You copy the budget. You match the intelligence. You still don't get NVIDIA. What did you forget to copy? Start in nineteen ninety-three, before anyone can show you how this story ends.
+  ------------------------------------------------------------------------
+    SPECIFICITY  100  ####################
+    ADDRESS      100  ####################
+    STAKES        62  ############
+    CURIOSITY     75  ###############
+    BREVITY       37  #######
+    VERDICT       60  WORKABLE
+    formula      Unclassified  (no formula matched - that is usually a summary, not a hook)
+    weakest      BREVITY - 9 to 24 words. Read it out loud and stop where you run out of breath
+
+  What if you had Jensen Huang's intelligence and forty thousand dollars? You could build a brilliant chip and still lose everything. Your first problem is sitting in the two empty chairs across the table.
+  ------------------------------------------------------------------------
+    SPECIFICITY  100  ####################
+    ADDRESS      100  ####################
+    STAKES        62  ############
+    CURIOSITY     41  ########
+    BREVITY       30  ######
+    VERDICT       52  WEAK
+    formula      The Question  (1 pattern matched)
+    weakest      BREVITY - 9 to 24 words. Read it out loud and stop where you run out of breath
+
+  You have enough money to begin. You have the brains to understand the technology. What you don't have is tomorrow's news. Let's see how long your NVIDIA survives without it.
+  ------------------------------------------------------------------------
+    SPECIFICITY   52  ##########
+    ADDRESS      100  ####################
+    STAKES        22  ####
+    CURIOSITY     58  ###########
+    BREVITY       58  ###########
+    VERDICT       44  WEAK
+    formula      The Impossible Claim  (1 pattern matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way
+
+  Imagine you've designed a chip so clever that abandoning it feels stupid. Now imagine keeping it could destroy your company. You're Jensen Huang's intellectual equal. Which mistake do you make?
+  ------------------------------------------------------------------------
+    SPECIFICITY   47  #########
+    ADDRESS      100  ####################
+    STAKES        22  ####
+    CURIOSITY     59  ###########
+    BREVITY       58  ###########
+    VERDICT       43  WEAK
+    formula      The Question  (1 pattern matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way
+
+  You have forty thousand dollars, two empty chairs, and a notebook with one word on the cover. NVIDIA. Imagine you're as smart as Jensen Huang. You can understand the engineering. So why isn't building his company simply a matter of getting started? Let's give you the money and find out.
+  ------------------------------------------------------------------------
+    SPECIFICITY  100  ####################
+    ADDRESS      100  ####################
+    STAKES        36  #######
+    CURIOSITY     41  ########
+    BREVITY       10  ##
+    VERDICT       38  WEAK
+    formula      Unclassified  (no formula matched - that is usually a summary, not a hook)
+    weakest      BREVITY - 9 to 24 words. Read it out loud and stop where you run out of breath
+
+  winner: You copy the budget. You match the intelligence. You still don't get NVIDIA. What did you forget to copy? Start in nineteen ninety-three, before anyone can show you how this story ends.  (60, WORKABLE)
+

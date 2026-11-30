@@ -1,0 +1,29 @@
+[
+  {
+    "id": "S1",
+    "url": "https://fortune.com/2017/11/16/nvidia-ceo-jensen-huang/",
+    "access_status": "read",
+    "kind": "Reported profile with interviews",
+    "title": "This Man Is Leading an AI Revolution in Silicon Valley\u2014And He\u2019s Just Getting Started",
+    "sections_read": "Relevant founder, NV1, RIVA 128 and CUDA passages saved locally; see brief for locators",
+    "limitations": "Reported 2017 profile; initial bank balance is not total financing"
+  },
+  {
+    "id": "S2",
+    "url": "https://www.acquired.fm/episodes/jensen-huang",
+    "access_status": "read",
+    "kind": "Direct participant interview",
+    "title": "NVIDIA CEO Jensen Huang \u2014 Acquired, 2023",
+    "sections_read": "Relevant founder, NV1, RIVA 128 and CUDA passages saved locally; see brief for locators",
+    "limitations": "Retrospective account, not independently audited financial data"
+  },
+  {
+    "id": "S3",
+    "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+    "access_status": "read",
+    "kind": "Corporate history",
+    "title": "NVIDIA corporate timeline",
+    "sections_read": "Relevant founder, NV1, RIVA 128 and CUDA passages saved locally; see brief for locators",
+    "limitations": "Company-selected historical highlights"
+  }
+]

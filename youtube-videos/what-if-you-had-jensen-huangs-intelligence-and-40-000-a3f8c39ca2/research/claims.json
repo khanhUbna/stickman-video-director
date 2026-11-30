@@ -1,0 +1,361 @@
+[
+  {
+    "id": "C1",
+    "paragraph": 2,
+    "claim": "The founding scenario is set in 1993.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "evidence_locator": "S1:99, \u201ccofounded Nvidia \u2026 in 1993\u201d; S3:765\u2013767, \u201cFounded on April 5, 1993.\u201d",
+    "evidence_excerpt": "S1:99, \u201ccofounded Nvidia \u2026 in 1993\u201d; S3:765\u2013767, \u201cFounded on April 5, 1993.\u201d",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C2",
+    "paragraph": 2,
+    "claim": "Fortune reports NVIDIA began with $40,000 in the bank.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1"
+    ],
+    "evidence_locator": "S1:101, \u201cWith $40,000 in the bank, Nvidia was born.\u201d This is reporting about company starting cash.",
+    "evidence_excerpt": "S1:101, \u201cWith $40,000 in the bank, Nvidia was born.\u201d This is reporting about company starting cash.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C3",
+    "paragraph": 2,
+    "claim": "This was starting cash, not a statement of all money the company would ever need.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1"
+    ],
+    "evidence_locator": "S1:101 describes the balance at birth; S1:109 subsequently records an IPO. The narration correctly limits the $40,000 claim; it does not assert a total funding amount or a personal contribution by Huang.",
+    "evidence_excerpt": "S1:101 describes the balance at birth; S1:109 subsequently records an IPO. The narration correctly limits the $40,000 claim; it does not assert a total funding amount or a personal contribution by Huang.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C4",
+    "paragraph": 3,
+    "claim": "Huang cofounded NVIDIA with Chris Malachowsky and Curtis Priem.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "evidence_locator": "S1:99 names all three; S3:767 names the founders.",
+    "evidence_excerpt": "S1:99 names all three; S3:767 names the founders.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C5",
+    "paragraph": 3,
+    "claim": "The founders brought industry experience.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1"
+    ],
+    "evidence_locator": "S1:99: Huang was a director at LSI Logic, Malachowsky and Priem were engineers at Sun Microsystems.",
+    "evidence_excerpt": "S1:99: Huang was a director at LSI Logic, Malachowsky and Priem were engineers at Sun Microsystems.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C6",
+    "paragraph": 3,
+    "claim": "Huang had worked at LSI Logic.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1"
+    ],
+    "evidence_locator": "S1:99, \u201cHuang was a director at \u2026 LSI Logic.\u201d",
+    "evidence_excerpt": "S1:99, \u201cHuang was a director at \u2026 LSI Logic.\u201d",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C7",
+    "paragraph": 3,
+    "claim": "Malachowsky and Priem were engineers at Sun.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1"
+    ],
+    "evidence_locator": "S1:99, \u201cMalachowsky and Priem were engineers at Sun Microsystems.\u201d",
+    "evidence_excerpt": "S1:99, \u201cMalachowsky and Priem were engineers at Sun Microsystems.\u201d",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C8",
+    "paragraph": 4,
+    "claim": "Graphics for video games was the company's initial target.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "evidence_locator": "S1:99\u2013100 describes graphics computing and \u201cVideo games was our killer app\u201d; S3:767 identifies \u201cgaming and multimedia markets.\u201d The script expresses this as the viewer's illustrative choice.",
+    "evidence_excerpt": "S1:99\u2013100 describes graphics computing and \u201cVideo games was our killer app\u201d; S3:767 identifies \u201cgaming and multimedia markets.\u201d The script expresses this as the viewer's illustrative choice.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C9",
+    "paragraph": 4,
+    "claim": "There were customers for better graphics / machines needed better pictures.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "evidence_locator": "S1:100 describes anticipated high video-game sales volume; S1:105 says 3D games were gaining traction; S2:34 describes a substantial enthusiast market wanting faster performance. \u201cBetter pictures\u201d is a loose editorial paraphrase, not a technical specification.",
+    "evidence_excerpt": "S1:100 describes anticipated high video-game sales volume; S1:105 says 3D games were gaining traction; S2:34 describes a substantial enthusiast market wanting faster performance. \u201cBetter pictures\u201d is a loose editorial paraphrase, not a technical specification.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C10",
+    "paragraph": 4,
+    "claim": "NVIDIA's first product was released in 1995.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1"
+    ],
+    "evidence_locator": "S1:105, \u201cNvidia\u2019s first product \u2026 called NV1, arrived in 1995.\u201d",
+    "evidence_excerpt": "S1:105, \u201cNvidia\u2019s first product \u2026 called NV1, arrived in 1995.\u201d",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C11",
+    "paragraph": 4,
+    "claim": "Its first product did not sell well.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1"
+    ],
+    "evidence_locator": "S1:105, \u201cThe card didn\u2019t sell well.\u201d No zero-sales assertion.",
+    "evidence_excerpt": "S1:105, \u201cThe card didn\u2019t sell well.\u201d No zero-sales assertion.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C12",
+    "paragraph": 4,
+    "claim": "Solving an engineering problem can still leave a product that does not sell successfully.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "evidence_locator": "S1:105 says the first product \u201cdidn\u2019t sell well\u201d; S2:24\u201326 describes the architectural approach and its mismatch with DirectX. The revised general lesson concerns sales outcome rather than presumed customer motives. The immediately preceding historical sentence retains \u201cdidn\u2019t sell well,\u201d so the general phrasing is not an assertion of zero NV1 sales.",
+    "evidence_excerpt": "S1:105 says the first product \u201cdidn\u2019t sell well\u201d; S2:24\u201326 describes the architectural approach and its mismatch with DirectX. The revised general lesson concerns sales outcome rather than presumed customer motives. The immediately preceding historical sentence retains \u201cdidn\u2019t sell well,\u201d so the general phrasing is not an assertion of zero NV1 sales.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C13",
+    "paragraph": 5,
+    "claim": "Huang later described incompatibility between NVIDIA's architecture and Microsoft's DirectX.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:24 calls the old approach \u201cthe wrong answer\u201d; S2:26, \u201cMicrosoft had already rolled out DirectX. It was fundamentally incompatible with Nvidia\u2019s architecture.\u201d Attribution is retained.",
+    "evidence_excerpt": "S2:24 calls the old approach \u201cthe wrong answer\u201d; S2:26, \u201cMicrosoft had already rolled out DirectX. It was fundamentally incompatible with Nvidia\u2019s architecture.\u201d Attribution is retained.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C14",
+    "paragraph": 5,
+    "claim": "The market was moving toward an approach the existing architecture did not fit.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:26 describes DirectX's arrival and a changed competitive world; S2:29, \u201cDirectX is now here. We\u2019re not going to fight it.\u201d The viewer's moment of discovery is fictional staging.",
+    "evidence_excerpt": "S2:26 describes DirectX's arrival and a changed competitive world; S2:29, \u201cDirectX is now here. We\u2019re not going to fight it.\u201d The viewer's moment of discovery is fictional staging.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C15",
+    "paragraph": 6,
+    "claim": "NVIDIA changed course.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:24 and 26 call RIVA 128 \u201ca reset\u201d; S2:29 describes deciding to build for DirectX.",
+    "evidence_excerpt": "S2:24 and 26 call RIVA 128 \u201ca reset\u201d; S2:29 describes deciding to build for DirectX.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C16",
+    "paragraph": 6,
+    "claim": "There was a 1997 crisis.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:28 explicitly dates the situation to 1997 and describes time, money and hope running out.",
+    "evidence_excerpt": "S2:28 explicitly dates the situation to 1997 and describes time, money and hope running out.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C17",
+    "paragraph": 6,
+    "claim": "In Huang's retrospective account, the company had about six months.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:19 introduces six months of cash; Huang himself at S2:41 says \u201cif we only had six months and you get to tape out just one time.\u201d S2:37\u201341 connects this constraint to cash and survival. Correctly presented as an account, not audited finance.",
+    "evidence_excerpt": "S2:19 introduces six months of cash; Huang himself at S2:41 says \u201cif we only had six months and you get to tape out just one time.\u201d S2:37\u201341 connects this constraint to cash and survival. Correctly presented as an account, not audited finance.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C18",
+    "paragraph": 7,
+    "claim": "The usual process was manufacture a chip, run/write software, find bugs, revise the chip.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:37 and 41: \u201cbuild a chip, write the software, fix the bugs, tape out a new chip.\u201d This is Huang's simplified historical process description, not a universal modern semiconductor rule.",
+    "evidence_excerpt": "S2:37 and 41: \u201cbuild a chip, write the software, fix the bugs, tape out a new chip.\u201d This is Huang's simplified historical process description, not a universal modern semiconductor rule.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C19",
+    "paragraph": 7,
+    "claim": "Huang recalled that following that cycle would have put NVIDIA out of business.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:37, \u201cWe would\u2019ve been out of business already\u201d; S2:41, \u201cthat method wasn\u2019t going to work.\u201d Attribution is explicit.",
+    "evidence_excerpt": "S2:37, \u201cWe would\u2019ve been out of business already\u201d; S2:41, \u201cthat method wasn\u2019t going to work.\u201d Attribution is explicit.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C20",
+    "paragraph": 8,
+    "claim": "The team moved software work/testing before chip manufacture using emulation equipment.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:36 names ICOS emulation; S2:43, \u201cvirtually prototyped the chip\u201d and software team \u201cran it on this emulator\u201d; S2:45 says testing happened in advance.",
+    "evidence_excerpt": "S2:36 names ICOS emulation; S2:43, \u201cvirtually prototyped the chip\u201d and software team \u201cran it on this emulator\u201d; S2:45 says testing happened in advance.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C21",
+    "paragraph": 8,
+    "claim": "The emulator represented the chip and let software run before manufacturing it.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:43 describes virtual prototyping; S2:56, \u201cemulated the whole chip before we taped it out\u201d and developed the entire software stack. Accurate high-level explanation.",
+    "evidence_excerpt": "S2:43 describes virtual prototyping; S2:56, \u201cemulated the whole chip before we taped it out\u201d and developed the entire software stack. Accurate high-level explanation.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C22",
+    "paragraph": 8,
+    "claim": "NVIDIA went directly to production.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:54, \u201cwe taped that out and went directly to production.\u201d",
+    "evidence_excerpt": "S2:54, \u201cwe taped that out and went directly to production.\u201d",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C23",
+    "paragraph": 8,
+    "claim": "Huang explains this as moving testing forward rather than omitting it.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:45, \u201cEverything that we could have tested, we tested in advance\u201d; S2:56 lists QA, drivers, software, games and VGA applications.",
+    "evidence_excerpt": "S2:45, \u201cEverything that we could have tested, we tested in advance\u201d; S2:56 lists QA, drivers, software, games and VGA applications.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C24",
+    "paragraph": 8,
+    "claim": "Advance work reduced the gamble.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2"
+    ],
+    "evidence_locator": "S2:56\u201357 explicitly explains pulling future risky work forward through emulation and QA. This is a qualitative paraphrase of Huang's explanation, not a measured risk reduction or proof of a flawless chip.",
+    "evidence_excerpt": "S2:56\u201357 explicitly explains pulling future risky work forward through emulation and QA. This is a qualitative paraphrase of Huang's explanation, not a measured risk reduction or proof of a flawless chip.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C25",
+    "paragraph": 9,
+    "claim": "The graphics company survived that crisis.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "evidence_locator": "S2:53, \u201cit worked,\u201d followed by Huang's confirmation at S2:54; S1:109 and S3:771\u2013774 document later company activity. \u201cYou survive\u201d remains part of the illustrative scenario.",
+    "evidence_excerpt": "S2:53, \u201cit worked,\u201d followed by Huang's confirmation at S2:54; S1:109 and S3:771\u2013774 document later company activity. \u201cYou survive\u201d remains part of the illustrative scenario.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C26",
+    "paragraph": 9,
+    "claim": "CUDA came years after the 1997 crisis.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S2",
+      "S3"
+    ],
+    "evidence_locator": "S2:28 dates the crisis to 1997; S3:771\u2013774 dates CUDA's unveiling to 2006.",
+    "evidence_excerpt": "S2:28 dates the crisis to 1997; S3:771\u2013774 dates CUDA's unveiling to 2006.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C27",
+    "paragraph": 9,
+    "claim": "NVIDIA unveiled CUDA in 2006.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "evidence_locator": "S3:771\u2013775, \u201c2006 \u2026 unveiling of CUDA \u2026 architecture\u201d; S1:109, \u201cIn 2006 it introduced CUDA.\u201d",
+    "evidence_excerpt": "S3:771\u2013775, \u201c2006 \u2026 unveiling of CUDA \u2026 architecture\u201d; S1:109, \u201cIn 2006 it introduced CUDA.\u201d",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C28",
+    "paragraph": 9,
+    "claim": "CUDA opened GPUs to broader computing work, including science/research.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "evidence_locator": "S3:773\u2013774, \u201cOpens parallel processing capabilities of GPUs to science and research\u201d; S1:109 describes researchers and computing beyond video games. This does not say GPUs had never previously been used outside graphics.",
+    "evidence_excerpt": "S3:773\u2013774, \u201cOpens parallel processing capabilities of GPUs to science and research\u201d; S1:109 describes researchers and computing beyond video games. This does not say GPUs had never previously been used outside graphics.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  },
+  {
+    "id": "C29",
+    "paragraph": 10,
+    "claim": "Today's AI boom had not yet happened at the time of the CUDA decision.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "evidence_locator": "S3:771\u2013779 places CUDA in 2006 before the timeline's 2012 modern-AI milestone; S1:112 says Huang did not anticipate when AI would arrive. The line is temporal framing, not a claim that AI research did not exist in 2006.",
+    "evidence_excerpt": "S3:771\u2013779 places CUDA in 2006 before the timeline's 2012 modern-AI milestone; S1:112 says Huang did not anticipate when AI would arrive. The line is temporal framing, not a claim that AI research did not exist in 2006.",
+    "limitations": "See full independent review for illustrative and interpretive boundaries."
+  }
+]
