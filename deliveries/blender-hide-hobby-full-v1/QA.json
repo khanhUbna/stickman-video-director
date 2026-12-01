@@ -1,0 +1,45 @@
+{
+  "duration_seconds": 464.03133333333335,
+  "spoken_words": 1135,
+  "renderer": "Blender4.3.2 Workbench local",
+  "native_resolution": [
+    1280,
+    720
+  ],
+  "animation_pose_hz": 12,
+  "output_fps": 24,
+  "source_frames": 5569,
+  "paragraphs": 20,
+  "shots": 60,
+  "paid_api_calls": 0,
+  "voices": "Kokoro am_michael, English in both versions",
+  "english_asr_exact_token_match": 0.9964757709251101,
+  "caption_note": "English times aligned to local ASR matched to exact script; unmatched tokens interpolated. Vietnamese semantic cues interpolated within measured paragraphs.",
+  "full_decode_both_versions": true,
+  "unreachable_poses": 0,
+  "youtube_published": false,
+  "review_scope": "Technical decode and source-pose audit; sampled encoded stills separate from human full-speed approval",
+  "files": [
+    {
+      "file": "why-you-hide-things-full-english.mp4",
+      "bytes": 46073649,
+      "sha256": "687a0c76eb4395bea13c1e737f1944047cd75379b9770d46cf8bb56fb49f8369",
+      "duration": 464.041667,
+      "frames": 11137
+    },
+    {
+      "file": "why-you-hide-things-full-vietnamese-subs.mp4",
+      "bytes": 45900664,
+      "sha256": "0b0fa98394dd22c6a3d396371622ce6857414f5cd14bc8670de3e1cd6fa2ed10",
+      "duration": 464.041667,
+      "frames": 11137
+    }
+  ],
+  "identical_audio_streams": true,
+  "maximum_arm_length_error": 1.1327518190107355e-07,
+  "english_encoded_frames_reviewed": 20,
+  "vietnamese_frame_reviewed_seconds": 172,
+  "audio_integrated_lufs": -17.09,
+  "audio_true_peak_dbtp": -1.23,
+  "source_code_sha256": "a75610f7eda2815f4b5b4505206892cb688ac6204893aa969cb62d2ed71b625d"
+}

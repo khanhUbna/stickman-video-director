@@ -1,0 +1,10 @@
+{
+  "visuals": "Original procedural meshes, room and sketch art",
+  "sound": "Original locally synthesized Foley; no stock music",
+  "voice": "Kokoro-82M local ONNX am_michael, Apache-2.0 model; wrapper notice retained",
+  "font": "DejaVu Sans; font copyright notice retained",
+  "blender": "4.3.2 installed software; no Blender binary redistributed",
+  "paid_api_calls": 0,
+  "model_binary_redistributed": false,
+  "youtube_published": false
+}

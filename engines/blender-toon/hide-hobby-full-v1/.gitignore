@@ -1,0 +1,6 @@
+frames/
+__pycache__/
+*.blend1
+assets/paragraph-*.wav
+assets/align.wav
+reports/mesa-cache/

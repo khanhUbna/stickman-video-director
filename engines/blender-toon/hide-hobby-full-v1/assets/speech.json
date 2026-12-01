@@ -1,0 +1,129 @@
+{
+  "provider": "Kokoro local CPU",
+  "voice": "am_michael",
+  "speed": 0.86,
+  "paid_calls": 0,
+  "duration": 464.03133333333335,
+  "utterances": [
+    {
+      "id": 0,
+      "text": "You finally start learning to draw. Then someone walks into the room, and you close the tab. You weren't doing anything wrong. So why did it feel like getting caught? A moment ago, you were excited. Now you're hoping they didn't see the hand you drew with six fingers.",
+      "start": 0.25,
+      "end": 18.618
+    },
+    {
+      "id": 1,
+      "text": "When you were alone, that extra finger was funny. You zoomed in, laughed, and reached for the eraser. You'd already replayed the same part of the tutorial three times. You were beginning to understand it. But with someone standing behind you, even the paused tutorial feels like something you need to explain.",
+      "start": 19.118,
+      "end": 40.64333333333333
+    },
+    {
+      "id": 2,
+      "text": "They ask whether you're trying to become an artist. It might be ordinary curiosity. You hear a much bigger question. Is this who you think you are now? You weren't making a career announcement. You were trying to draw a thumb after dinner. Suddenly, an unfinished picture seems to require a finished answer about your life.",
+      "start": 41.14333333333333,
+      "end": 63.60733333333333
+    },
+    {
+      "id": 3,
+      "text": "So you shrug. Just messing around. You say it before they have a chance to react. You make the effort sound casual, although you've been looking forward to it all day. If they don't take it seriously, perhaps they won't notice how much you care. Nobody has criticized the drawing. You're already trying to make criticism hurt less.",
+      "start": 64.10733333333333,
+      "end": 86.89133333333334
+    },
+    {
+      "id": 4,
+      "text": "In a moment like this, the awkward part may be letting someone see the distance between what you want to make and what you can make today. You know what a convincing hand looks like. Yours isn't there yet. Watching the tutorial again is how you might improve. Being watched doing that can feel like advertising everything you haven't learned.",
+      "start": 87.39133333333334,
+      "end": 110.38866666666667
+    },
+    {
+      "id": 5,
+      "text": "There's another discomfort inside that question about becoming an artist. You've only just discovered that you enjoy this. Maybe you'll love portraits. Maybe you'll prefer drawing ridiculous animals. Maybe you'll try for a month and move on. You want time to find out before someone gives the activity a name you feel responsible for living up to.",
+      "start": 110.88866666666667,
+      "end": 135.05933333333334
+    },
+    {
+      "id": 6,
+      "text": "When the person leaves, you reopen the tab. The drawing hasn't changed. But now you imagine being asked how the art is going next week. You consider putting the tablet away until you have something better to show. An activity you chose for tonight has started to feel like a promise about who you'll become.",
+      "start": 135.55933333333334,
+      "end": 157.14866666666668
+    },
+    {
+      "id": 7,
+      "text": "But criticism isn't the only reaction that can make sharing feel complicated. Imagine finally showing a friend a sketch you like. They smile. They genuinely think it's good. Then they say you could sell these. You smile back. On the way home, you start wondering what you could charge and whether you could draw something good twice.",
+      "start": 157.64866666666668,
+      "end": 180.92333333333335
+    },
+    {
+      "id": 8,
+      "text": "That evening, you open a picture of a little dragon. You'd been planning to give it enormous slippers. The idea made you laugh on the bus. Now you wonder whether the slippers make it look childish. You erase them. You look for a style someone might buy. Your friend hasn't placed an order. Somehow, you're already working for a customer.",
+      "start": 181.42333333333335,
+      "end": 204.65533333333335
+    },
+    {
+      "id": 9,
+      "text": "The dragon looks more respectable. You like it less. You stare at the screen, trying to understand why drawing suddenly feels heavier. Nothing cruel happened. No one forced you to open a shop. But in this imagined evening, the question guiding your hand has shifted from what would be fun to make to what would be worth buying.",
+      "start": 205.15533333333335,
+      "end": 227.12866666666667
+    },
+    {
+      "id": 10,
+      "text": "Research on motivation gives us a useful distinction. An activity can be satisfying in itself, and it can also serve an outside goal. Those motives aren't automatically enemies. But pressured evaluation and imposed expectations can undermine interest. Feedback that supports your sense of competence and choice can help. The words people say matter, and so does how you experience them.",
+      "start": 227.62866666666667,
+      "end": 256.642
+    },
+    {
+      "id": 11,
+      "text": "So the lesson isn't that people ruin hobbies, or that earning money makes creative work meaningless. You might genuinely want to sell your drawings. A friend's encouragement might help you do it. The problem in this scene is that you haven't decided what you want. An innocent suggestion has become a requirement you never consciously agreed to.",
+      "start": 257.142,
+      "end": 281.206
+    },
+    {
+      "id": 12,
+      "text": "You decide to keep your drawings private. For a few evenings, that helps. You try strange colors. You draw a cat shaped like a potato. Some pictures are terrible, and you enjoy making them anyway. Nobody needs to see them. Privacy gives this version of your hobby somewhere to be unfinished without an explanation attached.",
+      "start": 281.706,
+      "end": 304.95933333333335
+    },
+    {
+      "id": 13,
+      "text": "Then comes a quieter evening. Nobody's home. You start another dragon, picture someone laughing at it, and close the app. The door is shut. The screen is yours. Yet you still feel observed. This time, keeping the work hidden hasn't made it easier to draw. The imagined reaction has followed you into a room where it cannot actually happen.",
+      "start": 305.45933333333335,
+      "end": 329.9926666666667
+    },
+    {
+      "id": 14,
+      "text": "You sit beside the tablet for a while. You still want to draw. You just want the next attempt to be good enough that nobody could laugh at it. But you can't get that reassurance from a picture you haven't made. The imagined audience doesn't have to say a word. You're letting it decide whether you begin.",
+      "start": 330.4926666666667,
+      "end": 350.86600000000004
+    },
+    {
+      "id": 15,
+      "text": "Later, someone you trust asks what you've enjoyed drawing. You almost answer with an apology about how bad you are. Then you remember the dragon's slippers. You describe them. Your friend asks whether a dragon needs two slippers or four. You hadn't thought about that. You start explaining the legs, using your hands to show how it would walk.",
+      "start": 351.36600000000004,
+      "end": 375.06733333333335
+    },
+    {
+      "id": 16,
+      "text": "You both laugh at the idea of this enormous creature shuffling around the kitchen. You still haven't shown the picture. For now, describing it is enough. Your friend stays with the joke instead of asking whether you're improving. By the time the conversation moves on, you've thought of something else you want to draw.",
+      "start": 375.56733333333335,
+      "end": 397.2633333333334
+    },
+    {
+      "id": 17,
+      "text": "That conversation doesn't erase the next awkward moment. It gives you another kind of interaction to notice. Someone can take an interest without taking over. If you choose to share more, you can say what kind of response you want. You can leave the rest of the drawings private.",
+      "start": 397.7633333333334,
+      "end": 416.7286666666667
+    },
+    {
+      "id": 18,
+      "text": "Next time you sit down, you open the dragon again. You put the slippers back. They still look ridiculous. You try a bigger pair. For a little while, you're busy finding out what makes the picture funnier. You haven't discovered whether you're talented enough to become an artist. Tonight, you don't need that answer to keep moving the pen.",
+      "start": 417.2286666666667,
+      "end": 439.778
+    },
+    {
+      "id": 19,
+      "text": "The next evening, you're working on the hand when the door opens. Your hand moves toward the mouse. The old reflex is still there. This time, you pause. I'm learning to draw, you say. I'd like to keep the drawings to myself for a while. Then you look back at the picture. Six fingers. You smile again, pick up the pen, and keep drawing.",
+      "start": 440.278,
+      "end": 463.53133333333335
+    }
+  ]
+}
