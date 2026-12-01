@@ -1,0 +1,40 @@
+{
+  "provider": "Kokoro ONNX local CPU",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "paid_calls": 0,
+  "duration": 20,
+  "utterances": [
+    {
+      "text": "You finally start learning to draw.",
+      "start": 0.25,
+      "end": 2.3406666666666665
+    },
+    {
+      "text": "Then someone walks into the room, and you close the tab.",
+      "start": 2.5906666666666665,
+      "end": 5.811999999999999
+    },
+    {
+      "text": "You weren't doing anything wrong.",
+      "start": 6.061999999999999,
+      "end": 7.917999999999999
+    },
+    {
+      "text": "So why did it feel like getting caught?",
+      "start": 8.168,
+      "end": 10.365333333333332
+    },
+    {
+      "text": "A moment ago, you were excited.",
+      "start": 10.615333333333332,
+      "end": 12.620666666666665
+    },
+    {
+      "text": "Now you're hoping they didn't see the hand you drew with six fingers.",
+      "start": 12.870666666666665,
+      "end": 16.646666666666665
+    }
+  ],
+  "model_sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5"
+}

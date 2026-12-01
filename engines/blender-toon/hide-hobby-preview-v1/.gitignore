@@ -1,0 +1,5 @@
+frames/
+*.blend1
+__pycache__/
+assets/cache-*.wav
+assets/utterance-*.wav
