@@ -1,0 +1,67 @@
+[
+ {
+  "hook": "Same wash. Same detergent. Why does only THIS shirt stink?",
+  "properties": {
+   "SPECIFICITY": 52,
+   "ADDRESS": 26,
+   "STAKES": 22,
+   "CURIOSITY": 59,
+   "BREVITY": 100
+  },
+  "verdict": 40,
+  "band": "WEAK",
+  "formula": "The Question"
+ },
+ {
+  "hook": "The washer finished. Why does this shirt still smell dirty?",
+  "properties": {
+   "SPECIFICITY": 40,
+   "ADDRESS": 26,
+   "STAKES": 22,
+   "CURIOSITY": 59,
+   "BREVITY": 100
+  },
+  "verdict": 38,
+  "band": "WEAK",
+  "formula": "The Question"
+ },
+ {
+  "hook": "It smells clean until I put it on.",
+  "properties": {
+   "SPECIFICITY": 40,
+   "ADDRESS": 26,
+   "STAKES": 22,
+   "CURIOSITY": 41,
+   "BREVITY": 89
+  },
+  "verdict": 35,
+  "band": "WEAK",
+  "formula": "Unclassified"
+ },
+ {
+  "hook": "This shirt passed the sniff test. Then I wore it.",
+  "properties": {
+   "SPECIFICITY": 46,
+   "ADDRESS": 26,
+   "STAKES": 22,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  },
+  "verdict": 35,
+  "band": "WEAK",
+  "formula": "Unclassified"
+ },
+ {
+  "hook": "I added more detergent. The smell got worse.",
+  "properties": {
+   "SPECIFICITY": 40,
+   "ADDRESS": 26,
+   "STAKES": 22,
+   "CURIOSITY": 24,
+   "BREVITY": 89
+  },
+  "verdict": 33,
+  "band": "WEAK",
+  "formula": "Unclassified"
+ }
+]
