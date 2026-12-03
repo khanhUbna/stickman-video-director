@@ -29,11 +29,12 @@ Output #0, null, to 'pipe:':
         handler_name    : SoundHandler
         vendor_id       : [0][0][0][0]
         encoder         : Lavc61.19.101 pcm_s16le
-size=N/A time=00:04:08.36 bitrate=N/A speed= 497x    [Parsed_volumedetect_0 @ 0x7eff20002400] n_samples: 16951296
+size=N/A time=00:04:08.36 bitrate=N/A speed= 497x
+[Parsed_volumedetect_0 @ 0x7eff20002400] n_samples: 16951296
 [Parsed_volumedetect_0 @ 0x7eff20002400] mean_volume: -18.4 dB
 [Parsed_volumedetect_0 @ 0x7eff20002400] max_volume: -1.8 dB
 [Parsed_volumedetect_0 @ 0x7eff20002400] histogram_1db: 292
 [Parsed_volumedetect_0 @ 0x7eff20002400] histogram_2db: 12359
 [Parsed_volumedetect_0 @ 0x7eff20002400] histogram_3db: 19067
 [out#0/null @ 0x558c27ef5d40] video:0KiB audio:33108KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:05:53.15 bitrate=N/A speed= 522x    
+size=N/A time=00:05:53.15 bitrate=N/A speed= 522x

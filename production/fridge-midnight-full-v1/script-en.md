@@ -111,4 +111,3 @@
 **MAYA:** Case closed.
 
 **FRIDGE:** Then close the door.
-

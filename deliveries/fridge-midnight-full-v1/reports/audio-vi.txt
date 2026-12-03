@@ -36,4 +36,4 @@ Output #0, null, to 'pipe:':
 [Parsed_volumedetect_0 @ 0x7f68f8002400] histogram_2db: 12359
 [Parsed_volumedetect_0 @ 0x7f68f8002400] histogram_3db: 19067
 [out#0/null @ 0x55bd69729d40] video:0KiB audio:33108KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:05:53.15 bitrate=N/A speed= 733x    
+size=N/A time=00:05:53.15 bitrate=N/A speed= 733x

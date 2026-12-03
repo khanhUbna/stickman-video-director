@@ -111,4 +111,3 @@
 **MAYA:** Vụ án khép lại.
 
 **FRIDGE:** Vậy đóng cửa lại đi.
-
