@@ -1,0 +1,21 @@
+{
+  "en": {
+    "duration": "20.000000",
+    "frames": "600",
+    "size": 1537801,
+    "video": "h264",
+    "audio": "aac",
+    "full_decode": "pass"
+  },
+  "vi": {
+    "duration": "20.000000",
+    "frames": "600",
+    "size": 1535425,
+    "video": "h264",
+    "audio": "aac",
+    "full_decode": "pass"
+  },
+  "hook_complete_at_seconds": 2.9470933333333336,
+  "voice": "Kokoro ONNX local, no paid calls",
+  "visual_review": "Six decoded VI frames inspected: female protagonist consistent, new nighttime setting, mold stays inside closed container, thermometer50F visible, final statement readable. Original6panel artwork also inspected."
+}

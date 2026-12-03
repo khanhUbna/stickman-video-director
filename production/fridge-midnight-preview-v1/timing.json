@@ -1,0 +1,61 @@
+{
+  "duration": 20,
+  "speech": [
+    {
+      "speaker": "MAYA",
+      "text": "You're cold. Why is my food growing fur?",
+      "vi": "Mày vẫn lạnh. Sao đồ ăn của tao mọc lông rồi?",
+      "id": 0,
+      "start": 0.55776,
+      "end": 2.9470933333333336
+    },
+    {
+      "speaker": "FRIDGE",
+      "text": "Touching my door isn't a temperature test.",
+      "vi": "Sờ cửa tủ đâu phải là đo nhiệt độ.",
+      "id": 1,
+      "start": 3.7438933333333337,
+      "end": 5.941226666666667
+    },
+    {
+      "speaker": "NARRATOR",
+      "text": "Maya checks a thermometer inside. It's not what either of them expected.",
+      "vi": "Maya kiểm tra nhiệt kế bên trong. Kết quả khiến cả hai đều bất ngờ.",
+      "id": 2,
+      "start": 6.738026666666667,
+      "end": 11.410026666666667
+    },
+    {
+      "speaker": "MAYA",
+      "text": "Fifty degrees?",
+      "vi": "Năm mươi độ F á?",
+      "id": 3,
+      "start": 13.322346666666666,
+      "end": 14.410346666666666
+    },
+    {
+      "speaker": "FRIDGE",
+      "text": "I'd like to change my statement.",
+      "vi": "Tôi xin được đổi lời khai.",
+      "id": 4,
+      "start": 15.446186666666666,
+      "end": 17.13152
+    }
+  ],
+  "cuts": [
+    0,
+    1.558,
+    3.6438933333333337,
+    6.638026666666668,
+    8.980586666666667,
+    15.346186666666666,
+    20
+  ],
+  "spoken_duration": 12.032,
+  "voices": {
+    "MAYA": "af_heart",
+    "FRIDGE": "am_adam",
+    "NARRATOR": "am_michael"
+  },
+  "paid_calls": 0
+}

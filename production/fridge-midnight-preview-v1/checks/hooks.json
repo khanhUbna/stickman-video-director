@@ -1,0 +1,67 @@
+[
+ {
+  "hook": "You're cold. Why is my food growing fur?",
+  "properties": {
+   "SPECIFICITY": 40,
+   "ADDRESS": 76,
+   "STAKES": 22,
+   "CURIOSITY": 59,
+   "BREVITY": 89
+  },
+  "verdict": 43,
+  "band": "WEAK",
+  "formula": "The Question"
+ },
+ {
+  "hook": "Your fridge feels cold. Your strawberries disagree.",
+  "properties": {
+   "SPECIFICITY": 40,
+   "ADDRESS": 96,
+   "STAKES": 22,
+   "CURIOSITY": 24,
+   "BREVITY": 78
+  },
+  "verdict": 40,
+  "band": "WEAK",
+  "formula": "Unclassified"
+ },
+ {
+  "hook": "The fridge had an alibi. Until Maya found the thermometer.",
+  "properties": {
+   "SPECIFICITY": 46,
+   "ADDRESS": 26,
+   "STAKES": 22,
+   "CURIOSITY": 41,
+   "BREVITY": 100
+  },
+  "verdict": 37,
+  "band": "WEAK",
+  "formula": "Unclassified"
+ },
+ {
+  "hook": "Maya blamed her fridge. Then it asked for evidence.",
+  "properties": {
+   "SPECIFICITY": 40,
+   "ADDRESS": 26,
+   "STAKES": 22,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  },
+  "verdict": 34,
+  "band": "WEAK",
+  "formula": "Unclassified"
+ },
+ {
+  "hook": "Cold to the touch. Warm enough to raise a question.",
+  "properties": {
+   "SPECIFICITY": 40,
+   "ADDRESS": 26,
+   "STAKES": 22,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  },
+  "verdict": 34,
+  "band": "WEAK",
+  "formula": "Unclassified"
+ }
+]

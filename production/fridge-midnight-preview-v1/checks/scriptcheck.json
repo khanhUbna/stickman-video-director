@@ -1,0 +1,15 @@
+{
+ "words": 35,
+ "paragraphs": 5,
+ "errors": [
+  "paragraph 0: 8 words (keep 30-75: one breath-group, one take)",
+  "paragraph 1: 7 words (keep 30-75: one breath-group, one take)",
+  "paragraph 2: 12 words (keep 30-75: one breath-group, one take)",
+  "paragraph 3: 2 words (keep 30-75: one breath-group, one take)",
+  "paragraph 4: 6 words (keep 30-75: one breath-group, one take)",
+  "opening scores 43 on hookscore.py (need 60): 'You're cold. Why is my food growing fur?'"
+ ],
+ "warnings": [
+  "no turn near the middle - a question or a reversal around 45% resets attention"
+ ]
+}

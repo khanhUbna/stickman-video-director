@@ -1,0 +1,6 @@
+0 2.3893333333333335
+1 2.1973333333333334
+2 4.672
+3 1.088
+4 1.6853333333333333
+COMPLETE {"spoken_seconds": 12.032, "speech": [{"speaker": "MAYA", "text": "You're cold. Why is my food growing fur?", "vi": "M\u00e0y v\u1eabn l\u1ea1nh. Sao \u0111\u1ed3 \u0103n c\u1ee7a tao m\u1ecdc l\u00f4ng r\u1ed3i?", "id": 0, "start": 0.55776, "end": 2.9470933333333336}, {"speaker": "FRIDGE", "text": "Touching my door isn't a temperature test.", "vi": "S\u1edd c\u1eeda t\u1ee7 \u0111\u00e2u ph\u1ea3i l\u00e0 \u0111o nhi\u1ec7t \u0111\u1ed9.", "id": 1, "start": 3.7438933333333337, "end": 5.941226666666667}, {"speaker": "NARRATOR", "text": "Maya checks a thermometer inside. It's not what either of them expected.", "vi": "Maya ki\u1ec3m tra nhi\u1ec7t k\u1ebf b\u00ean trong. K\u1ebft qu\u1ea3 khi\u1ebfn c\u1ea3 hai \u0111\u1ec1u b\u1ea5t ng\u1edd.", "id": 2, "start": 6.738026666666667, "end": 11.410026666666667}, {"speaker": "MAYA", "text": "Fifty degrees?", "vi": "N\u0103m m\u01b0\u01a1i \u0111\u1ed9 F \u00e1?", "id": 3, "start": 13.322346666666666, "end": 14.410346666666666}, {"speaker": "FRIDGE", "text": "I'd like to change my statement.", "vi": "T\u00f4i xin \u0111\u01b0\u1ee3c \u0111\u1ed5i l\u1eddi khai.", "id": 4, "start": 15.446186666666666, "end": 17.13152}], "cuts": [0, 1.558, 3.6438933333333337, 6.638026666666668, 8.980586666666667, 15.346186666666666, 20]}
