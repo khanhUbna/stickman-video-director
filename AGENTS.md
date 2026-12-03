@@ -74,3 +74,17 @@ For this engine, these project rules override conflicting suggestions in upstrea
 - Prefer a final revealing action, earned reversal, emotionally meaningful choice or sharp comic line that pays off a detail planted earlier. Choose what fits the story; do not force a twist into every episode.
 - Resolve the central question and give the audience something specific to remember. A knowledge recap alone is not a sufficient dramatic ending. Preserve factual accuracy; never invent evidence to manufacture surprise.
 - End once the payoff lands. Avoid repeated conclusions, a lecture after the punchline, or a generic call to subscribe that weakens the final moment. Review the final 20–30 seconds as a separate editorial check.
+
+
+## Creator checklist: long-form scripts
+
+The creator adopted these six requirements on 2026-12-03. Apply them to new long-form scripts across the creator's channels, adapting tone and runtime to the actual brief.
+
+1. Hook in the first five seconds: immediately show a concrete conflict, surprising discrepancy or compelling question tied to the title. Avoid introductions and unsupported sensational claims. Validate the five-second timing against actual speech before delivery.
+2. Clear chapters: each chapter advances a distinct event, discovery or consequence. Chapter headings organize the review draft; do not require spoken headings or artificial interruptions.
+3. Sustained curiosity: establish an open question, reveal meaningful new information and escalate consequences. Pay off what was promised; never withhold basic clarity or manufacture false evidence just to delay an answer.
+4. Natural, accessible language: conversational American English for spoken scripts, short varied sentences, explain specialist terms through concrete examples; provide the Vietnamese review translation when requested.
+5. Coherent transitions: the result, choice or unanswered question in one section motivates the next. Prefer causal continuity over disconnected tips or generic transition phrases.
+6. An ending with impact: follow the memorable-ending requirements above, resolving the central story through an earned action, emotion, reversal or punchline.
+
+Before narration or video production, save a short editorial review of all six requirements with concrete script examples and any remaining weaknesses. These are creative review criteria, not a guarantee of views or retention. Preserve scientific accuracy and the creator's script approval workflow.
