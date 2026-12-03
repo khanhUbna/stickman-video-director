@@ -66,3 +66,11 @@ For this engine, these project rules override conflicting suggestions in upstrea
 - Use procedural Three.js meshes, local assets and original local sound. Animation is deterministic under `hf-seek`, with no wall-clock animation loop. Preserve foot contact, limb articulation and hand/prop continuity; camera zoom alone is not body animation.
 - Run `npm ci --ignore-scripts`, `npm run build`, `npm test`, `node scripts/browser-qa.mjs`, `npm run check`, `npm run render` and `npm run verify` as appropriate. Read this engine's README and QA records. Check the real MP4, decoded frames, audio and duration before claiming a render works.
 - Runtime caches belong under this engine's ignored `.cache/` and `.hyperframes/`; never change HOME or global agent configuration. Keep the main renderer and its dependency lockfiles unchanged.
+
+
+## Creator preference: a memorable story ending
+
+- The creator explicitly wants every story to end with a strong, memorable payoff. Design the ending while outlining, rather than adding it after the explanation.
+- Prefer a final revealing action, earned reversal, emotionally meaningful choice or sharp comic line that pays off a detail planted earlier. Choose what fits the story; do not force a twist into every episode.
+- Resolve the central question and give the audience something specific to remember. A knowledge recap alone is not a sufficient dramatic ending. Preserve factual accuracy; never invent evidence to manufacture surprise.
+- End once the payoff lands. Avoid repeated conclusions, a lecture after the punchline, or a generic call to subscribe that weakens the final moment. Review the final 20–30 seconds as a separate editorial check.
