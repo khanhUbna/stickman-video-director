@@ -1,0 +1,601 @@
+{
+  "model": "faster-whisper-base.en local CPU int8",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": " You're cold. Why is my food growing fur?"
+    },
+    {
+      "start": 3.0,
+      "end": 6.0,
+      "text": " Touching my door is in a temperature test."
+    },
+    {
+      "start": 6.0,
+      "end": 9.0,
+      "text": " Maya checks a thermometer inside."
+    },
+    {
+      "start": 9.0,
+      "end": 13.0,
+      "text": " It's not what either of them expected."
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": " 50 degrees."
+    },
+    {
+      "start": 15.0,
+      "end": 20.0,
+      "text": " I'd like to change my statement."
+    },
+    {
+      "start": 20.0,
+      "end": 23.0,
+      "text": " At midnight, Maya came looking for a snack."
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": " Instead, she found a suspect."
+    },
+    {
+      "start": 25.0,
+      "end": 30.0,
+      "text": " She keeps the strawberry container closed and sets it aside for the trash."
+    },
+    {
+      "start": 30.0,
+      "end": 33.0,
+      "text": " The thermometer stays in the refrigerator."
+    },
+    {
+      "start": 33.0,
+      "end": 38.0,
+      "text": " This investigation needs evidence, not a hand pressed against a shiny door."
+    },
+    {
+      "start": 38.0,
+      "end": 40.0,
+      "text": " You felt cold enough."
+    },
+    {
+      "start": 40.0,
+      "end": 44.0,
+      "text": " Compared with your hand, that is a very generous inspection."
+    },
+    {
+      "start": 44.0,
+      "end": 51.0,
+      "text": " For food storage, the FDA recommends keeping a refrigerator at 40 degrees Fahrenheit or below."
+    },
+    {
+      "start": 51.0,
+      "end": 54.0,
+      "text": " An appliance thermometer helps check that."
+    },
+    {
+      "start": 54.0,
+      "end": 60.04,
+      "text": " 50 is above that target, but a reading right now cannot tell Maya how long the food has"
+    },
+    {
+      "start": 60.04,
+      "end": 63.480000000000004,
+      "text": " been warm or what caused the problem."
+    },
+    {
+      "start": 63.480000000000004,
+      "end": 65.12,
+      "text": " So you are not cleared."
+    },
+    {
+      "start": 65.12,
+      "end": 67.12,
+      "text": " Neither is your hand."
+    },
+    {
+      "start": 67.12,
+      "end": 69.8,
+      "text": " Maya opens the door again."
+    },
+    {
+      "start": 69.8,
+      "end": 72.2,
+      "text": " Containers are stacked like apartment buildings."
+    },
+    {
+      "start": 72.2,
+      "end": 76.48,
+      "text": " A large bag of vegetables sits in front of an air opening."
+    },
+    {
+      "start": 76.48,
+      "end": 78.36,
+      "text": " There is room for a grape."
+    },
+    {
+      "start": 78.36,
+      "end": 81.6,
+      "text": " There is not much room for anything to circulate."
+    },
+    {
+      "start": 81.60000000000001,
+      "end": 84.88000000000001,
+      "text": " You gave every container a home, you forgot the air."
+    },
+    {
+      "start": 84.88000000000001,
+      "end": 86.76,
+      "text": " I was being organized."
+    },
+    {
+      "start": 86.76,
+      "end": 88.88000000000001,
+      "text": " You organized a traffic jam."
+    },
+    {
+      "start": 88.88000000000001,
+      "end": 91.60000000000001,
+      "text": " Cold air needs space to circulate."
+    },
+    {
+      "start": 91.60000000000001,
+      "end": 97.78,
+      "text": " Maya consults the instructions for her refrigerator and makes room around its air openings."
+    },
+    {
+      "start": 97.78,
+      "end": 100.28,
+      "text": " She does not assume the job is done."
+    },
+    {
+      "start": 100.28,
+      "end": 103.64000000000001,
+      "text": " A tidy shelf is not a temperature reading."
+    },
+    {
+      "start": 103.64000000000001,
+      "end": 108.64000000000001,
+      "text": " After allowing time and checking again, the compartment is still too warm."
+    },
+    {
+      "start": 108.64,
+      "end": 111.88,
+      "text": " The refrigerator had an excellent explanation."
+    },
+    {
+      "start": 111.88,
+      "end": 114.44,
+      "text": " It did not have an adequate result."
+    },
+    {
+      "start": 114.44,
+      "end": 115.88,
+      "text": " Your traffic is moving."
+    },
+    {
+      "start": 115.88,
+      "end": 117.52,
+      "text": " Your temperature is not."
+    },
+    {
+      "start": 117.52,
+      "end": 120.68,
+      "text": " I think we need somebody with qualifications."
+    },
+    {
+      "start": 120.68,
+      "end": 125.4,
+      "text": " Meyer arranges service instead of guessing which part to replace."
+    },
+    {
+      "start": 125.4,
+      "end": 131.72,
+      "text": " Only food with a known safe storage history goes into another working refrigerator."
+    },
+    {
+      "start": 131.72,
+      "end": 136.44,
+      "text": " Questionable food does not get a second chance just because she can chill it again."
+    },
+    {
+      "start": 136.44,
+      "end": 140.06,
+      "text": " Then she photographs the shelves to document the problem."
+    },
+    {
+      "start": 140.06,
+      "end": 143.35999999999999,
+      "text": " Under the strawberry box, she finds a shopping receipt."
+    },
+    {
+      "start": 143.35999999999999,
+      "end": 146.3,
+      "text": " The date is two weeks earlier than she expected."
+    },
+    {
+      "start": 146.3,
+      "end": 147.94,
+      "text": " She checks her phone."
+    },
+    {
+      "start": 147.94,
+      "end": 153.38,
+      "text": " There is the same box in an old photograph behind the same unopened jar."
+    },
+    {
+      "start": 153.38,
+      "end": 155.46,
+      "text": " I thought I bought these recently."
+    },
+    {
+      "start": 155.46,
+      "end": 158.46,
+      "text": " You have moved them recently, several times."
+    },
+    {
+      "start": 158.46,
+      "end": 163.92,
+      "text": " The receipt is an age clue, not a safety certificate or an expiration rule."
+    },
+    {
+      "start": 163.92,
+      "end": 165.82,
+      "text": " It changes the question."
+    },
+    {
+      "start": 165.82,
+      "end": 169.32,
+      "text": " Maya was asking why cold food could go bad."
+    },
+    {
+      "start": 169.32,
+      "end": 173.35999999999999,
+      "text": " She had quietly assumed refrigeration would keep food new."
+    },
+    {
+      "start": 173.35999999999999,
+      "end": 175.76,
+      "text": " You were supposed to preserve them."
+    },
+    {
+      "start": 175.76,
+      "end": 178.35999999999999,
+      "text": " Preserve not provide a new childhood."
+    },
+    {
+      "start": 178.35999999999999,
+      "end": 182.16,
+      "text": " Proper refrigeration slows the growth of many bacteria."
+    },
+    {
+      "start": 182.16,
+      "end": 188.48,
+      "text": " It does not stop every kind of spoilage, and mold can grow even in a refrigerated space."
+    },
+    {
+      "start": 188.48,
+      "end": 192.76,
+      "text": " So the furry strawberries do not prove exactly what went wrong."
+    },
+    {
+      "start": 192.76,
+      "end": 196.54,
+      "text": " They do tell Maya that this box belongs in the trash."
+    },
+    {
+      "start": 196.54,
+      "end": 201.22,
+      "text": " She reaches behind the jar and finds a covered container of leftovers."
+    },
+    {
+      "start": 201.22,
+      "end": 203.66,
+      "text": " Nothing green, nothing fuzzy."
+    },
+    {
+      "start": 203.66,
+      "end": 206.26,
+      "text": " Finally, something that looks innocent."
+    },
+    {
+      "start": 206.26,
+      "end": 208.22,
+      "text": " She starts to lift the lid."
+    },
+    {
+      "start": 208.22,
+      "end": 209.62,
+      "text": " This looks fine."
+    },
+    {
+      "start": 209.62,
+      "end": 210.88,
+      "text": " So did I."
+    },
+    {
+      "start": 210.88,
+      "end": 212.14,
+      "text": " She stops."
+    },
+    {
+      "start": 212.14,
+      "end": 215.45999999999998,
+      "text": " Looking normal is not proof that food is safe."
+    },
+    {
+      "start": 215.45999999999998,
+      "end": 221.06,
+      "text": " Harmful bacteria do not have to announce themselves with a smell or a visible mess."
+    },
+    {
+      "start": 221.06,
+      "end": 226.42000000000002,
+      "text": " Maya cannot establish how these leftovers were stored, so she does not taste them to settle"
+    },
+    {
+      "start": 226.42000000000002,
+      "end": 227.98,
+      "text": " the argument."
+    },
+    {
+      "start": 227.98,
+      "end": 229.46,
+      "text": " Why did I keep this?"
+    },
+    {
+      "start": 229.46,
+      "end": 231.98,
+      "text": " I was hoping you remembered."
+    },
+    {
+      "start": 231.98,
+      "end": 234.98,
+      "text": " Another photograph supplies a different clue."
+    },
+    {
+      "start": 234.98,
+      "end": 237.82,
+      "text": " Grocery bags beside the kitchen door."
+    },
+    {
+      "start": 237.82,
+      "end": 241.3,
+      "text": " Maya remembers taking a call before putting them away."
+    },
+    {
+      "start": 241.3,
+      "end": 245.38,
+      "text": " The picture does not establish whether anything became unsafe."
+    },
+    {
+      "start": 245.38,
+      "end": 249.78,
+      "text": " It reminds her that food has a history before it reaches a shelf."
+    },
+    {
+      "start": 249.78,
+      "end": 253.94,
+      "text": " So even a working fridge cannot fix everything that happened outside it."
+    },
+    {
+      "start": 253.94,
+      "end": 255.58,
+      "text": " I am a refrigerator."
+    },
+    {
+      "start": 255.58,
+      "end": 258.58,
+      "text": " My time machine application was rejected."
+    },
+    {
+      "start": 258.58,
+      "end": 262.3,
+      "text": " Foods that need refrigeration should be put away promptly."
+    },
+    {
+      "start": 262.3,
+      "end": 264.66,
+      "text": " Follow their storage instructions."
+    },
+    {
+      "start": 264.66,
+      "end": 269.78,
+      "text": " Once food is questionable, a colder shelf is not a reason to gamble on it."
+    },
+    {
+      "start": 269.78,
+      "end": 273.78,
+      "text": " Maya discards the suspect food and cleans the spills."
+    },
+    {
+      "start": 273.78,
+      "end": 276.1,
+      "text": " The empty shelf is disappointing."
+    },
+    {
+      "start": 276.1,
+      "end": 278.14,
+      "text": " The alternative is worse."
+    },
+    {
+      "start": 278.14,
+      "end": 280.41999999999996,
+      "text": " I was trying not to waste food."
+    },
+    {
+      "start": 280.41999999999996,
+      "end": 283.94,
+      "text": " Then let us make the next groceries easier to find."
+    },
+    {
+      "start": 283.94,
+      "end": 287.38,
+      "text": " After service, Maya checks the thermometer again,"
+    },
+    {
+      "start": 287.38,
+      "end": 290.5,
+      "text": " allowing the compartment to settle as directed."
+    },
+    {
+      "start": 290.5,
+      "end": 292.82,
+      "text": " 38 degrees Fahrenheit."
+    },
+    {
+      "start": 292.82,
+      "end": 295.62,
+      "text": " She keeps monitoring instead of taking one reading"
+    },
+    {
+      "start": 295.62,
+      "end": 297.82,
+      "text": " as a lifetime guarantee."
+    },
+    {
+      "start": 297.82,
+      "end": 300.86,
+      "text": " This particular result does not tell every viewer"
+    },
+    {
+      "start": 300.86,
+      "end": 303.62,
+      "text": " which fault their refrigerator might have."
+    },
+    {
+      "start": 303.62,
+      "end": 305.3,
+      "text": " You really did need help."
+    },
+    {
+      "start": 305.3,
+      "end": 307.74,
+      "text": " And you really did have a museum drawer."
+    },
+    {
+      "start": 307.74,
+      "end": 311.72,
+      "text": " The old evidence does not return to the newly cold shelf."
+    },
+    {
+      "start": 311.72,
+      "end": 314.3,
+      "text": " Fresh groceries arrive instead."
+    },
+    {
+      "start": 314.3,
+      "end": 317.86,
+      "text": " Maya leaves room for air, keeps food covered in notes"
+    },
+    {
+      "start": 317.86,
+      "end": 319.94,
+      "text": " when she prepared the leftovers."
+    },
+    {
+      "start": 319.94,
+      "end": 322.26,
+      "text": " Those notes help her track time."
+    },
+    {
+      "start": 322.26,
+      "end": 324.46000000000004,
+      "text": " They do not replace storage directions"
+    },
+    {
+      "start": 324.46000000000004,
+      "end": 326.46000000000004,
+      "text": " or make a food safe."
+    },
+    {
+      "start": 326.46000000000004,
+      "end": 328.38,
+      "text": " No more mystery containers."
+    },
+    {
+      "start": 328.38,
+      "end": 330.46000000000004,
+      "text": " I will miss the suspense."
+    },
+    {
+      "start": 330.46000000000004,
+      "end": 334.0,
+      "text": " Maya takes one last photograph, clear shelves,"
+    },
+    {
+      "start": 334.0,
+      "end": 337.5,
+      "text": " covered food, the thermometer where she can check it,"
+    },
+    {
+      "start": 337.5,
+      "end": 342.9,
+      "text": " The refrigerator is finally cool enough, and she finally knows that cool is only part of"
+    },
+    {
+      "start": 342.9,
+      "end": 344.18,
+      "text": " the story."
+    },
+    {
+      "start": 344.18,
+      "end": 347.9,
+      "text": " She stands in the warm kitchen light, admiring her work."
+    },
+    {
+      "start": 347.9,
+      "end": 349.54,
+      "text": " Case closed."
+    },
+    {
+      "start": 349.54,
+      "end": 350.54,
+      "text": " Then close the door."
+    }
+  ],
+  "reference_words": 854,
+  "asr_words": 849,
+  "token_similarity": 0.9923664122137404,
+  "differences": [
+    {
+      "type": "replace",
+      "reference": "isn t",
+      "asr": "is in"
+    },
+    {
+      "type": "delete",
+      "reference": "fifty",
+      "asr": ""
+    },
+    {
+      "type": "delete",
+      "reference": "forty",
+      "asr": ""
+    },
+    {
+      "type": "delete",
+      "reference": "fifty",
+      "asr": ""
+    },
+    {
+      "type": "replace",
+      "reference": "maya",
+      "asr": "meyer"
+    },
+    {
+      "type": "delete",
+      "reference": "thirty eight",
+      "asr": ""
+    },
+    {
+      "type": "replace",
+      "reference": "and",
+      "asr": "in"
+    }
+  ],
+  "limitation": "Automatic recognition comparison, not human listening; transcription discrepancies are not by themselves proof of speech errors."
+}

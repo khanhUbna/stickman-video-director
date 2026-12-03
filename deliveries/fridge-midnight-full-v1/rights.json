@@ -1,0 +1,6 @@
+{
+  "images": "Original illustrations created with built-in image generation tool for requested production; no external paid image API.",
+  "voices": "Kokoro ONNX local CPU synthetic American voices, not impersonations. Matched preview content reused.",
+  "music": "Original locally composed/synthesized score and brief tones.",
+  "paid_api_calls": 0
+}
