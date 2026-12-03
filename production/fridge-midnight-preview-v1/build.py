@@ -5,6 +5,8 @@ import numpy as np,soundfile as sf,onnxruntime as ort,espeakng_loader
 from kokoro_onnx import Kokoro
 from kokoro_onnx.config import EspeakConfig
 P=Path(__file__).resolve().parent;A=P/'assets';ROOT=P.parents[1];D=ROOT/'deliveries/fridge-midnight-preview-v1';M=Path('/workspace/models/kokoro-v1')
+A.mkdir(parents=True,exist_ok=True);D.mkdir(parents=True,exist_ok=True)
+if not (A/'storyboard.png').exists():shutil.copy2(D/'storyboard.png',A/'storyboard.png')
 o=ort.SessionOptions();o.intra_op_num_threads=3;o.inter_op_num_threads=1;o.log_severity_level=3;ort.disable_telemetry_events()
 session=ort.InferenceSession(str(M/'kokoro-v1.0.onnx'),sess_options=o,providers=['CPUExecutionProvider']);k=Kokoro.from_session(session,str(M/'voices-v1.0.bin'),espeak_config=EspeakConfig(lib_path=espeakng_loader.get_library_path(),data_path=espeakng_loader.get_data_path()))
 voices={'MAYA':'af_heart','FRIDGE':'am_adam','NARRATOR':'am_michael'};rate=24000;turns=json.loads((P/'turns.json').read_text());segments=[]
