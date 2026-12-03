@@ -1,0 +1,28 @@
+[
+  {
+    "id": "S1",
+    "title": "Unravelling the hidden side of laundry: malodour, microbiome and pathogenome",
+    "year": 2025,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11809074/",
+    "type": "primary human wear-wash-dry study",
+    "funding": "Givaudan UK Ltd; funding/competinginterest declaration read",
+    "limits": "31preselectedmalodorous subjects,syntheticblend48hwear,30C householdwoolcycle,72h chamberdrying;humidityANDtemperaturevary. Not own experimentalproof."
+  },
+  {
+    "id": "S2",
+    "title": "Microbial Colonization, Biofilm Formation, and Malodour of Washing Machine Surfaces and Fabrics and the Evolution of Detergents in Response to Consumer Demands and Environmental Concerns",
+    "year": 2024,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11672837/",
+    "type": "review",
+    "funding": "Lubrizol collaboration/funding declared conflict",
+    "limits": "Fabric effects vary; contains contrary cotton/polyester findings. No product/brand recommended."
+  },
+  {
+    "id": "S3",
+    "title": "Microbial Odor Profile of Polyester and Cotton Clothes after a Fitness Session",
+    "year": 2014,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4249026/",
+    "type": "primary after-wear study",
+    "limits": "Background only; afterwear incubation, not controlledpost-washcomparison."
+  }
+]

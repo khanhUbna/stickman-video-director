@@ -1,0 +1,7 @@
+{
+  "artwork": "Original generated illustrations via built-in image generation tool for requested production, no external paid image API",
+  "voices": "Free local Kokoro ONNX synthetic American voices, no real-person impersonation",
+  "music": "Original locally composed procedural plucked score",
+  "effects": "Original locally synthesized gavel and recurring completion chime",
+  "paid_api_calls": 0
+}

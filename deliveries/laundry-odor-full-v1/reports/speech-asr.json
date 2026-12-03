@@ -1,0 +1,551 @@
+{
+  "model": "faster-whisper-base.en local CPU int8",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.32,
+      "text": " Same wash, same detergent, why does only this shirt stink?"
+    },
+    {
+      "start": 4.32,
+      "end": 10.82,
+      "text": " Maya holds up two shirts, one gets a satisfied nod, the other gets held as far from her face"
+    },
+    {
+      "start": 10.82,
+      "end": 16.72,
+      "text": " as her arm will allow, she was supposed to be leaving for work, now she is investigating"
+    },
+    {
+      "start": 16.72,
+      "end": 18.080000000000002,
+      "text": " a fabric."
+    },
+    {
+      "start": 18.080000000000002,
+      "end": 20.44,
+      "text": " You wash them together, explain."
+    },
+    {
+      "start": 20.44,
+      "end": 22.64,
+      "text": " Did they have the same kind of day?"
+    },
+    {
+      "start": 22.64,
+      "end": 24.52,
+      "text": " They were in the same basket."
+    },
+    {
+      "start": 24.52,
+      "end": 26.64,
+      "text": " That was not my question."
+    },
+    {
+      "start": 26.64,
+      "end": 29.72,
+      "text": " The first shirt spent an afternoon at a desk."
+    },
+    {
+      "start": 29.72,
+      "end": 35.24,
+      "text": " The second survived a workout, a trip home in a gym bag, and the evening Maya forgot the"
+    },
+    {
+      "start": 35.24,
+      "end": 36.96,
+      "text": " bag existed."
+    },
+    {
+      "start": 36.96,
+      "end": 39.879999999999995,
+      "text": " Same basket, very different stories."
+    },
+    {
+      "start": 39.879999999999995,
+      "end": 42.04,
+      "text": " Fine, this one worked harder."
+    },
+    {
+      "start": 42.04,
+      "end": 44.379999999999995,
+      "text": " That is why I bought performance fabric."
+    },
+    {
+      "start": 44.379999999999995,
+      "end": 45.879999999999995,
+      "text": " She checks the labels."
+    },
+    {
+      "start": 45.879999999999995,
+      "end": 48.019999999999996,
+      "text": " The everyday shirt is cotton."
+    },
+    {
+      "start": 48.019999999999996,
+      "end": 50.879999999999995,
+      "text": " The workout top is mostly polyester."
+    },
+    {
+      "start": 50.879999999999995,
+      "end": 55.0,
+      "text": " The expensive shirt suddenly has some explaining to do."
+    },
+    {
+      "start": 55.0,
+      "end": 56.36,
+      "text": " Performance at doing what?"
+    },
+    {
+      "start": 56.36,
+      "end": 57.36,
+      "text": " Drying quickly."
+    },
+    {
+      "start": 57.36,
+      "end": 60.36,
+      "text": " Excellent, did it say, cleaning itself?"
+    },
+    {
+      "start": 60.36,
+      "end": 67.0,
+      "text": " During wear, a shirt picks up skin secretions, microorganisms and substances that contribute"
+    },
+    {
+      "start": 67.0,
+      "end": 68.24,
+      "text": " to odor."
+    },
+    {
+      "start": 68.24,
+      "end": 71.44,
+      "text": " Its job does not end when the workout does."
+    },
+    {
+      "start": 71.44,
+      "end": 77.24,
+      "text": " Some odor-related substances cling particularly well to polyester, and some synthetic garments"
+    },
+    {
+      "start": 77.24,
+      "end": 80.16,
+      "text": " can retain more of them after washing."
+    },
+    {
+      "start": 80.16,
+      "end": 86.08,
+      "text": " That does not make every polyester shirt a problem, or every cotton shirt innocent."
+    },
+    {
+      "start": 86.08,
+      "end": 91.72,
+      "text": " After two pans after dinner, one held bread, the other held something oily."
+    },
+    {
+      "start": 91.72,
+      "end": 96.56,
+      "text": " Putting them through the same wash does not mean they started with the same mess."
+    },
+    {
+      "start": 96.56,
+      "end": 101.1,
+      "text": " It is an analogy, not a reason to wash your shirt with dish soap."
+    },
+    {
+      "start": 101.1,
+      "end": 103.08,
+      "text": " So the label explains it."
+    },
+    {
+      "start": 103.08,
+      "end": 104.16,
+      "text": " It is a clue."
+    },
+    {
+      "start": 104.16,
+      "end": 106.52,
+      "text": " You have not interrogated the rest of the day."
+    },
+    {
+      "start": 106.52,
+      "end": 108.12,
+      "text": " Fabric matters."
+    },
+    {
+      "start": 108.12,
+      "end": 112.56,
+      "text": " So do what happened to it, how it was washed, and what happened afterward."
+    },
+    {
+      "start": 112.56,
+      "end": 115.56,
+      "text": " Two shirts are not a controlled experiment."
+    },
+    {
+      "start": 115.56,
+      "end": 118.2,
+      "text": " Maya has enough evidence to keep looking,"
+    },
+    {
+      "start": 118.2,
+      "end": 122.16,
+      "text": " not enough to declare one material guilty forever."
+    },
+    {
+      "start": 122.16,
+      "end": 123.88,
+      "text": " Maya reaches for the detergent"
+    },
+    {
+      "start": 123.88,
+      "end": 125.92,
+      "text": " and starts filling another cap."
+    },
+    {
+      "start": 125.92,
+      "end": 127.72,
+      "text": " Then she keeps pouring."
+    },
+    {
+      "start": 127.72,
+      "end": 130.88,
+      "text": " The washing machine watches the level rise."
+    },
+    {
+      "start": 130.88,
+      "end": 134.04,
+      "text": " Are we cleaning a shirt or negotiating a surrender?"
+    },
+    {
+      "start": 134.04,
+      "end": 136.16,
+      "text": " Hotter water, more detergent."
+    },
+    {
+      "start": 136.16,
+      "end": 137.84,
+      "text": " One of those has to win."
+    },
+    {
+      "start": 137.84,
+      "end": 140.96,
+      "text": " She looks at the care label before turning the dial."
+    },
+    {
+      "start": 140.96,
+      "end": 142.84,
+      "text": " The garment has limits."
+    },
+    {
+      "start": 142.84,
+      "end": 144.88,
+      "text": " The detergent has directions."
+    },
+    {
+      "start": 144.88,
+      "end": 150.76,
+      "text": " She follows those instead of treating the biggest setting and the fullest cap as a diagnosis."
+    },
+    {
+      "start": 150.76,
+      "end": 156.64,
+      "text": " For the sweaty areas, she checks the product instructions for any suitable pretreatment."
+    },
+    {
+      "start": 156.64,
+      "end": 159.12,
+      "text": " After the wash, the top smells better."
+    },
+    {
+      "start": 159.12,
+      "end": 161.32,
+      "text": " Maya lifts it triumphantly."
+    },
+    {
+      "start": 161.32,
+      "end": 165.0,
+      "text": " For a moment, the investigation appears to be over."
+    },
+    {
+      "start": 165.0,
+      "end": 166.84,
+      "text": " They're fixed."
+    },
+    {
+      "start": 166.84,
+      "end": 169.04,
+      "text": " Later she reaches for the top again."
+    },
+    {
+      "start": 169.04,
+      "end": 170.92,
+      "text": " Her expression changes."
+    },
+    {
+      "start": 170.92,
+      "end": 172.51999999999998,
+      "text": " The smell is back."
+    },
+    {
+      "start": 172.52,
+      "end": 176.84,
+      "text": " The washing machine has not touched it since the successful sniff."
+    },
+    {
+      "start": 176.84,
+      "end": 179.48000000000002,
+      "text": " Something happened after the apparent victory."
+    },
+    {
+      "start": 179.48000000000002,
+      "end": 181.66000000000003,
+      "text": " It smelled better when it came out."
+    },
+    {
+      "start": 181.66000000000003,
+      "end": 183.84,
+      "text": " And what did you do after I finished it?"
+    },
+    {
+      "start": 183.84,
+      "end": 186.72,
+      "text": " The cotton shirt had been spread out to dry."
+    },
+    {
+      "start": 186.72,
+      "end": 192.28,
+      "text": " The workout top had ended up folded against damp towels on a crowded rack in a warm humid"
+    },
+    {
+      "start": 192.28,
+      "end": 193.28,
+      "text": " bathroom."
+    },
+    {
+      "start": 193.28,
+      "end": 195.52,
+      "text": " Maya checks a thick scene."
+    },
+    {
+      "start": 195.52,
+      "end": 197.08,
+      "text": " It is still damp."
+    },
+    {
+      "start": 197.08,
+      "end": 199.56,
+      "text": " Her comparison had matched the wash."
+    },
+    {
+      "start": 199.56,
+      "end": 202.0,
+      "text": " It had not matched the drying."
+    },
+    {
+      "start": 202.0,
+      "end": 207.2,
+      "text": " Researchers studying synthetic shirts have observed a similar kind of reversal under specific test"
+    },
+    {
+      "start": 207.2,
+      "end": 214.2,
+      "text": " conditions. Washing improved the odor, prolonged drying in a warmer, more humid chamber made"
+    },
+    {
+      "start": 214.2,
+      "end": 220.36,
+      "text": " it worse again. That does not prove what caused every smell in Maya's bathroom. It shows why"
+    },
+    {
+      "start": 220.36,
+      "end": 224.12,
+      "text": " the story cannot stop at the end of a wash cycle."
+    },
+    {
+      "start": 224.12,
+      "end": 227.84,
+      "text": " So I washed it, then gave the problem somewhere to continue."
+    },
+    {
+      "start": 227.84,
+      "end": 230.08,
+      "text": " You built a waiting room."
+    },
+    {
+      "start": 230.08,
+      "end": 231.72,
+      "text": " Maya checks her phone."
+    },
+    {
+      "start": 231.72,
+      "end": 235.8,
+      "text": " Earlier, the laundry reminder had gone off while she was busy."
+    },
+    {
+      "start": 235.8,
+      "end": 237.24,
+      "text": " She had dismissed it."
+    },
+    {
+      "start": 237.24,
+      "end": 239.12,
+      "text": " The wet clothes had waited."
+    },
+    {
+      "start": 239.12,
+      "end": 243.28,
+      "text": " Later, she had hurried through the hanging because she thought the important part was"
+    },
+    {
+      "start": 243.28,
+      "end": 244.92000000000002,
+      "text": " already finished."
+    },
+    {
+      "start": 244.92000000000002,
+      "end": 247.48000000000002,
+      "text": " You sound very innocent all of a sudden."
+    },
+    {
+      "start": 247.48000000000002,
+      "end": 249.12,
+      "text": " I can have problems too."
+    },
+    {
+      "start": 249.12,
+      "end": 250.76,
+      "text": " Check my care instructions."
+    },
+    {
+      "start": 250.76,
+      "end": 252.88,
+      "text": " One smelly shirt does not clear me."
+    },
+    {
+      "start": 252.88,
+      "end": 254.76,
+      "text": " It does not convict me either."
+    },
+    {
+      "start": 254.76000000000002,
+      "end": 259.24,
+      "text": " Washing machines can contribute microbes and odors to laundry."
+    },
+    {
+      "start": 259.24,
+      "end": 264.6,
+      "text": " Maya checks the accessible areas and maintenance directions for her model instead of assuming"
+    },
+    {
+      "start": 264.6,
+      "end": 268.32,
+      "text": " the drum is innocent because it looks shiny."
+    },
+    {
+      "start": 268.32,
+      "end": 271.96000000000004,
+      "text": " There is no single verdict hidden in one sniff."
+    },
+    {
+      "start": 271.96000000000004,
+      "end": 277.16,
+      "text": " For the next attempt, she follows the garment and product directions, uses an appropriate"
+    },
+    {
+      "start": 277.16,
+      "end": 282.16,
+      "text": " load, and makes sure the top can dry fully before it goes away."
+    },
+    {
+      "start": 282.16,
+      "end": 287.04,
+      "text": " This time, it gets space instead of being pressed against wet towels."
+    },
+    {
+      "start": 287.04,
+      "end": 291.62,
+      "text": " The next morning, Maya checks the fully dry top and tries it on."
+    },
+    {
+      "start": 291.62,
+      "end": 293.48,
+      "text": " No grimace this time."
+    },
+    {
+      "start": 293.48,
+      "end": 299.02000000000004,
+      "text": " She has changed several things, so this is not proof that one step caused everything."
+    },
+    {
+      "start": 299.02000000000004,
+      "end": 303.16,
+      "text": " But she finally understands the answer to her opening question."
+    },
+    {
+      "start": 303.16,
+      "end": 308.04,
+      "text": " Same wash did not mean the same fabric, the same history, or the same drying."
+    },
+    {
+      "start": 308.04,
+      "end": 313.76000000000005,
+      "text": " She puts the fully dry top on a hanger, then puts the detergent cap back on the bottle."
+    },
+    {
+      "start": 313.76000000000005,
+      "end": 315.72,
+      "text": " No victory speech."
+    },
+    {
+      "start": 315.72,
+      "end": 320.16,
+      "text": " Just a shirt that no longer gets introduced to a room before she does."
+    },
+    {
+      "start": 320.16,
+      "end": 322.28000000000003,
+      "text": " Next time, tell me when you're done."
+    },
+    {
+      "start": 322.28000000000003,
+      "end": 323.28000000000003,
+      "text": " I do."
+    },
+    {
+      "start": 323.28000000000003,
+      "end": 323.88,
+      "text": " You'll keep hitting snooze."
+    }
+  ],
+  "reference_words": 843,
+  "asr_words": 845,
+  "token_similarity": 0.9940758293838863,
+  "differences": [
+    {
+      "type": "replace",
+      "reference": "washed",
+      "asr": "wash"
+    },
+    {
+      "type": "replace",
+      "reference": "picture",
+      "asr": "after"
+    },
+    {
+      "type": "replace",
+      "reference": "there",
+      "asr": "they re"
+    },
+    {
+      "type": "replace",
+      "reference": "seam",
+      "asr": "scene"
+    },
+    {
+      "type": "insert",
+      "reference": "",
+      "asr": "ll"
+    }
+  ],
+  "limitation": "Automatic recognition comparison, not human listening; transcription discrepancies are not by themselves proof of speech errors."
+}

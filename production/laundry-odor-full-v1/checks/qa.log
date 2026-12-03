@@ -1,0 +1,29 @@
+{
+  "expected_duration": 326.53333333333336,
+  "shots": 62,
+  "generated_panels": 42,
+  "files": {
+    "en": {
+      "duration": "326.533333",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "frames": "9796",
+      "bytes": 14870415,
+      "full_decode": "pass",
+      "sha256": "de46548454272f4730b699f466a0c5001e086cd44a0050865fdda8f9bc957aeb"
+    },
+    "vi": {
+      "duration": "326.533333",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "frames": "9796",
+      "bytes": 15128952,
+      "full_decode": "pass",
+      "sha256": "632326fca86eec2425a4573f9c7305c0fbad600926081af279c0f3376d27c0d9"
+    }
+  },
+  "en_subtitle_cues": 118,
+  "vi_subtitle_cues": 109
+}

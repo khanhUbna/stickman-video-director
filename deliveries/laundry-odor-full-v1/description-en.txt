@@ -1,0 +1,21 @@
+Same wash. Same detergent. Why does only one shirt stink?
+
+Maya blames the washing machine. The machine asks what happened before the basket, and after the cycle stopped. A workout top, a damp seam and an ignored reminder keep changing the story.
+
+An illustrated comedy about fabric, wearing history, washing and drying. The judge appears only in Maya’s imagination. The rest of the case is in the laundry.
+
+0:00 Same wash. Different shirts.
+0:27 Before the basket
+1:01 What the fabric brings home
+2:02 The solution in the bottle
+2:47 After the machine stopped
+3:50 The ignored witness
+4:32 A different ending
+
+Research and limitations:
+Unravelling the hidden side of laundry: malodour, microbiome and pathogenome (2025)
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11809074/
+Microbial Colonization, Biofilm Formation, and Malodour of Washing Machine Surfaces and Fabrics (2024 review)
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11672837/
+
+Fictional educational storytelling, original illustrations and synthetic English voices. The research used selected participants, synthetic shirts and prolonged controlled-chamber drying; warmer and more humid conditions varied together. It does not establish one cause for every household laundry odor. Follow your garment, product and machine instructions. Research funding and scope are recorded in sources.json.
