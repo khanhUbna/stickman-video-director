@@ -1,0 +1,21 @@
+{
+  "en": {
+    "duration": 20,
+    "frames": 600,
+    "resolution": "1280x720",
+    "video": "h264",
+    "audio": "aac",
+    "decode": "PASS",
+    "sha256": "62e2111366ae6c141172ef6b9d13727e63d6ef3005414344bffac1a50a864f39"
+  },
+  "vi": {
+    "duration": 20,
+    "frames": 600,
+    "resolution": "1280x720",
+    "video": "h264",
+    "audio": "aac",
+    "decode": "PASS",
+    "sha256": "60f11c2fafca6ca564c57fca6f5f4c800561f1fe34fb99a6a3403f88155fcf0a"
+  },
+  "hook_end": 3.0628266666666666
+}

@@ -1,0 +1,14 @@
+{
+ "words": 35,
+ "paragraphs": 4,
+ "errors": [
+  "paragraph 0: 10 words (keep 30-75: one breath-group, one take)",
+  "paragraph 1: 12 words (keep 30-75: one breath-group, one take)",
+  "paragraph 2: 6 words (keep 30-75: one breath-group, one take)",
+  "paragraph 3: 7 words (keep 30-75: one breath-group, one take)",
+  "opening scores 38 on hookscore.py (need 60): 'The sun's gone. Why is my room still an oven?'"
+ ],
+ "warnings": [
+  "no turn near the middle - a question or a reversal around 45% resets attention"
+ ]
+}

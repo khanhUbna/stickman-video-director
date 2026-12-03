@@ -1,0 +1,7 @@
+{
+  "illustrations": "New original AI-generated illustrations made for this preview; no external artwork reused.",
+  "voice": "Free local Kokoro ONNX standard synthetic voices; existing local model/license records in repository.",
+  "music": "Original procedurally synthesized plucks and discovery tone in build.py; no external soundtrack.",
+  "paid_api_calls": 0,
+  "youtube_upload": false
+}

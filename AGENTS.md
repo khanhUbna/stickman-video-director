@@ -88,3 +88,11 @@ The creator adopted these six requirements on 2026-12-03. Apply them to new long
 6. An ending with impact: follow the memorable-ending requirements above, resolving the central story through an earned action, emotion, reversal or punchline.
 
 Before narration or video production, save a short editorial review of all six requirements with concrete script examples and any remaining weaknesses. These are creative review criteria, not a guarantee of views or retention. Preserve scientific accuracy and the creator's script approval workflow.
+
+
+## Separate identities for the creator’s channels
+
+- The creator explicitly requires distinct characters, scene designs and palettes for different channels. Share the source-based storytelling process, not cast/sets/branding. This is a creative identity requirement; do not claim mere visual similarity automatically violates YouTube policy.
+- **Objects on Trial:** retain Maya, the established expressive brown-skinned curly-haired woman, lilac/teal clothing and coral/teal domestic investigation style unless that channel’s brief changes it. Judge cameos belong to that format when appropriate.
+- **Everyday, Explained:** use a separate cast and brighter flat science-explainer design. Current new lead is Finn: male, round white stylized face, short navy hair, yellow tee/cobalt shorts, white shoes, navy outlines. Palette sky blue/lemon yellow/offwhite/navy. Read `production/hot-room-preview-v2/CHANNEL-IDENTITY.md`. Do not reuse Maya, her face/outfit, bedroom/kitchen/laundry sets or the courtroom look. This trial identity can be refined by creator review.
+- Preserve Psychology Facts defaults separately. Before each new production, identify the requested channel and check cast, palette, setting, props and voice against its own identity; do not silently transfer them between channels.

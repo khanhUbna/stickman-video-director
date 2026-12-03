@@ -1,0 +1,54 @@
+{
+  "duration": 20,
+  "speech": [
+    {
+      "speaker": "FINN",
+      "text": "The sun's gone. Why is my room still an oven?",
+      "vi": "Mặt trời lặn rồi. Sao phòng tôi vẫn như cái lò?",
+      "id": 0,
+      "start": 0.65216,
+      "end": 3.0628266666666666
+    },
+    {
+      "speaker": "NARRATOR",
+      "text": "Finn turns up the fan. He feels cooler. The thermometer doesn't budge.",
+      "vi": "Finn bật quạt mạnh hơn. Anh thấy mát hơn. Nhiệt kế vẫn chẳng nhúc nhích.",
+      "id": 1,
+      "start": 4.584533333333333,
+      "end": 8.232533333333333
+    },
+    {
+      "speaker": "FINN",
+      "text": "Where is the heat coming from?",
+      "vi": "Vậy nhiệt từ đâu ra?",
+      "id": 2,
+      "start": 10.949866666666665,
+      "end": 12.315199999999999
+    },
+    {
+      "speaker": "WALL",
+      "text": "Me. I've been saving it all day.",
+      "vi": "Tôi đây. Tôi tích nó cả ngày rồi.",
+      "id": 3,
+      "start": 15.90208,
+      "end": 17.608746666666665
+    }
+  ],
+  "cuts": [
+    0,
+    1.752,
+    4.484533333333333,
+    6.481493333333333,
+    10.849866666666665,
+    15.80208,
+    17.8,
+    20
+  ],
+  "spoken_duration": 9.130666666666666,
+  "voices": {
+    "FINN": "am_fenrir",
+    "WALL": "am_puck",
+    "NARRATOR": "am_eric"
+  },
+  "paid_calls": 0
+}
