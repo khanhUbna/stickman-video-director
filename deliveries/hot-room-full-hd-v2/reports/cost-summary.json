@@ -1,0 +1,12 @@
+{
+  "published_price_usd_per_million_characters": 30,
+  "official_pricing_url": "https://developers.openai.com/api/docs/models/tts-1-hd",
+  "requested_characters": 4227,
+  "requests": 32,
+  "saved_requests": 32,
+  "failed_requests": 0,
+  "automatic_retries": 0,
+  "estimated_usd": 0.12681,
+  "invoice_verified": false,
+  "note": "Actual invoice not accessed. New request explicitly asks for OpenAI/ChatGPT voice; older video budgets not reused."
+}

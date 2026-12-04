@@ -1,0 +1,20 @@
+{
+  "voice": "OpenAI tts-1-hd",
+  "voices": {
+    "NARRATOR": "alloy",
+    "FINN": "echo",
+    "WALL": "fable",
+    "FAN": "onyx"
+  },
+  "native_api_speed": 0.9,
+  "post_recording_time_stretch": false,
+  "requests": 32,
+  "characters": 4227,
+  "estimated_usd": 0.12681,
+  "billing_invoice_verified": false,
+  "authorization": "Current explicit user request for ChatGPT voice and moderate pacing. Older authorizations not reused.",
+  "music": "Original procedural music and tones synthesized locally in assemble.py.",
+  "images": "Previously approved original illustrations; re-extracted from storyboard sources, scaled for 1080p, no native-1080 artwork claim.",
+  "subtitles": "Newly rendered at 1920x1080, aligned to new speech.",
+  "youtube_upload": false
+}

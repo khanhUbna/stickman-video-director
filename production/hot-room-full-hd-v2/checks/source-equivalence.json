@@ -1,0 +1,14 @@
+{
+  "script_and_translation_exactly_match_previous": true,
+  "prior_independent_review_applies": true,
+  "old_runtime_seconds": 239.4,
+  "new_runtime_seconds": 305.0,
+  "old_audio_provider": "Kokoro local",
+  "new_audio_provider": "OpenAI tts-1-hd",
+  "native_api_speed": 0.9,
+  "post_recording_time_stretch": false,
+  "new_measured_spoken_wpm": 154.49481766054026,
+  "old_measured_spoken_wpm": 200.27341491616883,
+  "estimated_voice_usd": 0.12681,
+  "invoice_verified": false
+}

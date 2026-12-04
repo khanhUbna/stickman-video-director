@@ -1,0 +1,246 @@
+{
+  "user_instruction": "tôi thấy giọng đọc cũng hơi nhanh nữa. bạn hãy làm bản hd 1080 và dùng giọng đọc chatgpt cho hay và giọng đọc tốc độ vừa phải để hoàn chỉnh video để tôi đăng lên kênh",
+  "authorization_basis": "Current explicit user request for OpenAI/ChatGPT voice; old budgets are not reused.",
+  "model": "tts-1-hd",
+  "voices": {
+    "NARRATOR": "alloy",
+    "FINN": "echo",
+    "WALL": "fable",
+    "FAN": "onyx"
+  },
+  "speed": 0.9,
+  "pricing_source": "https://developers.openai.com/api/docs/models/tts-1-hd",
+  "usd_per_million_characters": 30,
+  "characters": 4227,
+  "estimated_usd": 0.12681,
+  "agent_execution_ceiling_usd": 0.2,
+  "ceiling_note": "Self-imposed execution ceiling, not claimed as a user-specified cap.",
+  "no_automatic_retry": true,
+  "billing_invoice_verified": false,
+  "requests": [
+    {
+      "turn": 0,
+      "speaker": "FINN",
+      "voice": "echo",
+      "characters": 45,
+      "estimated_usd": 0.00135
+    },
+    {
+      "turn": 1,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 129,
+      "estimated_usd": 0.00387
+    },
+    {
+      "turn": 2,
+      "speaker": "FINN",
+      "voice": "echo",
+      "characters": 30,
+      "estimated_usd": 0.0009
+    },
+    {
+      "turn": 3,
+      "speaker": "WALL",
+      "voice": "fable",
+      "characters": 32,
+      "estimated_usd": 0.00096
+    },
+    {
+      "turn": 4,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 203,
+      "estimated_usd": 0.00609
+    },
+    {
+      "turn": 5,
+      "speaker": "WALL",
+      "voice": "fable",
+      "characters": 48,
+      "estimated_usd": 0.00144
+    },
+    {
+      "turn": 6,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 172,
+      "estimated_usd": 0.00516
+    },
+    {
+      "turn": 7,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 191,
+      "estimated_usd": 0.00573
+    },
+    {
+      "turn": 8,
+      "speaker": "FINN",
+      "voice": "echo",
+      "characters": 56,
+      "estimated_usd": 0.00168
+    },
+    {
+      "turn": 9,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 220,
+      "estimated_usd": 0.0066
+    },
+    {
+      "turn": 10,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 188,
+      "estimated_usd": 0.00564
+    },
+    {
+      "turn": 11,
+      "speaker": "WALL",
+      "voice": "fable",
+      "characters": 34,
+      "estimated_usd": 0.00102
+    },
+    {
+      "turn": 12,
+      "speaker": "FINN",
+      "voice": "echo",
+      "characters": 34,
+      "estimated_usd": 0.00102
+    },
+    {
+      "turn": 13,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 206,
+      "estimated_usd": 0.00618
+    },
+    {
+      "turn": 14,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 198,
+      "estimated_usd": 0.00594
+    },
+    {
+      "turn": 15,
+      "speaker": "FAN",
+      "voice": "onyx",
+      "characters": 42,
+      "estimated_usd": 0.00126
+    },
+    {
+      "turn": 16,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 182,
+      "estimated_usd": 0.00546
+    },
+    {
+      "turn": 17,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 182,
+      "estimated_usd": 0.00546
+    },
+    {
+      "turn": 18,
+      "speaker": "FINN",
+      "voice": "echo",
+      "characters": 32,
+      "estimated_usd": 0.00096
+    },
+    {
+      "turn": 19,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 169,
+      "estimated_usd": 0.00507
+    },
+    {
+      "turn": 20,
+      "speaker": "WALL",
+      "voice": "fable",
+      "characters": 27,
+      "estimated_usd": 0.00081
+    },
+    {
+      "turn": 21,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 204,
+      "estimated_usd": 0.00612
+    },
+    {
+      "turn": 22,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 206,
+      "estimated_usd": 0.00618
+    },
+    {
+      "turn": 23,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 209,
+      "estimated_usd": 0.00627
+    },
+    {
+      "turn": 24,
+      "speaker": "FINN",
+      "voice": "echo",
+      "characters": 64,
+      "estimated_usd": 0.00192
+    },
+    {
+      "turn": 25,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 191,
+      "estimated_usd": 0.00573
+    },
+    {
+      "turn": 26,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 225,
+      "estimated_usd": 0.00675
+    },
+    {
+      "turn": 27,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 222,
+      "estimated_usd": 0.00666
+    },
+    {
+      "turn": 28,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 183,
+      "estimated_usd": 0.00549
+    },
+    {
+      "turn": 29,
+      "speaker": "NARRATOR",
+      "voice": "alloy",
+      "characters": 216,
+      "estimated_usd": 0.00648
+    },
+    {
+      "turn": 30,
+      "speaker": "WALL",
+      "voice": "fable",
+      "characters": 42,
+      "estimated_usd": 0.00126
+    },
+    {
+      "turn": 31,
+      "speaker": "FINN",
+      "voice": "echo",
+      "characters": 45,
+      "estimated_usd": 0.00135
+    }
+  ]
+}

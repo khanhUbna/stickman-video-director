@@ -1,0 +1,444 @@
+1
+00:00:00,250 --> 00:00:02,890
+The sun's gone. Why is my room still
+an oven?
+
+2
+00:00:03,602 --> 00:00:04,622
+Finn turns up the fan.
+
+3
+00:00:05,222 --> 00:00:07,722
+He feels cooler. The thermometer
+doesn't budge.
+
+4
+00:00:07,942 --> 00:00:09,902
+He checks the window. Dark outside.
+
+5
+00:00:10,602 --> 00:00:11,582
+Still roasting inside.
+
+6
+00:00:12,635 --> 00:00:13,955
+Where is the heat coming from?
+
+7
+00:00:15,057 --> 00:00:16,357
+Me. I've been saving it all day.
+
+8
+00:00:18,073 --> 00:00:21,088
+To understand that very unhelpful
+confession, rewind
+
+9
+00:00:21,113 --> 00:00:21,963
+to the afternoon.
+
+10
+00:00:22,653 --> 00:00:25,533
+Sunlight hits the building. Some
+energy is reflected.
+
+11
+00:00:26,213 --> 00:00:30,028
+Some is absorbed by the roof, the
+outside walls, and surfaces
+
+12
+00:00:30,053 --> 00:00:31,353
+inside the room.
+
+13
+00:00:32,092 --> 00:00:34,612
+You saw a sunny afternoon. I saw an
+opportunity.
+
+14
+00:00:35,708 --> 00:00:38,608
+Energy arriving through the day can
+warm those materials.
+
+15
+00:00:39,388 --> 00:00:42,723
+A sunlit floor doesn't stop existing
+when its patch of sunlight
+
+16
+00:00:42,748 --> 00:00:46,248
+disappears. Neither does the energy
+it has gained.
+
+17
+00:00:48,047 --> 00:00:48,907
+Now the sun sets.
+
+18
+00:00:50,087 --> 00:00:52,007
+Direct sunlight stops reaching this
+room.
+
+19
+00:00:52,487 --> 00:00:55,402
+But in this room, the warmed masonry
+is still warmer
+
+20
+00:00:55,427 --> 00:00:56,647
+than the indoor air.
+
+21
+00:00:57,207 --> 00:01:00,247
+It can keep transferring energy into
+the room after dark.
+
+22
+00:01:01,552 --> 00:01:02,932
+So sunset clocks you out.
+
+23
+00:01:03,272 --> 00:01:04,712
+It doesn't clock the wall out.
+
+24
+00:01:06,235 --> 00:01:07,435
+Think of a mug of hot tea.
+
+25
+00:01:08,535 --> 00:01:10,475
+Turning off the kettle doesn't make
+the tea cold.
+
+26
+00:01:11,415 --> 00:01:12,995
+Energy has to leave the tea.
+
+27
+00:01:14,095 --> 00:01:17,175
+The same basic idea applies to
+warmed building materials,
+
+28
+00:01:17,875 --> 00:01:20,815
+although a building is much more
+complicated than a mug.
+
+29
+00:01:21,754 --> 00:01:24,629
+How much energy a material stores as
+it warms depends
+
+30
+00:01:24,654 --> 00:01:28,094
+on its mass, its material, and the
+temperature change.
+
+31
+00:01:29,114 --> 00:01:31,094
+So a room is more than a box of air.
+
+32
+00:01:31,354 --> 00:01:34,174
+Its floor, walls and furniture
+matter too.
+
+33
+00:01:35,064 --> 00:01:36,704
+I prefer the term thermal battery.
+
+34
+00:01:37,792 --> 00:01:39,492
+Your customer service is terrible.
+
+35
+00:01:40,519 --> 00:01:42,939
+This isn't the whole explanation for
+every hot room.
+
+36
+00:01:43,479 --> 00:01:47,074
+Weather, sunlight, ventilation and
+the building itself all
+
+37
+00:01:47,099 --> 00:01:51,574
+matter. But it explains why darkness
+outside doesn't instantly cancel
+
+38
+00:01:51,599 --> 00:01:53,079
+a hot afternoon indoors.
+
+39
+00:01:54,758 --> 00:01:55,798
+Finn looks at the fan.
+
+40
+00:01:56,918 --> 00:02:00,493
+If the wall is warming the room, why
+did the fan make him feel
+
+41
+00:02:00,518 --> 00:02:02,838
+better without visibly changing the
+thermometer?
+
+42
+00:02:03,898 --> 00:02:07,218
+Because cooling a person and cooling
+a room are different jobs.
+
+43
+00:02:08,666 --> 00:02:10,886
+Finally. Somebody read my job
+description.
+
+44
+00:02:11,907 --> 00:02:15,727
+Here, moving air helps Finn transfer
+heat away from his skin.
+
+45
+00:02:16,507 --> 00:02:19,187
+Evaporating sweat also takes energy
+from his body.
+
+46
+00:02:19,907 --> 00:02:23,182
+That can feel wonderfully cool, even
+while the room's air stays
+
+47
+00:02:23,207 --> 00:02:23,937
+warm.
+
+48
+00:02:24,703 --> 00:02:28,778
+But this fan is circulating indoor
+air, not bringing cooler air
+
+49
+00:02:28,803 --> 00:02:31,083
+in from outside. It isn't a
+refrigerator.
+
+50
+00:02:31,943 --> 00:02:35,458
+And in extreme heat or high
+humidity, a fan is no guarantee
+
+51
+00:02:35,483 --> 00:02:36,643
+of safe cooling.
+
+52
+00:02:37,653 --> 00:02:39,233
+Fine. I'll just open the window.
+
+53
+00:02:40,558 --> 00:02:42,418
+He opens it. A breeze arrives.
+
+54
+00:02:43,178 --> 00:02:44,218
+So does more warm air.
+
+55
+00:02:44,798 --> 00:02:46,878
+Outside has not cooled below the
+room yet.
+
+56
+00:02:47,678 --> 00:02:50,633
+Finn has confused the absence of
+sunshine with the presence
+
+57
+00:02:50,658 --> 00:02:51,508
+of cold air.
+
+58
+00:02:52,494 --> 00:02:53,534
+Night is not a temperature.
+
+59
+00:02:54,666 --> 00:02:57,920
+If the air coming in is hotter than
+the room, opening a window
+
+60
+00:02:57,946 --> 00:03:01,046
+is not a reliable way to lower the
+room's temperature.
+
+61
+00:03:01,806 --> 00:03:03,966
+A breeze may still feel pleasant on
+skin.
+
+62
+00:03:05,146 --> 00:03:07,586
+That doesn't mean it is carrying
+cooler air.
+
+63
+00:03:08,420 --> 00:03:12,756
+Later, cooler outdoor air can help
+carry warmth out, if opening
+
+64
+00:03:12,781 --> 00:03:14,360
+windows is safe and practical.
+
+65
+00:03:15,560 --> 00:03:18,781
+But changing the air doesn't
+instantly cool every surface.
+
+66
+00:03:19,520 --> 00:03:22,160
+The walls and floor can still be
+giving energy back.
+
+67
+00:03:23,479 --> 00:03:26,119
+There's another reason the room can
+still feel warm.
+
+68
+00:03:26,899 --> 00:03:29,574
+Warm surfaces exchange infrared
+radiation
+
+69
+00:03:29,599 --> 00:03:32,159
+with their surroundings, including
+you.
+
+70
+00:03:32,639 --> 00:03:35,714
+You don't have to touch a wall for
+its temperature to affect
+
+71
+00:03:35,739 --> 00:03:36,589
+your comfort.
+
+72
+00:03:38,331 --> 00:03:41,951
+So I fixed the air, but the room
+still has yesterday's attitude.
+
+73
+00:03:43,017 --> 00:03:45,097
+Not yesterday. Earlier today.
+
+74
+00:03:46,017 --> 00:03:47,577
+And there's the real shift in the
+story.
+
+75
+00:03:48,037 --> 00:03:50,457
+Finn has been trying to remove heat
+at bedtime.
+
+76
+00:03:50,997 --> 00:03:53,992
+Some of the most useful work could
+have started before the room
+
+77
+00:03:54,017 --> 00:03:54,867
+got hot.
+
+78
+00:03:55,964 --> 00:03:58,964
+Before sunlight pours through the
+window, shade it where you can.
+
+79
+00:04:00,164 --> 00:04:02,684
+Close suitable curtains or blinds
+against the sun.
+
+80
+00:04:03,344 --> 00:04:07,479
+If outside is hotter, keep that hot
+air from pouring in, while
+
+81
+00:04:07,504 --> 00:04:10,104
+following the ventilation needs of
+your home.
+
+82
+00:04:11,747 --> 00:04:15,522
+When outside becomes cooler, safe
+ventilation can help release
+
+83
+00:04:15,547 --> 00:04:19,507
+heat. Turn off unnecessary heat-
+producing appliances.
+
+84
+00:04:20,527 --> 00:04:23,862
+And if the home stays dangerously
+hot, find somewhere cooler
+
+85
+00:04:23,887 --> 00:04:26,587
+rather than treating a fan as a
+rescue plan.
+
+86
+00:04:27,529 --> 00:04:30,349
+None of this promises a cool room in
+every building or climate.
+
+87
+00:04:30,989 --> 00:04:34,989
+It gives Finn a better question. Not
+just, why am I hot now?
+
+88
+00:04:35,849 --> 00:04:39,329
+But, where did this energy come
+from, and where can it go?
+
+89
+00:04:40,879 --> 00:04:43,874
+The next afternoon, Finn notices
+sunlight approaching
+
+90
+00:04:43,899 --> 00:04:45,039
+the bedroom window.
+
+91
+00:04:45,699 --> 00:04:48,814
+This time, he closes the blinds
+before the bright patch reaches
+
+92
+00:04:48,839 --> 00:04:51,939
+the floor. No miracle temperature
+drop.
+
+93
+00:04:52,499 --> 00:04:54,419
+Just less sunlight entering that
+room.
+
+94
+00:04:56,065 --> 00:04:58,425
+Hey. I was going to save that for
+tonight.
+
+95
+00:04:59,292 --> 00:05:01,632
+I know. That's why I'm canceling the
+deposit.

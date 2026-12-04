@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI tts-1-hd",
+  "voices": {
+    "NARRATOR": "alloy",
+    "FINN": "echo",
+    "WALL": "fable",
+    "FAN": "onyx"
+  },
+  "native_api_speed": 0.9,
+  "post_processing_time_stretch": false,
+  "paid_calls": 32,
+  "estimated_usd": 0.12681,
+  "invoice_verified": false,
+  "duration": 303.16991666666667,
+  "spoken_seconds": 286.999918
+}

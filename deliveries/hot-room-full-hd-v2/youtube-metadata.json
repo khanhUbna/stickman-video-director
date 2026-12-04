@@ -1,0 +1,69 @@
+{
+  "title": "Why Is Your Room Still Hot After Sunset?",
+  "description": "Why is your room still hot after sunset—and why doesn't a fan cool the room?\nA bedroom that stays hot at night has a story that started hours earlier.\n\nFinn tries the fan. Then the window. Then the wall starts talking.\nA funny illustrated science story about stored thermal energy, moving air,\ninfrared radiation, and why cooling your body isn't the same as cooling a room.\n\nCHAPTERS\n0:00 The room after sunset\n0:18 The afternoon rewind\n1:06 The room stores energy\n1:54 What the fan actually cools\n2:40 The window trap\n3:23 Warm surfaces, invisible exchange\n3:55 Help the room before bedtime\n4:40 Canceling the deposit\n\nFictional educational storytelling, not a real temperature experiment.\nThe 86°F display is illustrative, not a safety threshold. Buildings, weather\nand ventilation differ; no method here guarantees safe cooling in every home.\nIf your home stays dangerously hot, find somewhere cooler and follow local advice.\n\nNarration is AI-generated using OpenAI TTS. English speech with English or\nVietnamese subtitles. Original illustrated story and original background music.\n\nSOURCES\nhttps://openstax.org/books/college-physics-2e/pages/14-2-temperature-change-and-heat-capacity\nhttps://openstax.org/books/college-physics-2e/pages/14-6-convection\nhttps://openstax.org/books/college-physics-2e/pages/13-6-humidity-evaporation-and-boiling\nhttps://openstax.org/books/college-physics-2e/pages/14-7-radiation\nhttps://www.gov.uk/government/publications/beat-the-heat-resources-for-hot-weather/beat-the-heat-keep-cool-at-home-checklist\n\n#EverydayScience #Explained #ScienceAnimation\n",
+  "language": "en-US",
+  "category_id": "27",
+  "category_name": "Education",
+  "made_for_kids": false,
+  "audience_note": "General educational audience; draft setting for creator review.",
+  "tags": [
+    "why is my room hot",
+    "hot bedroom at night",
+    "room hot after sunset",
+    "fan cooling",
+    "thermal energy",
+    "heat transfer",
+    "thermal mass",
+    "home ventilation",
+    "infrared radiation",
+    "everyday science",
+    "Everyday Explained"
+  ],
+  "search_queries": [
+    "why is my room still hot after sunset",
+    "bedroom stays hot at night",
+    "why doesnt a fan cool the room"
+  ],
+  "chapters": [
+    {
+      "time": 0,
+      "title": "The room after sunset"
+    },
+    {
+      "time": 18,
+      "title": "The afternoon rewind"
+    },
+    {
+      "time": 66,
+      "title": "The room stores energy"
+    },
+    {
+      "time": 114,
+      "title": "What the fan actually cools"
+    },
+    {
+      "time": 160,
+      "title": "The window trap"
+    },
+    {
+      "time": 203,
+      "title": "Warm surfaces, invisible exchange"
+    },
+    {
+      "time": 235,
+      "title": "Help the room before bedtime"
+    },
+    {
+      "time": 280,
+      "title": "Canceling the deposit"
+    }
+  ],
+  "status": "Draft metadata only; no YouTube upload",
+  "measured_duration_seconds": 305.0,
+  "illustrated_frames": 48,
+  "cuts": 57,
+  "resolution": "1920x1080",
+  "native_illustration_resolution": false,
+  "voice_provider": "OpenAI tts-1-hd",
+  "voice_speed": 0.9
+}

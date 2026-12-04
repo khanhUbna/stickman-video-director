@@ -1,0 +1,4666 @@
+{
+  "model": "faster-whisper-base.en local CPU",
+  "method": "Per utterance speech recognition; exact source words mapped to recognized timestamps, missing tokens interpolated. No speech time stretching.",
+  "token_similarity": 0.9919137466307277,
+  "utterances": [
+    {
+      "id": 0,
+      "similarity": 0.9,
+      "recognized": "The sun's gone. Why is my room still in oven?",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.25,
+          "end": 0.31,
+          "asr_matched": true
+        },
+        {
+          "word": "sun's",
+          "start": 0.31,
+          "end": 0.65,
+          "asr_matched": true
+        },
+        {
+          "word": "gone.",
+          "start": 0.65,
+          "end": 0.91,
+          "asr_matched": true
+        },
+        {
+          "word": "Why",
+          "start": 1.47,
+          "end": 1.57,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 1.57,
+          "end": 1.73,
+          "asr_matched": true
+        },
+        {
+          "word": "my",
+          "start": 1.73,
+          "end": 1.87,
+          "asr_matched": true
+        },
+        {
+          "word": "room",
+          "start": 1.87,
+          "end": 2.1100000000000003,
+          "asr_matched": true
+        },
+        {
+          "word": "still",
+          "start": 2.1100000000000003,
+          "end": 2.45,
+          "asr_matched": true
+        },
+        {
+          "word": "an",
+          "start": 2.38,
+          "end": 2.65,
+          "asr_matched": false
+        },
+        {
+          "word": "oven?",
+          "start": 2.65,
+          "end": 2.89,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "similarity": 1.0,
+      "recognized": "Finn turns up the fan. He feels cooler. The thermometer doesn't budge. He checks the window? Dark outside, still roasting inside.",
+      "words": [
+        {
+          "word": "Finn",
+          "start": 3.602208333333333,
+          "end": 3.742208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "turns",
+          "start": 3.742208333333333,
+          "end": 4.082208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "up",
+          "start": 4.082208333333333,
+          "end": 4.222208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 4.222208333333333,
+          "end": 4.362208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "fan.",
+          "start": 4.362208333333333,
+          "end": 4.622208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "He",
+          "start": 5.222208333333333,
+          "end": 5.262208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "feels",
+          "start": 5.262208333333333,
+          "end": 5.542208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "cooler.",
+          "start": 5.542208333333333,
+          "end": 5.882208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "The",
+          "start": 6.422208333333333,
+          "end": 6.432208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "thermometer",
+          "start": 6.422208333333333,
+          "end": 6.802208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "doesn't",
+          "start": 6.802208333333333,
+          "end": 7.302208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "budge.",
+          "start": 7.302208333333333,
+          "end": 7.722208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "He",
+          "start": 7.942208333333333,
+          "end": 8.002208333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "checks",
+          "start": 8.002208333333334,
+          "end": 8.202208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 8.202208333333333,
+          "end": 8.442208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "window.",
+          "start": 8.442208333333333,
+          "end": 8.702208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "Dark",
+          "start": 9.582208333333334,
+          "end": 9.592208333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "outside.",
+          "start": 9.582208333333334,
+          "end": 9.902208333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "Still",
+          "start": 10.602208333333333,
+          "end": 10.822208333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "roasting",
+          "start": 10.822208333333332,
+          "end": 11.302208333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "inside.",
+          "start": 11.302208333333333,
+          "end": 11.582208333333334,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "similarity": 1.0,
+      "recognized": "Where is the heat coming from?",
+      "words": [
+        {
+          "word": "Where",
+          "start": 12.635000000000002,
+          "end": 12.795000000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 12.795000000000002,
+          "end": 12.935000000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 12.935000000000002,
+          "end": 13.075000000000001,
+          "asr_matched": true
+        },
+        {
+          "word": "heat",
+          "start": 13.075000000000001,
+          "end": 13.295000000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "coming",
+          "start": 13.295000000000002,
+          "end": 13.655000000000001,
+          "asr_matched": true
+        },
+        {
+          "word": "from?",
+          "start": 13.655000000000001,
+          "end": 13.955000000000002,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "similarity": 1.0,
+      "recognized": "Me, I've been saving it all day.",
+      "words": [
+        {
+          "word": "Me.",
+          "start": 15.056666666666668,
+          "end": 15.176666666666668,
+          "asr_matched": true
+        },
+        {
+          "word": "I've",
+          "start": 15.236666666666668,
+          "end": 15.336666666666668,
+          "asr_matched": true
+        },
+        {
+          "word": "been",
+          "start": 15.336666666666668,
+          "end": 15.456666666666669,
+          "asr_matched": true
+        },
+        {
+          "word": "saving",
+          "start": 15.456666666666669,
+          "end": 15.716666666666669,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 15.716666666666669,
+          "end": 15.996666666666668,
+          "asr_matched": true
+        },
+        {
+          "word": "all",
+          "start": 15.996666666666668,
+          "end": 16.13666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "day.",
+          "start": 16.13666666666667,
+          "end": 16.35666666666667,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "similarity": 1.0,
+      "recognized": "To understand that very unhelpful confession, rewind to the afternoon. Sunlight hits the building. Some energy is reflected. Some is absorbed by the roof, the outside walls, and surfaces inside the room.",
+      "words": [
+        {
+          "word": "To",
+          "start": 18.073333333333334,
+          "end": 18.153333333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "understand",
+          "start": 18.153333333333332,
+          "end": 18.473333333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "that",
+          "start": 18.473333333333333,
+          "end": 18.913333333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "very",
+          "start": 18.913333333333334,
+          "end": 19.193333333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "unhelpful",
+          "start": 19.193333333333335,
+          "end": 19.813333333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "confession,",
+          "start": 19.813333333333333,
+          "end": 20.493333333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "rewind",
+          "start": 20.693333333333335,
+          "end": 21.113333333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 21.113333333333333,
+          "end": 21.353333333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 21.353333333333335,
+          "end": 21.433333333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "afternoon.",
+          "start": 21.433333333333334,
+          "end": 21.913333333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "Sunlight",
+          "start": 22.653333333333336,
+          "end": 23.113333333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "hits",
+          "start": 23.113333333333333,
+          "end": 23.333333333333336,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 23.333333333333336,
+          "end": 23.553333333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "building.",
+          "start": 23.553333333333335,
+          "end": 23.873333333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "Some",
+          "start": 24.473333333333336,
+          "end": 24.653333333333336,
+          "asr_matched": true
+        },
+        {
+          "word": "energy",
+          "start": 24.653333333333336,
+          "end": 24.973333333333336,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 24.973333333333336,
+          "end": 25.233333333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "reflected.",
+          "start": 25.233333333333334,
+          "end": 25.533333333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "Some",
+          "start": 26.213333333333335,
+          "end": 26.413333333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 26.413333333333334,
+          "end": 26.573333333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "absorbed",
+          "start": 26.573333333333334,
+          "end": 26.85333333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "by",
+          "start": 26.85333333333333,
+          "end": 27.273333333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 27.273333333333333,
+          "end": 27.393333333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "roof,",
+          "start": 27.393333333333334,
+          "end": 27.653333333333336,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 28.213333333333335,
+          "end": 28.273333333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "outside",
+          "start": 28.273333333333333,
+          "end": 28.453333333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "walls,",
+          "start": 28.453333333333333,
+          "end": 29.033333333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 29.473333333333336,
+          "end": 29.653333333333336,
+          "asr_matched": true
+        },
+        {
+          "word": "surfaces",
+          "start": 29.653333333333336,
+          "end": 30.053333333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "inside",
+          "start": 30.053333333333335,
+          "end": 30.593333333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 30.593333333333334,
+          "end": 31.133333333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "room.",
+          "start": 31.133333333333333,
+          "end": 31.35333333333333,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "similarity": 1.0,
+      "recognized": "You saw a sunny afternoon. I saw an opportunity.",
+      "words": [
+        {
+          "word": "You",
+          "start": 32.09220833333333,
+          "end": 32.17220833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "saw",
+          "start": 32.17220833333333,
+          "end": 32.35220833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 32.35220833333333,
+          "end": 32.472208333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "sunny",
+          "start": 32.472208333333334,
+          "end": 32.67220833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "afternoon.",
+          "start": 32.67220833333333,
+          "end": 33.17220833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "I",
+          "start": 33.75220833333333,
+          "end": 33.87220833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "saw",
+          "start": 33.87220833333333,
+          "end": 34.112208333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "an",
+          "start": 34.112208333333335,
+          "end": 34.27220833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "opportunity.",
+          "start": 34.27220833333333,
+          "end": 34.612208333333335,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "similarity": 1.0,
+      "recognized": "Energy arriving through the day can warm those materials. A sunlit floor doesn't stop existing when its patch of sunlight disappears. Neither does the energy it has gained.",
+      "words": [
+        {
+          "word": "Energy",
+          "start": 35.70833333333333,
+          "end": 36.008333333333326,
+          "asr_matched": true
+        },
+        {
+          "word": "arriving",
+          "start": 36.008333333333326,
+          "end": 36.40833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "through",
+          "start": 36.40833333333333,
+          "end": 36.78833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 36.78833333333333,
+          "end": 36.96833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "day",
+          "start": 36.96833333333333,
+          "end": 37.20833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 37.20833333333333,
+          "end": 37.508333333333326,
+          "asr_matched": true
+        },
+        {
+          "word": "warm",
+          "start": 37.508333333333326,
+          "end": 37.90833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "those",
+          "start": 37.90833333333333,
+          "end": 38.188333333333325,
+          "asr_matched": true
+        },
+        {
+          "word": "materials.",
+          "start": 38.188333333333325,
+          "end": 38.60833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "A",
+          "start": 39.38833333333333,
+          "end": 39.398333333333326,
+          "asr_matched": true
+        },
+        {
+          "word": "sunlit",
+          "start": 39.38833333333333,
+          "end": 39.80833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "floor",
+          "start": 39.80833333333333,
+          "end": 40.04833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "doesn't",
+          "start": 40.04833333333333,
+          "end": 40.508333333333326,
+          "asr_matched": true
+        },
+        {
+          "word": "stop",
+          "start": 40.508333333333326,
+          "end": 40.80833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "existing",
+          "start": 40.80833333333333,
+          "end": 41.06833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "when",
+          "start": 41.06833333333333,
+          "end": 41.828333333333326,
+          "asr_matched": true
+        },
+        {
+          "word": "its",
+          "start": 41.828333333333326,
+          "end": 41.96833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "patch",
+          "start": 41.96833333333333,
+          "end": 42.26833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "of",
+          "start": 42.26833333333333,
+          "end": 42.508333333333326,
+          "asr_matched": true
+        },
+        {
+          "word": "sunlight",
+          "start": 42.508333333333326,
+          "end": 42.74833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "disappears.",
+          "start": 42.74833333333333,
+          "end": 43.38833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "Neither",
+          "start": 44.228333333333325,
+          "end": 44.38833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "does",
+          "start": 44.38833333333333,
+          "end": 44.96833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 44.96833333333333,
+          "end": 45.12833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "energy",
+          "start": 45.12833333333333,
+          "end": 45.46833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 45.46833333333333,
+          "end": 45.868333333333325,
+          "asr_matched": true
+        },
+        {
+          "word": "has",
+          "start": 45.868333333333325,
+          "end": 46.02833333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "gained.",
+          "start": 46.02833333333333,
+          "end": 46.24833333333333,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "similarity": 1.0,
+      "recognized": "Now the sun sets. Direct sunlight stops reaching this room, but in this room the warmed masonry is still warmer than the indoor air. It can keep transferring energy into the room after dark.",
+      "words": [
+        {
+          "word": "Now",
+          "start": 48.04666666666667,
+          "end": 48.18666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 48.18666666666667,
+          "end": 48.36666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "sun",
+          "start": 48.36666666666667,
+          "end": 48.54666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "sets.",
+          "start": 48.54666666666667,
+          "end": 48.906666666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "Direct",
+          "start": 50.086666666666666,
+          "end": 50.096666666666664,
+          "asr_matched": true
+        },
+        {
+          "word": "sunlight",
+          "start": 50.086666666666666,
+          "end": 50.42666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "stops",
+          "start": 50.42666666666667,
+          "end": 51.026666666666664,
+          "asr_matched": true
+        },
+        {
+          "word": "reaching",
+          "start": 51.026666666666664,
+          "end": 51.36666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "this",
+          "start": 51.36666666666667,
+          "end": 51.68666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "room.",
+          "start": 51.68666666666667,
+          "end": 52.00666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "But",
+          "start": 52.486666666666665,
+          "end": 52.626666666666665,
+          "asr_matched": true
+        },
+        {
+          "word": "in",
+          "start": 52.626666666666665,
+          "end": 52.766666666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "this",
+          "start": 52.766666666666666,
+          "end": 52.88666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "room,",
+          "start": 52.88666666666667,
+          "end": 53.20666666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 53.20666666666666,
+          "end": 53.406666666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "warmed",
+          "start": 53.406666666666666,
+          "end": 53.74666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "masonry",
+          "start": 53.74666666666667,
+          "end": 54.18666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 54.18666666666667,
+          "end": 54.68666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "still",
+          "start": 54.68666666666667,
+          "end": 54.986666666666665,
+          "asr_matched": true
+        },
+        {
+          "word": "warmer",
+          "start": 54.986666666666665,
+          "end": 55.42666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "than",
+          "start": 55.42666666666667,
+          "end": 55.946666666666665,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 55.946666666666665,
+          "end": 56.04666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "indoor",
+          "start": 56.04666666666667,
+          "end": 56.266666666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "air.",
+          "start": 56.266666666666666,
+          "end": 56.64666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "It",
+          "start": 57.20666666666666,
+          "end": 57.24666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 57.24666666666667,
+          "end": 57.36666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "keep",
+          "start": 57.36666666666667,
+          "end": 57.54666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "transferring",
+          "start": 57.54666666666667,
+          "end": 58.126666666666665,
+          "asr_matched": true
+        },
+        {
+          "word": "energy",
+          "start": 58.126666666666665,
+          "end": 58.54666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "into",
+          "start": 58.54666666666667,
+          "end": 59.086666666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 59.086666666666666,
+          "end": 59.346666666666664,
+          "asr_matched": true
+        },
+        {
+          "word": "room",
+          "start": 59.346666666666664,
+          "end": 59.56666666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "after",
+          "start": 59.56666666666666,
+          "end": 59.96666666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "dark.",
+          "start": 59.96666666666667,
+          "end": 60.24666666666667,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "similarity": 1.0,
+      "recognized": "So Sunset clocks you out, it doesn't clock the wall out.",
+      "words": [
+        {
+          "word": "So",
+          "start": 61.55166666666667,
+          "end": 61.67166666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "sunset",
+          "start": 61.67166666666667,
+          "end": 61.93166666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "clocks",
+          "start": 61.93166666666667,
+          "end": 62.45166666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 62.45166666666667,
+          "end": 62.711666666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "out.",
+          "start": 62.711666666666666,
+          "end": 62.93166666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "It",
+          "start": 63.27166666666667,
+          "end": 63.35166666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "doesn't",
+          "start": 63.35166666666667,
+          "end": 63.69166666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "clock",
+          "start": 63.69166666666667,
+          "end": 63.93166666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 63.93166666666667,
+          "end": 64.19166666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "wall",
+          "start": 64.19166666666666,
+          "end": 64.37166666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "out.",
+          "start": 64.37166666666667,
+          "end": 64.71166666666667,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "similarity": 1.0,
+      "recognized": "Think of a mug of hot tea. Turning off the kettle doesn't make the tea cold. Energy has to leave the tea. The same basic idea applies to warmed building materials, although a building is much more complicated than a mug.",
+      "words": [
+        {
+          "word": "Think",
+          "start": 66.235,
+          "end": 66.355,
+          "asr_matched": true
+        },
+        {
+          "word": "of",
+          "start": 66.355,
+          "end": 66.495,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 66.495,
+          "end": 66.595,
+          "asr_matched": true
+        },
+        {
+          "word": "mug",
+          "start": 66.595,
+          "end": 66.775,
+          "asr_matched": true
+        },
+        {
+          "word": "of",
+          "start": 66.775,
+          "end": 66.935,
+          "asr_matched": true
+        },
+        {
+          "word": "hot",
+          "start": 66.935,
+          "end": 67.155,
+          "asr_matched": true
+        },
+        {
+          "word": "tea.",
+          "start": 67.155,
+          "end": 67.435,
+          "asr_matched": true
+        },
+        {
+          "word": "Turning",
+          "start": 68.535,
+          "end": 68.545,
+          "asr_matched": true
+        },
+        {
+          "word": "off",
+          "start": 68.535,
+          "end": 68.775,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 68.775,
+          "end": 68.935,
+          "asr_matched": true
+        },
+        {
+          "word": "kettle",
+          "start": 68.935,
+          "end": 69.175,
+          "asr_matched": true
+        },
+        {
+          "word": "doesn't",
+          "start": 69.175,
+          "end": 69.615,
+          "asr_matched": true
+        },
+        {
+          "word": "make",
+          "start": 69.615,
+          "end": 69.755,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 69.755,
+          "end": 69.895,
+          "asr_matched": true
+        },
+        {
+          "word": "tea",
+          "start": 69.895,
+          "end": 70.095,
+          "asr_matched": true
+        },
+        {
+          "word": "cold.",
+          "start": 70.095,
+          "end": 70.475,
+          "asr_matched": true
+        },
+        {
+          "word": "Energy",
+          "start": 71.41499999999999,
+          "end": 71.655,
+          "asr_matched": true
+        },
+        {
+          "word": "has",
+          "start": 71.655,
+          "end": 72.135,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 72.135,
+          "end": 72.355,
+          "asr_matched": true
+        },
+        {
+          "word": "leave",
+          "start": 72.355,
+          "end": 72.535,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 72.535,
+          "end": 72.735,
+          "asr_matched": true
+        },
+        {
+          "word": "tea.",
+          "start": 72.735,
+          "end": 72.995,
+          "asr_matched": true
+        },
+        {
+          "word": "The",
+          "start": 74.095,
+          "end": 74.135,
+          "asr_matched": true
+        },
+        {
+          "word": "same",
+          "start": 74.135,
+          "end": 74.375,
+          "asr_matched": true
+        },
+        {
+          "word": "basic",
+          "start": 74.375,
+          "end": 74.575,
+          "asr_matched": true
+        },
+        {
+          "word": "idea",
+          "start": 74.575,
+          "end": 75.175,
+          "asr_matched": true
+        },
+        {
+          "word": "applies",
+          "start": 75.175,
+          "end": 75.575,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 75.575,
+          "end": 75.91499999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "warmed",
+          "start": 75.91499999999999,
+          "end": 76.275,
+          "asr_matched": true
+        },
+        {
+          "word": "building",
+          "start": 76.275,
+          "end": 76.675,
+          "asr_matched": true
+        },
+        {
+          "word": "materials,",
+          "start": 76.675,
+          "end": 77.175,
+          "asr_matched": true
+        },
+        {
+          "word": "although",
+          "start": 77.875,
+          "end": 78.115,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 78.115,
+          "end": 78.255,
+          "asr_matched": true
+        },
+        {
+          "word": "building",
+          "start": 78.255,
+          "end": 78.575,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 78.575,
+          "end": 78.795,
+          "asr_matched": true
+        },
+        {
+          "word": "much",
+          "start": 78.795,
+          "end": 79.155,
+          "asr_matched": true
+        },
+        {
+          "word": "more",
+          "start": 79.155,
+          "end": 79.455,
+          "asr_matched": true
+        },
+        {
+          "word": "complicated",
+          "start": 79.455,
+          "end": 79.975,
+          "asr_matched": true
+        },
+        {
+          "word": "than",
+          "start": 79.975,
+          "end": 80.495,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 80.495,
+          "end": 80.615,
+          "asr_matched": true
+        },
+        {
+          "word": "mug.",
+          "start": 80.615,
+          "end": 80.815,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "similarity": 0.9722222222222222,
+      "recognized": "How much energy a material stores as it warms depends on its mass, its material, and the temperature change. So a room is more than a box of air. It's floor, walls, and furniture matter too.",
+      "words": [
+        {
+          "word": "How",
+          "start": 81.753875,
+          "end": 81.873875,
+          "asr_matched": true
+        },
+        {
+          "word": "much",
+          "start": 81.873875,
+          "end": 81.99387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "energy",
+          "start": 81.99387499999999,
+          "end": 82.49387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 82.49387499999999,
+          "end": 82.673875,
+          "asr_matched": true
+        },
+        {
+          "word": "material",
+          "start": 82.673875,
+          "end": 82.953875,
+          "asr_matched": true
+        },
+        {
+          "word": "stores",
+          "start": 82.953875,
+          "end": 83.41387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "as",
+          "start": 83.41387499999999,
+          "end": 83.793875,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 83.793875,
+          "end": 83.933875,
+          "asr_matched": true
+        },
+        {
+          "word": "warms",
+          "start": 83.933875,
+          "end": 84.47387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "depends",
+          "start": 84.47387499999999,
+          "end": 84.653875,
+          "asr_matched": true
+        },
+        {
+          "word": "on",
+          "start": 84.653875,
+          "end": 85.033875,
+          "asr_matched": true
+        },
+        {
+          "word": "its",
+          "start": 85.033875,
+          "end": 85.21387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "mass,",
+          "start": 85.21387499999999,
+          "end": 85.533875,
+          "asr_matched": true
+        },
+        {
+          "word": "its",
+          "start": 86.013875,
+          "end": 86.033875,
+          "asr_matched": true
+        },
+        {
+          "word": "material,",
+          "start": 86.033875,
+          "end": 86.513875,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 87.07387499999999,
+          "end": 87.21387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 87.21387499999999,
+          "end": 87.35387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "temperature",
+          "start": 87.35387499999999,
+          "end": 87.673875,
+          "asr_matched": true
+        },
+        {
+          "word": "change.",
+          "start": 87.673875,
+          "end": 88.093875,
+          "asr_matched": true
+        },
+        {
+          "word": "So",
+          "start": 89.113875,
+          "end": 89.293875,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 89.293875,
+          "end": 89.41387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "room",
+          "start": 89.41387499999999,
+          "end": 89.69387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 89.69387499999999,
+          "end": 89.97387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "more",
+          "start": 89.97387499999999,
+          "end": 90.153875,
+          "asr_matched": true
+        },
+        {
+          "word": "than",
+          "start": 90.153875,
+          "end": 90.313875,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 90.313875,
+          "end": 90.393875,
+          "asr_matched": true
+        },
+        {
+          "word": "box",
+          "start": 90.393875,
+          "end": 90.593875,
+          "asr_matched": true
+        },
+        {
+          "word": "of",
+          "start": 90.593875,
+          "end": 90.85387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "air.",
+          "start": 90.85387499999999,
+          "end": 91.093875,
+          "asr_matched": true
+        },
+        {
+          "word": "Its",
+          "start": 91.35387499999999,
+          "end": 91.85387499999999,
+          "asr_matched": false
+        },
+        {
+          "word": "floor,",
+          "start": 91.85387499999999,
+          "end": 92.13387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "walls",
+          "start": 92.373875,
+          "end": 92.69387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 92.97387499999999,
+          "end": 93.013875,
+          "asr_matched": true
+        },
+        {
+          "word": "furniture",
+          "start": 93.013875,
+          "end": 93.41387499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "matter",
+          "start": 93.41387499999999,
+          "end": 93.733875,
+          "asr_matched": true
+        },
+        {
+          "word": "too.",
+          "start": 93.733875,
+          "end": 94.173875,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "similarity": 1.0,
+      "recognized": "I prefer the term thermal battery.",
+      "words": [
+        {
+          "word": "I",
+          "start": 95.06441666666666,
+          "end": 95.16441666666665,
+          "asr_matched": true
+        },
+        {
+          "word": "prefer",
+          "start": 95.16441666666665,
+          "end": 95.44441666666665,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 95.44441666666665,
+          "end": 95.62441666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "term",
+          "start": 95.62441666666666,
+          "end": 95.84441666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "thermal",
+          "start": 95.84441666666666,
+          "end": 96.24441666666667,
+          "asr_matched": true
+        },
+        {
+          "word": "battery.",
+          "start": 96.24441666666667,
+          "end": 96.70441666666666,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "similarity": 1.0,
+      "recognized": "Your customer service is terrible.",
+      "words": [
+        {
+          "word": "Your",
+          "start": 97.791625,
+          "end": 97.89162499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "customer",
+          "start": 97.89162499999999,
+          "end": 98.25162499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "service",
+          "start": 98.25162499999999,
+          "end": 98.81162499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 98.81162499999999,
+          "end": 99.03162499999999,
+          "asr_matched": true
+        },
+        {
+          "word": "terrible.",
+          "start": 99.03162499999999,
+          "end": 99.491625,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "similarity": 1.0,
+      "recognized": "This isn't the whole explanation for every hot room, weather, sunlight, ventilation, and the building itself all matter. But it explains why darkness outside doesn't instantly cancel a hot afternoon indoors.",
+      "words": [
+        {
+          "word": "This",
+          "start": 100.51883333333333,
+          "end": 100.67883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "isn't",
+          "start": 100.67883333333333,
+          "end": 101.03883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 101.03883333333333,
+          "end": 101.13883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "whole",
+          "start": 101.13883333333334,
+          "end": 101.27883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "explanation",
+          "start": 101.27883333333334,
+          "end": 101.79883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "for",
+          "start": 101.79883333333333,
+          "end": 102.15883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "every",
+          "start": 102.15883333333333,
+          "end": 102.39883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "hot",
+          "start": 102.39883333333333,
+          "end": 102.65883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "room.",
+          "start": 102.65883333333333,
+          "end": 102.93883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "Weather,",
+          "start": 103.47883333333333,
+          "end": 103.83883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "sunlight,",
+          "start": 104.13883333333334,
+          "end": 104.55883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "ventilation",
+          "start": 104.87883333333333,
+          "end": 105.21883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 105.77883333333334,
+          "end": 105.79883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 105.79883333333333,
+          "end": 105.91883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "building",
+          "start": 105.91883333333334,
+          "end": 106.19883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "itself",
+          "start": 106.19883333333334,
+          "end": 106.55883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "all",
+          "start": 106.55883333333334,
+          "end": 107.09883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "matter.",
+          "start": 107.09883333333333,
+          "end": 107.37883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "But",
+          "start": 108.19883333333334,
+          "end": 108.21883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 108.21883333333334,
+          "end": 108.31883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "explains",
+          "start": 108.31883333333333,
+          "end": 108.73883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "why",
+          "start": 108.73883333333333,
+          "end": 109.15883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "darkness",
+          "start": 109.15883333333333,
+          "end": 109.43883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "outside",
+          "start": 109.43883333333333,
+          "end": 110.15883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "doesn't",
+          "start": 110.15883333333333,
+          "end": 110.71883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "instantly",
+          "start": 110.71883333333334,
+          "end": 111.13883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "cancel",
+          "start": 111.13883333333334,
+          "end": 111.59883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 111.59883333333333,
+          "end": 111.89883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "hot",
+          "start": 111.89883333333333,
+          "end": 112.07883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "afternoon",
+          "start": 112.07883333333334,
+          "end": 112.51883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "indoors.",
+          "start": 112.51883333333333,
+          "end": 113.07883333333334,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "similarity": 1.0,
+      "recognized": "Finn looks at the fan. If the wall is warming the room, why did the fan make him feel better without visibly changing the thermometer? Because cooling a person and cooling a room are different jobs.",
+      "words": [
+        {
+          "word": "Finn",
+          "start": 114.75770833333334,
+          "end": 114.93770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "looks",
+          "start": 114.93770833333335,
+          "end": 115.21770833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "at",
+          "start": 115.21770833333333,
+          "end": 115.41770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 115.41770833333334,
+          "end": 115.53770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "fan.",
+          "start": 115.53770833333334,
+          "end": 115.79770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "If",
+          "start": 116.91770833333334,
+          "end": 116.93770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 116.93770833333335,
+          "end": 117.09770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "wall",
+          "start": 117.09770833333334,
+          "end": 117.29770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 117.29770833333335,
+          "end": 117.53770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "warming",
+          "start": 117.53770833333334,
+          "end": 117.83770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 117.83770833333334,
+          "end": 118.15770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "room,",
+          "start": 118.15770833333335,
+          "end": 118.41770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "why",
+          "start": 119.03770833333334,
+          "end": 119.23770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "did",
+          "start": 119.23770833333334,
+          "end": 119.41770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 119.41770833333334,
+          "end": 119.53770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "fan",
+          "start": 119.53770833333334,
+          "end": 119.85770833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "make",
+          "start": 119.85770833333333,
+          "end": 120.17770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "him",
+          "start": 120.17770833333334,
+          "end": 120.33770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "feel",
+          "start": 120.33770833333334,
+          "end": 120.51770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "better",
+          "start": 120.51770833333335,
+          "end": 120.83770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "without",
+          "start": 120.83770833333334,
+          "end": 121.15770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "visibly",
+          "start": 121.15770833333335,
+          "end": 121.55770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "changing",
+          "start": 121.55770833333334,
+          "end": 122.11770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 122.11770833333334,
+          "end": 122.43770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "thermometer?",
+          "start": 122.43770833333335,
+          "end": 122.83770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "Because",
+          "start": 123.89770833333334,
+          "end": 123.93770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "cooling",
+          "start": 123.93770833333335,
+          "end": 124.29770833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 124.29770833333333,
+          "end": 124.57770833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "person",
+          "start": 124.57770833333333,
+          "end": 124.93770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 124.93770833333335,
+          "end": 125.25770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "cooling",
+          "start": 125.25770833333334,
+          "end": 125.51770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 125.51770833333335,
+          "end": 125.77770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "room",
+          "start": 125.77770833333334,
+          "end": 126.03770833333334,
+          "asr_matched": true
+        },
+        {
+          "word": "are",
+          "start": 126.03770833333334,
+          "end": 126.57770833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "different",
+          "start": 126.57770833333333,
+          "end": 126.87770833333335,
+          "asr_matched": true
+        },
+        {
+          "word": "jobs.",
+          "start": 126.87770833333335,
+          "end": 127.21770833333335,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "similarity": 1.0,
+      "recognized": "Finally, somebody read my job description.",
+      "words": [
+        {
+          "word": "Finally.",
+          "start": 128.6655,
+          "end": 129.0055,
+          "asr_matched": true
+        },
+        {
+          "word": "Somebody",
+          "start": 129.3655,
+          "end": 129.6055,
+          "asr_matched": true
+        },
+        {
+          "word": "read",
+          "start": 129.6055,
+          "end": 129.8855,
+          "asr_matched": true
+        },
+        {
+          "word": "my",
+          "start": 129.8855,
+          "end": 130.1055,
+          "asr_matched": true
+        },
+        {
+          "word": "job",
+          "start": 130.1055,
+          "end": 130.3655,
+          "asr_matched": true
+        },
+        {
+          "word": "description.",
+          "start": 130.3655,
+          "end": 130.8855,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "similarity": 1.0,
+      "recognized": "Here, moving air helps Finn transfer heat away from his skin. Evaporating sweat also takes energy from his body. That can feel wonderfully cool, even while the room's air stays warm.",
+      "words": [
+        {
+          "word": "Here,",
+          "start": 131.90662500000002,
+          "end": 132.18662500000002,
+          "asr_matched": true
+        },
+        {
+          "word": "moving",
+          "start": 132.386625,
+          "end": 132.70662500000003,
+          "asr_matched": true
+        },
+        {
+          "word": "air",
+          "start": 132.70662500000003,
+          "end": 133.006625,
+          "asr_matched": true
+        },
+        {
+          "word": "helps",
+          "start": 133.006625,
+          "end": 133.386625,
+          "asr_matched": true
+        },
+        {
+          "word": "Finn",
+          "start": 133.386625,
+          "end": 133.64662500000003,
+          "asr_matched": true
+        },
+        {
+          "word": "transfer",
+          "start": 133.64662500000003,
+          "end": 134.326625,
+          "asr_matched": true
+        },
+        {
+          "word": "heat",
+          "start": 134.326625,
+          "end": 134.606625,
+          "asr_matched": true
+        },
+        {
+          "word": "away",
+          "start": 134.606625,
+          "end": 134.946625,
+          "asr_matched": true
+        },
+        {
+          "word": "from",
+          "start": 134.946625,
+          "end": 135.226625,
+          "asr_matched": true
+        },
+        {
+          "word": "his",
+          "start": 135.226625,
+          "end": 135.34662500000002,
+          "asr_matched": true
+        },
+        {
+          "word": "skin.",
+          "start": 135.34662500000002,
+          "end": 135.726625,
+          "asr_matched": true
+        },
+        {
+          "word": "Evaporating",
+          "start": 136.506625,
+          "end": 137.08662500000003,
+          "asr_matched": true
+        },
+        {
+          "word": "sweat",
+          "start": 137.08662500000003,
+          "end": 137.36662500000003,
+          "asr_matched": true
+        },
+        {
+          "word": "also",
+          "start": 137.36662500000003,
+          "end": 137.70662500000003,
+          "asr_matched": true
+        },
+        {
+          "word": "takes",
+          "start": 137.70662500000003,
+          "end": 138.166625,
+          "asr_matched": true
+        },
+        {
+          "word": "energy",
+          "start": 138.166625,
+          "end": 138.446625,
+          "asr_matched": true
+        },
+        {
+          "word": "from",
+          "start": 138.446625,
+          "end": 138.826625,
+          "asr_matched": true
+        },
+        {
+          "word": "his",
+          "start": 138.826625,
+          "end": 138.96662500000002,
+          "asr_matched": true
+        },
+        {
+          "word": "body.",
+          "start": 138.96662500000002,
+          "end": 139.18662500000002,
+          "asr_matched": true
+        },
+        {
+          "word": "That",
+          "start": 139.90662500000002,
+          "end": 139.92662500000003,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 139.92662500000003,
+          "end": 140.12662500000002,
+          "asr_matched": true
+        },
+        {
+          "word": "feel",
+          "start": 140.12662500000002,
+          "end": 140.386625,
+          "asr_matched": true
+        },
+        {
+          "word": "wonderfully",
+          "start": 140.386625,
+          "end": 140.74662500000002,
+          "asr_matched": true
+        },
+        {
+          "word": "cool,",
+          "start": 140.74662500000002,
+          "end": 141.386625,
+          "asr_matched": true
+        },
+        {
+          "word": "even",
+          "start": 141.76662500000003,
+          "end": 142.02662500000002,
+          "asr_matched": true
+        },
+        {
+          "word": "while",
+          "start": 142.02662500000002,
+          "end": 142.28662500000002,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 142.28662500000002,
+          "end": 142.446625,
+          "asr_matched": true
+        },
+        {
+          "word": "room's",
+          "start": 142.446625,
+          "end": 142.78662500000002,
+          "asr_matched": true
+        },
+        {
+          "word": "air",
+          "start": 142.78662500000002,
+          "end": 142.92662500000003,
+          "asr_matched": true
+        },
+        {
+          "word": "stays",
+          "start": 142.92662500000003,
+          "end": 143.20662500000003,
+          "asr_matched": true
+        },
+        {
+          "word": "warm.",
+          "start": 143.20662500000003,
+          "end": 143.58662500000003,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "similarity": 0.9850746268656716,
+      "recognized": "But this fan is circulating indoor air, not bringing cooler air in from outside. It isn't a refrigerator. And in extreme heat or high humidity, a fan is no guarantee of safe cooling. tooling.",
+      "words": [
+        {
+          "word": "But",
+          "start": 144.7032916666667,
+          "end": 144.7632916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "this",
+          "start": 144.7632916666667,
+          "end": 144.9232916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "fan",
+          "start": 144.9232916666667,
+          "end": 145.2432916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 145.2432916666667,
+          "end": 145.6032916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "circulating",
+          "start": 145.6032916666667,
+          "end": 146.0232916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "indoor",
+          "start": 146.0232916666667,
+          "end": 146.6432916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "air,",
+          "start": 146.6432916666667,
+          "end": 147.06329166666671,
+          "asr_matched": true
+        },
+        {
+          "word": "not",
+          "start": 147.4032916666667,
+          "end": 147.6032916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "bringing",
+          "start": 147.6032916666667,
+          "end": 147.9832916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "cooler",
+          "start": 147.9832916666667,
+          "end": 148.3632916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "air",
+          "start": 148.3632916666667,
+          "end": 148.8032916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "in",
+          "start": 148.8032916666667,
+          "end": 149.0032916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "from",
+          "start": 149.0032916666667,
+          "end": 149.1832916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "outside.",
+          "start": 149.1832916666667,
+          "end": 149.5032916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "It",
+          "start": 150.3832916666667,
+          "end": 150.4232916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "isn't",
+          "start": 150.4232916666667,
+          "end": 150.7032916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 150.7032916666667,
+          "end": 150.8032916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "refrigerator.",
+          "start": 150.8032916666667,
+          "end": 151.0832916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "And",
+          "start": 151.9432916666667,
+          "end": 151.9632916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "in",
+          "start": 151.9632916666667,
+          "end": 152.0832916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "extreme",
+          "start": 152.0832916666667,
+          "end": 152.4832916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "heat",
+          "start": 152.4832916666667,
+          "end": 152.9632916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "or",
+          "start": 152.9632916666667,
+          "end": 153.3432916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "high",
+          "start": 153.3432916666667,
+          "end": 153.5432916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "humidity,",
+          "start": 153.5432916666667,
+          "end": 154.0232916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 154.3232916666667,
+          "end": 154.4232916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "fan",
+          "start": 154.4232916666667,
+          "end": 154.6832916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 154.6832916666667,
+          "end": 154.9032916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "no",
+          "start": 154.9032916666667,
+          "end": 155.1232916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "guarantee",
+          "start": 155.1232916666667,
+          "end": 155.4832916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "of",
+          "start": 155.4832916666667,
+          "end": 156.0232916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "safe",
+          "start": 156.0232916666667,
+          "end": 156.3032916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "cooling.",
+          "start": 156.3032916666667,
+          "end": 156.6432916666667,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "similarity": 1.0,
+      "recognized": "Fine. I'll just open the window.",
+      "words": [
+        {
+          "word": "Fine.",
+          "start": 157.65275000000003,
+          "end": 157.93275000000003,
+          "asr_matched": true
+        },
+        {
+          "word": "I'll",
+          "start": 158.37275000000002,
+          "end": 158.51275000000004,
+          "asr_matched": true
+        },
+        {
+          "word": "just",
+          "start": 158.51275000000004,
+          "end": 158.63275000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "open",
+          "start": 158.63275000000002,
+          "end": 158.81275000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 158.81275000000002,
+          "end": 158.99275000000003,
+          "asr_matched": true
+        },
+        {
+          "word": "window.",
+          "start": 158.99275000000003,
+          "end": 159.23275000000004,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "similarity": 1.0,
+      "recognized": "He opens it, a breeze arrives, so does more warm air. Outside has not cooled below the room yet. Finn has confused the absence of sunshine with the presence of cold air.",
+      "words": [
+        {
+          "word": "He",
+          "start": 160.5582916666667,
+          "end": 160.65829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "opens",
+          "start": 160.65829166666668,
+          "end": 160.97829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "it.",
+          "start": 160.97829166666668,
+          "end": 161.2182916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "A",
+          "start": 161.6182916666667,
+          "end": 161.65829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "breeze",
+          "start": 161.65829166666668,
+          "end": 161.87829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "arrives.",
+          "start": 161.87829166666668,
+          "end": 162.4182916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "So",
+          "start": 163.1782916666667,
+          "end": 163.2382916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "does",
+          "start": 163.2382916666667,
+          "end": 163.3982916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "more",
+          "start": 163.3982916666667,
+          "end": 163.6182916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "warm",
+          "start": 163.6182916666667,
+          "end": 163.87829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "air.",
+          "start": 163.87829166666668,
+          "end": 164.2182916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "Outside",
+          "start": 164.7982916666667,
+          "end": 165.0182916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "has",
+          "start": 165.0182916666667,
+          "end": 165.3382916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "not",
+          "start": 165.3382916666667,
+          "end": 165.5582916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "cooled",
+          "start": 165.5582916666667,
+          "end": 165.7782916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "below",
+          "start": 165.7782916666667,
+          "end": 166.15829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 166.15829166666668,
+          "end": 166.37829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "room",
+          "start": 166.37829166666668,
+          "end": 166.6182916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "yet.",
+          "start": 166.6182916666667,
+          "end": 166.87829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "Finn",
+          "start": 167.6782916666667,
+          "end": 167.69829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "has",
+          "start": 167.69829166666668,
+          "end": 167.9182916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "confused",
+          "start": 167.9182916666667,
+          "end": 168.2182916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 168.2182916666667,
+          "end": 168.65829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "absence",
+          "start": 168.65829166666668,
+          "end": 168.9382916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "of",
+          "start": 168.9382916666667,
+          "end": 169.25829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "sunshine",
+          "start": 169.25829166666668,
+          "end": 169.5582916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "with",
+          "start": 169.91829166666668,
+          "end": 170.1782916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 170.1782916666667,
+          "end": 170.31829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "presence",
+          "start": 170.31829166666668,
+          "end": 170.65829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "of",
+          "start": 170.65829166666668,
+          "end": 170.8982916666667,
+          "asr_matched": true
+        },
+        {
+          "word": "cold",
+          "start": 170.8982916666667,
+          "end": 171.09829166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "air.",
+          "start": 171.09829166666668,
+          "end": 171.4582916666667,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "similarity": 1.0,
+      "recognized": "Night is not a temperature.",
+      "words": [
+        {
+          "word": "Night",
+          "start": 172.49383333333336,
+          "end": 172.73383333333337,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 172.73383333333337,
+          "end": 172.93383333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "not",
+          "start": 172.93383333333335,
+          "end": 173.11383333333336,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 173.11383333333336,
+          "end": 173.21383333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "temperature.",
+          "start": 173.21383333333335,
+          "end": 173.53383333333335,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "similarity": 0.975,
+      "recognized": "If the air coming in is hotter than the room, opening a window is not a reliable way to lower the room's temperature. A breeze may still feel pleasant on skin. That doesn't mean it is carrying cooler air. Care. you",
+      "words": [
+        {
+          "word": "If",
+          "start": 174.6655,
+          "end": 174.7655,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 174.7655,
+          "end": 174.8655,
+          "asr_matched": true
+        },
+        {
+          "word": "air",
+          "start": 174.8655,
+          "end": 175.0855,
+          "asr_matched": true
+        },
+        {
+          "word": "coming",
+          "start": 175.0855,
+          "end": 175.3655,
+          "asr_matched": true
+        },
+        {
+          "word": "in",
+          "start": 175.3655,
+          "end": 175.68550000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 175.68550000000002,
+          "end": 175.9255,
+          "asr_matched": true
+        },
+        {
+          "word": "hotter",
+          "start": 175.9255,
+          "end": 176.2055,
+          "asr_matched": true
+        },
+        {
+          "word": "than",
+          "start": 176.2055,
+          "end": 176.5455,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 176.5455,
+          "end": 176.6455,
+          "asr_matched": true
+        },
+        {
+          "word": "room,",
+          "start": 176.6455,
+          "end": 176.8855,
+          "asr_matched": true
+        },
+        {
+          "word": "opening",
+          "start": 177.2055,
+          "end": 177.5055,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 177.5055,
+          "end": 177.68550000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "window",
+          "start": 177.68550000000002,
+          "end": 177.9455,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 177.9455,
+          "end": 178.2255,
+          "asr_matched": true
+        },
+        {
+          "word": "not",
+          "start": 178.2255,
+          "end": 178.52550000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 178.52550000000002,
+          "end": 178.74550000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "reliable",
+          "start": 178.74550000000002,
+          "end": 178.96550000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "way",
+          "start": 178.96550000000002,
+          "end": 179.52550000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 179.52550000000002,
+          "end": 179.7655,
+          "asr_matched": true
+        },
+        {
+          "word": "lower",
+          "start": 179.7655,
+          "end": 180.0055,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 180.0055,
+          "end": 180.2255,
+          "asr_matched": true
+        },
+        {
+          "word": "room's",
+          "start": 180.2255,
+          "end": 180.5455,
+          "asr_matched": true
+        },
+        {
+          "word": "temperature.",
+          "start": 180.5455,
+          "end": 181.0455,
+          "asr_matched": true
+        },
+        {
+          "word": "A",
+          "start": 181.8055,
+          "end": 181.8255,
+          "asr_matched": true
+        },
+        {
+          "word": "breeze",
+          "start": 181.8255,
+          "end": 182.1055,
+          "asr_matched": true
+        },
+        {
+          "word": "may",
+          "start": 182.1055,
+          "end": 182.4855,
+          "asr_matched": true
+        },
+        {
+          "word": "still",
+          "start": 182.4855,
+          "end": 182.7855,
+          "asr_matched": true
+        },
+        {
+          "word": "feel",
+          "start": 182.7855,
+          "end": 183.06550000000001,
+          "asr_matched": true
+        },
+        {
+          "word": "pleasant",
+          "start": 183.06550000000001,
+          "end": 183.34550000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "on",
+          "start": 183.34550000000002,
+          "end": 183.6655,
+          "asr_matched": true
+        },
+        {
+          "word": "skin.",
+          "start": 183.6655,
+          "end": 183.96550000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "That",
+          "start": 185.1455,
+          "end": 185.34550000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "doesn't",
+          "start": 185.34550000000002,
+          "end": 185.9255,
+          "asr_matched": true
+        },
+        {
+          "word": "mean",
+          "start": 185.9255,
+          "end": 186.12550000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 186.12550000000002,
+          "end": 186.3655,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 186.3655,
+          "end": 186.4855,
+          "asr_matched": true
+        },
+        {
+          "word": "carrying",
+          "start": 186.4855,
+          "end": 186.84550000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "cooler",
+          "start": 186.84550000000002,
+          "end": 187.2055,
+          "asr_matched": true
+        },
+        {
+          "word": "air.",
+          "start": 187.2055,
+          "end": 187.5855,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "similarity": 1.0,
+      "recognized": "Later, cooler outdoor air can help carry warmth out if opening windows is safe and practical. But changing the air doesn't instantly cool every surface. The walls and floor can still be giving energy back.",
+      "words": [
+        {
+          "word": "Later,",
+          "start": 188.4205,
+          "end": 188.6805,
+          "asr_matched": true
+        },
+        {
+          "word": "cooler",
+          "start": 188.9205,
+          "end": 189.2405,
+          "asr_matched": true
+        },
+        {
+          "word": "outdoor",
+          "start": 189.2405,
+          "end": 189.6405,
+          "asr_matched": true
+        },
+        {
+          "word": "air",
+          "start": 189.6405,
+          "end": 190.1205,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 190.1205,
+          "end": 190.6205,
+          "asr_matched": true
+        },
+        {
+          "word": "help",
+          "start": 190.6205,
+          "end": 190.8605,
+          "asr_matched": true
+        },
+        {
+          "word": "carry",
+          "start": 190.8605,
+          "end": 191.2005,
+          "asr_matched": true
+        },
+        {
+          "word": "warmth",
+          "start": 191.2005,
+          "end": 191.5205,
+          "asr_matched": true
+        },
+        {
+          "word": "out,",
+          "start": 191.5205,
+          "end": 191.8205,
+          "asr_matched": true
+        },
+        {
+          "word": "if",
+          "start": 192.1405,
+          "end": 192.4605,
+          "asr_matched": true
+        },
+        {
+          "word": "opening",
+          "start": 192.4605,
+          "end": 192.78050000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "windows",
+          "start": 192.78050000000002,
+          "end": 193.2005,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 193.2005,
+          "end": 193.4605,
+          "asr_matched": true
+        },
+        {
+          "word": "safe",
+          "start": 193.4605,
+          "end": 193.7605,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 193.7605,
+          "end": 193.9205,
+          "asr_matched": true
+        },
+        {
+          "word": "practical.",
+          "start": 193.9205,
+          "end": 194.3605,
+          "asr_matched": true
+        },
+        {
+          "word": "But",
+          "start": 195.5605,
+          "end": 195.5805,
+          "asr_matched": true
+        },
+        {
+          "word": "changing",
+          "start": 195.5805,
+          "end": 195.8205,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 195.8205,
+          "end": 196.1405,
+          "asr_matched": true
+        },
+        {
+          "word": "air",
+          "start": 196.1405,
+          "end": 196.3805,
+          "asr_matched": true
+        },
+        {
+          "word": "doesn't",
+          "start": 196.3805,
+          "end": 197.00050000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "instantly",
+          "start": 197.00050000000002,
+          "end": 197.6005,
+          "asr_matched": true
+        },
+        {
+          "word": "cool",
+          "start": 197.6005,
+          "end": 197.8405,
+          "asr_matched": true
+        },
+        {
+          "word": "every",
+          "start": 197.8405,
+          "end": 198.1805,
+          "asr_matched": true
+        },
+        {
+          "word": "surface.",
+          "start": 198.1805,
+          "end": 198.78050000000002,
+          "asr_matched": true
+        },
+        {
+          "word": "The",
+          "start": 199.5205,
+          "end": 199.5805,
+          "asr_matched": true
+        },
+        {
+          "word": "walls",
+          "start": 199.5805,
+          "end": 199.8405,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 199.8405,
+          "end": 200.0805,
+          "asr_matched": true
+        },
+        {
+          "word": "floor",
+          "start": 200.0805,
+          "end": 200.3205,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 200.3205,
+          "end": 200.6205,
+          "asr_matched": true
+        },
+        {
+          "word": "still",
+          "start": 200.6205,
+          "end": 200.9205,
+          "asr_matched": true
+        },
+        {
+          "word": "be",
+          "start": 200.9205,
+          "end": 201.1405,
+          "asr_matched": true
+        },
+        {
+          "word": "giving",
+          "start": 201.1405,
+          "end": 201.3605,
+          "asr_matched": true
+        },
+        {
+          "word": "energy",
+          "start": 201.3605,
+          "end": 201.7605,
+          "asr_matched": true
+        },
+        {
+          "word": "back.",
+          "start": 201.7605,
+          "end": 202.1605,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "similarity": 1.0,
+      "recognized": "There's another reason the room can still feel warm. Warm surfaces exchange infrared radiation with their surroundings, including you. You don't have to touch a wall for its temperature to affect your comfort.",
+      "words": [
+        {
+          "word": "There's",
+          "start": 203.47883333333334,
+          "end": 203.63883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "another",
+          "start": 203.63883333333334,
+          "end": 203.81883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "reason",
+          "start": 203.81883333333334,
+          "end": 204.31883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 204.31883333333334,
+          "end": 204.51883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "room",
+          "start": 204.51883333333333,
+          "end": 204.77883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 204.77883333333335,
+          "end": 205.01883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "still",
+          "start": 205.01883333333333,
+          "end": 205.33883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "feel",
+          "start": 205.33883333333335,
+          "end": 205.63883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "warm.",
+          "start": 205.63883333333334,
+          "end": 206.11883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "Warm",
+          "start": 206.89883333333333,
+          "end": 207.09883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "surfaces",
+          "start": 207.09883333333335,
+          "end": 207.73883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "exchange",
+          "start": 207.73883333333333,
+          "end": 208.41883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "infrared",
+          "start": 208.41883333333334,
+          "end": 208.93883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "radiation",
+          "start": 208.93883333333335,
+          "end": 209.59883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "with",
+          "start": 209.59883333333335,
+          "end": 209.99883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "their",
+          "start": 209.99883333333335,
+          "end": 210.17883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "surroundings,",
+          "start": 210.17883333333333,
+          "end": 210.81883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "including",
+          "start": 211.41883333333334,
+          "end": 211.71883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "you.",
+          "start": 211.71883333333335,
+          "end": 212.15883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 212.63883333333334,
+          "end": 212.83883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "don't",
+          "start": 212.83883333333335,
+          "end": 213.09883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "have",
+          "start": 213.09883333333335,
+          "end": 213.23883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 213.23883333333333,
+          "end": 213.39883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "touch",
+          "start": 213.39883333333333,
+          "end": 213.65883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 213.65883333333335,
+          "end": 213.79883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "wall",
+          "start": 213.79883333333333,
+          "end": 214.15883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "for",
+          "start": 214.15883333333335,
+          "end": 214.53883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "its",
+          "start": 214.53883333333334,
+          "end": 214.67883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "temperature",
+          "start": 214.67883333333333,
+          "end": 215.03883333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 215.03883333333334,
+          "end": 215.45883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "affect",
+          "start": 215.45883333333333,
+          "end": 215.73883333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "your",
+          "start": 215.73883333333333,
+          "end": 215.99883333333335,
+          "asr_matched": true
+        },
+        {
+          "word": "comfort.",
+          "start": 215.99883333333335,
+          "end": 216.35883333333334,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "similarity": 1.0,
+      "recognized": "So I fixed the air, but the room still has yesterday's attitude.",
+      "words": [
+        {
+          "word": "So",
+          "start": 218.33104166666666,
+          "end": 218.43104166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "I",
+          "start": 218.43104166666666,
+          "end": 218.53104166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "fixed",
+          "start": 218.53104166666665,
+          "end": 218.71104166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 218.71104166666666,
+          "end": 219.03104166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "air,",
+          "start": 219.03104166666665,
+          "end": 219.29104166666667,
+          "asr_matched": true
+        },
+        {
+          "word": "but",
+          "start": 219.65104166666666,
+          "end": 219.85104166666667,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 219.85104166666667,
+          "end": 219.97104166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "room",
+          "start": 219.97104166666665,
+          "end": 220.19104166666668,
+          "asr_matched": true
+        },
+        {
+          "word": "still",
+          "start": 220.19104166666668,
+          "end": 220.61104166666667,
+          "asr_matched": true
+        },
+        {
+          "word": "has",
+          "start": 220.61104166666667,
+          "end": 220.93104166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "yesterday's",
+          "start": 220.93104166666666,
+          "end": 221.23104166666667,
+          "asr_matched": true
+        },
+        {
+          "word": "attitude.",
+          "start": 221.23104166666667,
+          "end": 221.95104166666667,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "similarity": 1.0,
+      "recognized": "Not yesterday, earlier today. And there's the real shift in the story. Finn has been trying to remove heat at bedtime. Some of the most useful work could have started before the room got hot.",
+      "words": [
+        {
+          "word": "Not",
+          "start": 223.01658333333333,
+          "end": 223.17658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "yesterday.",
+          "start": 223.17658333333333,
+          "end": 223.51658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "Earlier",
+          "start": 224.39658333333333,
+          "end": 224.65658333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "today.",
+          "start": 224.65658333333332,
+          "end": 225.09658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "And",
+          "start": 226.01658333333333,
+          "end": 226.02658333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "there's",
+          "start": 226.01658333333333,
+          "end": 226.27658333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 226.27658333333332,
+          "end": 226.37658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "real",
+          "start": 226.37658333333334,
+          "end": 226.53658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "shift",
+          "start": 226.53658333333334,
+          "end": 226.85658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "in",
+          "start": 226.85658333333333,
+          "end": 227.09658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 227.09658333333334,
+          "end": 227.19658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "story.",
+          "start": 227.19658333333334,
+          "end": 227.57658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "Finn",
+          "start": 228.03658333333334,
+          "end": 228.19658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "has",
+          "start": 228.19658333333334,
+          "end": 228.39658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "been",
+          "start": 228.39658333333333,
+          "end": 228.55658333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "trying",
+          "start": 228.55658333333332,
+          "end": 228.85658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 228.85658333333333,
+          "end": 229.07658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "remove",
+          "start": 229.07658333333333,
+          "end": 229.31658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "heat",
+          "start": 229.31658333333334,
+          "end": 229.69658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "at",
+          "start": 229.69658333333334,
+          "end": 229.93658333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "bedtime.",
+          "start": 229.93658333333332,
+          "end": 230.45658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "Some",
+          "start": 230.99658333333332,
+          "end": 231.19658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "of",
+          "start": 231.19658333333334,
+          "end": 231.33658333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 231.33658333333332,
+          "end": 231.45658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "most",
+          "start": 231.45658333333333,
+          "end": 231.63658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "useful",
+          "start": 231.63658333333333,
+          "end": 231.97658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "work",
+          "start": 231.97658333333334,
+          "end": 232.43658333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "could",
+          "start": 232.43658333333332,
+          "end": 232.77658333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "have",
+          "start": 232.77658333333332,
+          "end": 232.87658333333331,
+          "asr_matched": true
+        },
+        {
+          "word": "started",
+          "start": 232.87658333333331,
+          "end": 233.15658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "before",
+          "start": 233.15658333333334,
+          "end": 233.55658333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 233.55658333333332,
+          "end": 233.81658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "room",
+          "start": 233.81658333333334,
+          "end": 234.01658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "got",
+          "start": 234.01658333333333,
+          "end": 234.25658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "hot.",
+          "start": 234.25658333333334,
+          "end": 234.57658333333333,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "similarity": 1.0,
+      "recognized": "Before sunlight pours through the window, shade it where you can. Close suitable curtains or blinds against the sun. If outside is hotter, keep that hot air from pouring in while following the ventilation needs of your home.",
+      "words": [
+        {
+          "word": "Before",
+          "start": 235.96379166666665,
+          "end": 236.18379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "sunlight",
+          "start": 236.18379166666665,
+          "end": 236.54379166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "pours",
+          "start": 236.54379166666666,
+          "end": 237.02379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "through",
+          "start": 237.02379166666665,
+          "end": 237.26379166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 237.26379166666666,
+          "end": 237.36379166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "window,",
+          "start": 237.36379166666666,
+          "end": 237.66379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "shade",
+          "start": 238.04379166666666,
+          "end": 238.16379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 238.16379166666664,
+          "end": 238.32379166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "where",
+          "start": 238.32379166666666,
+          "end": 238.48379166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 238.48379166666666,
+          "end": 238.66379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "can.",
+          "start": 238.66379166666664,
+          "end": 238.96379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "Close",
+          "start": 240.16379166666664,
+          "end": 240.17379166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "suitable",
+          "start": 240.16379166666664,
+          "end": 240.52379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "curtains",
+          "start": 240.52379166666665,
+          "end": 240.92379166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "or",
+          "start": 240.92379166666666,
+          "end": 241.36379166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "blinds",
+          "start": 241.36379166666666,
+          "end": 241.96379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "against",
+          "start": 241.96379166666665,
+          "end": 242.10379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 242.10379166666664,
+          "end": 242.44379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "sun.",
+          "start": 242.44379166666664,
+          "end": 242.68379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "If",
+          "start": 243.34379166666665,
+          "end": 243.40379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "outside",
+          "start": 243.40379166666665,
+          "end": 243.62379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 243.62379166666665,
+          "end": 244.04379166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "hotter,",
+          "start": 244.04379166666666,
+          "end": 244.32379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "keep",
+          "start": 244.94379166666664,
+          "end": 245.10379166666667,
+          "asr_matched": true
+        },
+        {
+          "word": "that",
+          "start": 245.10379166666667,
+          "end": 245.32379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "hot",
+          "start": 245.32379166666664,
+          "end": 245.56379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "air",
+          "start": 245.56379166666665,
+          "end": 245.88379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "from",
+          "start": 245.88379166666664,
+          "end": 246.22379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "pouring",
+          "start": 246.22379166666664,
+          "end": 246.50379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "in,",
+          "start": 246.50379166666664,
+          "end": 246.96379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "while",
+          "start": 246.96379166666665,
+          "end": 247.50379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "following",
+          "start": 247.50379166666664,
+          "end": 247.98379166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 247.98379166666666,
+          "end": 248.22379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "ventilation",
+          "start": 248.22379166666664,
+          "end": 248.64379166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "needs",
+          "start": 248.64379166666666,
+          "end": 249.16379166666664,
+          "asr_matched": true
+        },
+        {
+          "word": "of",
+          "start": 249.16379166666664,
+          "end": 249.62379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "your",
+          "start": 249.62379166666665,
+          "end": 249.80379166666665,
+          "asr_matched": true
+        },
+        {
+          "word": "home.",
+          "start": 249.80379166666665,
+          "end": 250.10379166666667,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "similarity": 0.9565217391304348,
+      "recognized": "When outside becomes cooler, safe ventilation can help release heat. Turn off unnecessary heat -producing appliances. And if the home stays dangerously hot, find somewhere cooler rather than treating a fan as a rescue plan.",
+      "words": [
+        {
+          "word": "When",
+          "start": 251.74658333333332,
+          "end": 251.8465833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "outside",
+          "start": 251.8465833333333,
+          "end": 252.08658333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "becomes",
+          "start": 252.08658333333332,
+          "end": 252.70658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "cooler,",
+          "start": 252.70658333333333,
+          "end": 253.12658333333331,
+          "asr_matched": true
+        },
+        {
+          "word": "safe",
+          "start": 253.70658333333333,
+          "end": 253.96658333333332,
+          "asr_matched": true
+        },
+        {
+          "word": "ventilation",
+          "start": 253.96658333333332,
+          "end": 254.2865833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 254.57658333333333,
+          "end": 254.92658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "help",
+          "start": 254.92658333333333,
+          "end": 255.2265833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "release",
+          "start": 255.2265833333333,
+          "end": 255.54658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "heat.",
+          "start": 255.54658333333333,
+          "end": 255.92658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "Turn",
+          "start": 257.16658333333334,
+          "end": 257.1765833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "off",
+          "start": 257.16658333333334,
+          "end": 257.34658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "unnecessary",
+          "start": 257.34658333333334,
+          "end": 257.6865833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "heat-producing",
+          "start": 258.1865833333333,
+          "end": 259.0265833333333,
+          "asr_matched": false
+        },
+        {
+          "word": "appliances.",
+          "start": 259.0265833333333,
+          "end": 259.5065833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "And",
+          "start": 260.5265833333333,
+          "end": 260.53658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "if",
+          "start": 260.5265833333333,
+          "end": 260.60658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 260.60658333333333,
+          "end": 260.7665833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "home",
+          "start": 260.7665833333333,
+          "end": 260.9265833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "stays",
+          "start": 260.9265833333333,
+          "end": 261.40658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "dangerously",
+          "start": 261.40658333333334,
+          "end": 261.8865833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "hot,",
+          "start": 261.8865833333333,
+          "end": 262.5065833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "find",
+          "start": 263.04658333333333,
+          "end": 263.10658333333333,
+          "asr_matched": true
+        },
+        {
+          "word": "somewhere",
+          "start": 263.10658333333333,
+          "end": 263.5065833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "cooler",
+          "start": 263.5065833333333,
+          "end": 263.8865833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "rather",
+          "start": 263.8865833333333,
+          "end": 264.3665833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "than",
+          "start": 264.3665833333333,
+          "end": 264.6865833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "treating",
+          "start": 264.6865833333333,
+          "end": 264.90658333333334,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 264.90658333333334,
+          "end": 265.1465833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "fan",
+          "start": 265.1465833333333,
+          "end": 265.4265833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "as",
+          "start": 265.4265833333333,
+          "end": 265.7465833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 265.7465833333333,
+          "end": 265.8665833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "rescue",
+          "start": 265.8665833333333,
+          "end": 266.1465833333333,
+          "asr_matched": true
+        },
+        {
+          "word": "plan.",
+          "start": 266.1465833333333,
+          "end": 266.5865833333333,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "similarity": 0.9736842105263158,
+      "recognized": "None of this promises a cool room in every building or climate. It gives Finn a better question. Not just, why am I hot now? But where did this energy come from? And where can it go? No. No.",
+      "words": [
+        {
+          "word": "None",
+          "start": 267.52937499999996,
+          "end": 267.66937499999995,
+          "asr_matched": true
+        },
+        {
+          "word": "of",
+          "start": 267.66937499999995,
+          "end": 267.76937499999997,
+          "asr_matched": true
+        },
+        {
+          "word": "this",
+          "start": 267.76937499999997,
+          "end": 267.889375,
+          "asr_matched": true
+        },
+        {
+          "word": "promises",
+          "start": 267.889375,
+          "end": 268.26937499999997,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 268.26937499999997,
+          "end": 268.58937499999996,
+          "asr_matched": true
+        },
+        {
+          "word": "cool",
+          "start": 268.58937499999996,
+          "end": 268.78937499999995,
+          "asr_matched": true
+        },
+        {
+          "word": "room",
+          "start": 268.78937499999995,
+          "end": 269.10937499999994,
+          "asr_matched": true
+        },
+        {
+          "word": "in",
+          "start": 269.10937499999994,
+          "end": 269.28937499999995,
+          "asr_matched": true
+        },
+        {
+          "word": "every",
+          "start": 269.28937499999995,
+          "end": 269.449375,
+          "asr_matched": true
+        },
+        {
+          "word": "building",
+          "start": 269.449375,
+          "end": 269.82937499999997,
+          "asr_matched": true
+        },
+        {
+          "word": "or",
+          "start": 269.82937499999997,
+          "end": 269.98937499999994,
+          "asr_matched": true
+        },
+        {
+          "word": "climate.",
+          "start": 269.98937499999994,
+          "end": 270.34937499999995,
+          "asr_matched": true
+        },
+        {
+          "word": "It",
+          "start": 270.98937499999994,
+          "end": 271.069375,
+          "asr_matched": true
+        },
+        {
+          "word": "gives",
+          "start": 271.069375,
+          "end": 271.249375,
+          "asr_matched": true
+        },
+        {
+          "word": "Finn",
+          "start": 271.249375,
+          "end": 271.54937499999994,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 271.54937499999994,
+          "end": 271.749375,
+          "asr_matched": true
+        },
+        {
+          "word": "better",
+          "start": 271.749375,
+          "end": 271.92937499999994,
+          "asr_matched": true
+        },
+        {
+          "word": "question.",
+          "start": 271.92937499999994,
+          "end": 272.30937499999993,
+          "asr_matched": true
+        },
+        {
+          "word": "Not",
+          "start": 273.14937499999996,
+          "end": 273.15937499999995,
+          "asr_matched": true
+        },
+        {
+          "word": "just,",
+          "start": 273.14937499999996,
+          "end": 273.389375,
+          "asr_matched": true
+        },
+        {
+          "word": "why",
+          "start": 273.78937499999995,
+          "end": 274.189375,
+          "asr_matched": true
+        },
+        {
+          "word": "am",
+          "start": 274.189375,
+          "end": 274.34937499999995,
+          "asr_matched": true
+        },
+        {
+          "word": "I",
+          "start": 274.34937499999995,
+          "end": 274.46937499999996,
+          "asr_matched": true
+        },
+        {
+          "word": "hot",
+          "start": 274.46937499999996,
+          "end": 274.66937499999995,
+          "asr_matched": true
+        },
+        {
+          "word": "now?",
+          "start": 274.66937499999995,
+          "end": 274.98937499999994,
+          "asr_matched": true
+        },
+        {
+          "word": "But,",
+          "start": 275.84937499999995,
+          "end": 276.069375,
+          "asr_matched": true
+        },
+        {
+          "word": "where",
+          "start": 276.069375,
+          "end": 276.48937499999994,
+          "asr_matched": true
+        },
+        {
+          "word": "did",
+          "start": 276.48937499999994,
+          "end": 276.629375,
+          "asr_matched": true
+        },
+        {
+          "word": "this",
+          "start": 276.629375,
+          "end": 276.80937499999993,
+          "asr_matched": true
+        },
+        {
+          "word": "energy",
+          "start": 276.80937499999993,
+          "end": 277.14937499999996,
+          "asr_matched": true
+        },
+        {
+          "word": "come",
+          "start": 277.14937499999996,
+          "end": 277.509375,
+          "asr_matched": true
+        },
+        {
+          "word": "from,",
+          "start": 277.509375,
+          "end": 277.92937499999994,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 278.509375,
+          "end": 278.54937499999994,
+          "asr_matched": true
+        },
+        {
+          "word": "where",
+          "start": 278.54937499999994,
+          "end": 278.749375,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 278.749375,
+          "end": 278.949375,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 278.949375,
+          "end": 279.08937499999996,
+          "asr_matched": true
+        },
+        {
+          "word": "go?",
+          "start": 279.08937499999996,
+          "end": 279.32937499999997,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "similarity": 1.0,
+      "recognized": "The next afternoon, Finn notices sunlight approaching the bedroom window. This time he closes the blinds before the bright patch reaches the floor. No miracle temperature drop, just less sunlight entering that room.",
+      "words": [
+        {
+          "word": "The",
+          "start": 280.879375,
+          "end": 280.95937499999997,
+          "asr_matched": true
+        },
+        {
+          "word": "next",
+          "start": 280.95937499999997,
+          "end": 281.139375,
+          "asr_matched": true
+        },
+        {
+          "word": "afternoon,",
+          "start": 281.139375,
+          "end": 281.639375,
+          "asr_matched": true
+        },
+        {
+          "word": "Finn",
+          "start": 282.099375,
+          "end": 282.259375,
+          "asr_matched": true
+        },
+        {
+          "word": "notices",
+          "start": 282.259375,
+          "end": 282.77937499999996,
+          "asr_matched": true
+        },
+        {
+          "word": "sunlight",
+          "start": 282.77937499999996,
+          "end": 283.179375,
+          "asr_matched": true
+        },
+        {
+          "word": "approaching",
+          "start": 283.179375,
+          "end": 283.89937499999996,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 283.89937499999996,
+          "end": 284.21937499999996,
+          "asr_matched": true
+        },
+        {
+          "word": "bedroom",
+          "start": 284.21937499999996,
+          "end": 284.559375,
+          "asr_matched": true
+        },
+        {
+          "word": "window.",
+          "start": 284.559375,
+          "end": 285.039375,
+          "asr_matched": true
+        },
+        {
+          "word": "This",
+          "start": 285.699375,
+          "end": 285.819375,
+          "asr_matched": true
+        },
+        {
+          "word": "time,",
+          "start": 285.819375,
+          "end": 286.099375,
+          "asr_matched": true
+        },
+        {
+          "word": "he",
+          "start": 286.099375,
+          "end": 286.299375,
+          "asr_matched": true
+        },
+        {
+          "word": "closes",
+          "start": 286.299375,
+          "end": 286.599375,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 286.599375,
+          "end": 286.89937499999996,
+          "asr_matched": true
+        },
+        {
+          "word": "blinds",
+          "start": 286.89937499999996,
+          "end": 287.419375,
+          "asr_matched": true
+        },
+        {
+          "word": "before",
+          "start": 287.419375,
+          "end": 287.639375,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 287.639375,
+          "end": 287.859375,
+          "asr_matched": true
+        },
+        {
+          "word": "bright",
+          "start": 287.859375,
+          "end": 288.07937499999997,
+          "asr_matched": true
+        },
+        {
+          "word": "patch",
+          "start": 288.07937499999997,
+          "end": 288.39937499999996,
+          "asr_matched": true
+        },
+        {
+          "word": "reaches",
+          "start": 288.39937499999996,
+          "end": 288.83937499999996,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 288.83937499999996,
+          "end": 289.199375,
+          "asr_matched": true
+        },
+        {
+          "word": "floor.",
+          "start": 289.199375,
+          "end": 289.45937499999997,
+          "asr_matched": true
+        },
+        {
+          "word": "No",
+          "start": 290.51937499999997,
+          "end": 290.539375,
+          "asr_matched": true
+        },
+        {
+          "word": "miracle",
+          "start": 290.539375,
+          "end": 290.95937499999997,
+          "asr_matched": true
+        },
+        {
+          "word": "temperature",
+          "start": 290.95937499999997,
+          "end": 291.439375,
+          "asr_matched": true
+        },
+        {
+          "word": "drop.",
+          "start": 291.439375,
+          "end": 291.939375,
+          "asr_matched": true
+        },
+        {
+          "word": "Just",
+          "start": 292.499375,
+          "end": 292.699375,
+          "asr_matched": true
+        },
+        {
+          "word": "less",
+          "start": 292.699375,
+          "end": 292.95937499999997,
+          "asr_matched": true
+        },
+        {
+          "word": "sunlight",
+          "start": 292.95937499999997,
+          "end": 293.439375,
+          "asr_matched": true
+        },
+        {
+          "word": "entering",
+          "start": 293.439375,
+          "end": 293.83937499999996,
+          "asr_matched": true
+        },
+        {
+          "word": "that",
+          "start": 293.83937499999996,
+          "end": 294.139375,
+          "asr_matched": true
+        },
+        {
+          "word": "room.",
+          "start": 294.139375,
+          "end": 294.419375,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "similarity": 1.0,
+      "recognized": "Hey, I was going to save that for tonight.",
+      "words": [
+        {
+          "word": "Hey.",
+          "start": 296.06491666666665,
+          "end": 296.24491666666665,
+          "asr_matched": true
+        },
+        {
+          "word": "I",
+          "start": 296.80491666666666,
+          "end": 296.98491666666666,
+          "asr_matched": true
+        },
+        {
+          "word": "was",
+          "start": 296.98491666666666,
+          "end": 297.14491666666663,
+          "asr_matched": true
+        },
+        {
+          "word": "going",
+          "start": 297.14491666666663,
+          "end": 297.3449166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 297.3449166666666,
+          "end": 297.5249166666666,
+          "asr_matched": true
+        },
+        {
+          "word": "save",
+          "start": 297.5249166666666,
+          "end": 297.74491666666665,
+          "asr_matched": true
+        },
+        {
+          "word": "that",
+          "start": 297.74491666666665,
+          "end": 297.94491666666664,
+          "asr_matched": true
+        },
+        {
+          "word": "for",
+          "start": 297.94491666666664,
+          "end": 298.14491666666663,
+          "asr_matched": true
+        },
+        {
+          "word": "tonight.",
+          "start": 298.14491666666663,
+          "end": 298.42491666666666,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "similarity": 1.0,
+      "recognized": "I know. That's why I'm canceling the deposit.",
+      "words": [
+        {
+          "word": "I",
+          "start": 299.292125,
+          "end": 299.372125,
+          "asr_matched": true
+        },
+        {
+          "word": "know.",
+          "start": 299.372125,
+          "end": 299.592125,
+          "asr_matched": true
+        },
+        {
+          "word": "That's",
+          "start": 300.07212499999997,
+          "end": 300.372125,
+          "asr_matched": true
+        },
+        {
+          "word": "why",
+          "start": 300.372125,
+          "end": 300.512125,
+          "asr_matched": true
+        },
+        {
+          "word": "I'm",
+          "start": 300.512125,
+          "end": 300.632125,
+          "asr_matched": true
+        },
+        {
+          "word": "canceling",
+          "start": 300.632125,
+          "end": 301.212125,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 301.212125,
+          "end": 301.312125,
+          "asr_matched": true
+        },
+        {
+          "word": "deposit.",
+          "start": 301.312125,
+          "end": 301.632125,
+          "asr_matched": true
+        }
+      ]
+    }
+  ],
+  "limitation": "ASR comparison and estimated timestamps, not a human listening panel."
+}
