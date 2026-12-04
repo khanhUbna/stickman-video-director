@@ -1,0 +1,9 @@
+{
+  "credential_binding": "GEMINI_API_KEY",
+  "binding_state": "ready",
+  "runtime_variable_present": true,
+  "authenticated_model_list_http": 200,
+  "selected_model_listed": true,
+  "generation_response_audio_saved": true,
+  "secret_values_logged": false
+}

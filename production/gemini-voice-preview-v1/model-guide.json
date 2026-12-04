@@ -1,0 +1,10 @@
+{
+  "url": "https://ai.google.dev/gemini-api/docs/speech-generation",
+  "models_mentioned": [
+    "gemini-2.5-pro-preview-tts",
+    "gemini-3.1-flash-tts-preview",
+    "gemini-3.8-flash-lite-tts",
+    "gemini-3.8-flash-lite-tts.",
+    "gemini-3.8-flash-tts"
+  ]
+}

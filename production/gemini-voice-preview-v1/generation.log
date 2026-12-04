@@ -1,0 +1,38 @@
+{
+  "state": "saved",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Puck",
+  "max_output_tokens": 1536,
+  "approx_target_seconds": 20,
+  "text_sha256": "91a3740cdab35d45708eb3ebfb6d87a1ad36308a06f4b2b0473927411c6f83e4",
+  "automatic_retry": false,
+  "authorization": "User explicitly requested a 20-second Gemini Flash sample; scope is one native recording.",
+  "invoice_verified": false,
+  "usage": {
+    "promptTokenCount": 170,
+    "candidatesTokenCount": 1259,
+    "totalTokenCount": 1429,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 170
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 1259
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "finish_reasons": [
+    "STOP"
+  ],
+  "native_mime": "audio/wav",
+  "duration_seconds": 50.36,
+  "sample_rate": 24000,
+  "channels": 1,
+  "wav_sha256": "1194eec023e73a9386f1f297518725e01202147f9b15e054a066d68de0c0e3bf",
+  "bytes": 2425040
+}

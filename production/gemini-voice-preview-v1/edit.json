@@ -1,0 +1,32 @@
+{
+  "provider": "Google Gemini API",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Puck",
+  "requests": 1,
+  "automatic_retries": 0,
+  "native_return_duration": 50.36,
+  "excluded_leading_instruction_read_seconds": 33.55,
+  "native_story_excerpt_seconds": 16.81,
+  "preview_seconds": 20.0,
+  "postprocessing": "Removed spoken setup directions. Added silence at measured sentence gaps and edges to make 20s; no time stretching, pitch changes, music or extra generation.",
+  "silence_insertion_points_in_native_audio": [
+    37.8,
+    42.25,
+    43.6,
+    45.5,
+    47.1
+  ],
+  "extra_silence_seconds": [
+    0.5,
+    0.5,
+    0.45,
+    0.45,
+    0.5
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "invoice_verified": false,
+  "source_sha256": "1194eec023e73a9386f1f297518725e01202147f9b15e054a066d68de0c0e3bf",
+  "preview_sha256": "8ce9fb9566355d3bbf2a4d1f621e514e2e4aecf218b3f1e203a45ee6a2e3687b",
+  "full_decode": "PASS"
+}

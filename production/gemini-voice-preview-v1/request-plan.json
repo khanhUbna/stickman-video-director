@@ -1,0 +1,18 @@
+{
+  "status": "GENERATED AND DECODE-VERIFIED; 20s story preview available",
+  "requested_by_user": "hãy thử Gemini Flash cho tôi 20 giây",
+  "target_seconds": 20,
+  "target_note": "Approximate native duration; measure after generation, preserve speech rate and complete final line.",
+  "model": "gemini-3.8-flash-tts",
+  "model_source": "https://ai.google.dev/gemini-api/docs/speech-generation",
+  "voice": "Puck",
+  "voice_direction": "Friendly adult American male, curious conversational science story, moderate pace, comic final line.",
+  "script_words": 46,
+  "credentials": "User-supplied GEMINI_API_KEY scoped to generativelanguage.googleapis.com required. Do not reuse platform/infrastructure credentials.",
+  "planned_requests": 1,
+  "automatic_retry": false,
+  "paid_requests_made": 1,
+  "output": "gemini-flash-20s.wav",
+  "actual_native_duration": 50.36,
+  "delivered_preview_seconds": 20
+}
