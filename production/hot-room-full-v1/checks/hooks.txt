@@ -1,0 +1,57 @@
+
+  The sun's gone. Why is my room still an oven?
+  ---------------------------------------------
+    SPECIFICITY   40  ########
+    ADDRESS       26  #####
+    STAKES        22  ####
+    CURIOSITY     59  ###########
+    BREVITY      100  ####################
+    VERDICT       38  WEAK
+    formula      The Question  (1 pattern matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way
+
+  It's dark outside. Why is my room still cooking?
+  ------------------------------------------------
+    SPECIFICITY   40  ########
+    ADDRESS       26  #####
+    STAKES        22  ####
+    CURIOSITY     59  ###########
+    BREVITY      100  ####################
+    VERDICT       38  WEAK
+    formula      The Question  (1 pattern matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way
+
+  The fan feels cool. Why is the thermometer still hot?
+  -----------------------------------------------------
+    SPECIFICITY   40  ########
+    ADDRESS       26  #####
+    STAKES        22  ####
+    CURIOSITY     59  ###########
+    BREVITY      100  ####################
+    VERDICT       38  WEAK
+    formula      The Question  (1 pattern matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way
+
+  Who is heating my room after sunset?
+  ------------------------------------
+    SPECIFICITY   34  ######
+    ADDRESS       26  #####
+    STAKES        22  ####
+    CURIOSITY     42  ########
+    BREVITY       78  ###############
+    VERDICT       33  WEAK
+    formula      The Question  (1 pattern matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way
+
+  The sunshine stopped. The heat did not.
+  ---------------------------------------
+    SPECIFICITY   40  ########
+    ADDRESS       26  #####
+    STAKES        22  ####
+    CURIOSITY     24  ####
+    BREVITY       78  ###############
+    VERDICT       32  WEAK
+    formula      Unclassified  (no formula matched - that is usually a summary, not a hook)
+    weakest      STAKES - name what it costs them to keep doing it the current way
+
+  winner: The sun's gone. Why is my room still an oven?  (38, WEAK)

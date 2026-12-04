@@ -1,0 +1,302 @@
+{
+  "provider": "Kokoro ONNX local CPU",
+  "voices": {
+    "NARRATOR": "am_eric",
+    "FINN": "am_fenrir",
+    "WALL": "am_puck",
+    "FAN": "am_echo"
+  },
+  "speed": 1.0,
+  "paid_calls": 0,
+  "duration": 237.56733333333332,
+  "utterances": [
+    {
+      "id": 0,
+      "scene": 0,
+      "speaker": "FINN",
+      "text": "The sun's gone. Why is my room still an oven?",
+      "vi": "Mặt trời lặn rồi. Sao phòng tôi vẫn như cái lò?",
+      "start": 0.25,
+      "end": 2.6606666666666667
+    },
+    {
+      "id": 1,
+      "scene": 0,
+      "speaker": "NARRATOR",
+      "text": "Finn turns up the fan. He feels cooler. The thermometer doesn't budge. He checks the window. Dark outside. Still roasting inside.",
+      "vi": "Finn bật quạt mạnh hơn. Anh thấy mát hơn. Nhiệt kế vẫn chẳng nhúc nhích. Anh nhìn ra cửa sổ. Ngoài trời đã tối. Trong phòng vẫn nóng hầm hập.",
+      "start": 3.0406666666666666,
+      "end": 9.547333333333334
+    },
+    {
+      "id": 2,
+      "scene": 0,
+      "speaker": "FINN",
+      "text": "Where is the heat coming from?",
+      "vi": "Vậy nhiệt từ đâu ra?",
+      "start": 9.927333333333333,
+      "end": 11.292666666666667
+    },
+    {
+      "id": 3,
+      "scene": 0,
+      "speaker": "WALL",
+      "text": "Me. I've been saving it all day.",
+      "vi": "Tôi đây. Tôi tích nó cả ngày rồi.",
+      "start": 11.672666666666666,
+      "end": 13.379333333333333
+    },
+    {
+      "id": 4,
+      "scene": 1,
+      "speaker": "NARRATOR",
+      "text": "To understand that very unhelpful confession, rewind to the afternoon. Sunlight hits the building. Some energy is reflected. Some is absorbed by the roof, the outside walls, and surfaces inside the room.",
+      "vi": "Muốn hiểu lời thú nhận chẳng giúp ích gì ấy, hãy tua lại buổi chiều. Ánh nắng chiếu vào tòa nhà. Một phần năng lượng bị phản xạ. Một phần được mái nhà, tường ngoài và các bề mặt trong phòng hấp thụ.",
+      "start": 14.229333333333333,
+      "end": 25.322666666666667
+    },
+    {
+      "id": 5,
+      "scene": 1,
+      "speaker": "WALL",
+      "text": "You saw a sunny afternoon. I saw an opportunity.",
+      "vi": "Cậu thấy một buổi chiều đầy nắng. Tôi thấy một cơ hội.",
+      "start": 25.702666666666666,
+      "end": 28.476
+    },
+    {
+      "id": 6,
+      "scene": 1,
+      "speaker": "NARRATOR",
+      "text": "Energy arriving through the day can warm those materials. A sunlit floor doesn't stop existing when its patch of sunlight disappears. Neither does the energy it has gained.",
+      "vi": "Năng lượng nhận được trong ngày có thể làm những vật liệu ấy nóng lên. Sàn nhà được nắng chiếu không biến mất khi vệt nắng rời đi. Năng lượng mà nó nhận được cũng vậy.",
+      "start": 28.855999999999998,
+      "end": 38.093333333333334
+    },
+    {
+      "id": 7,
+      "scene": 1,
+      "speaker": "NARRATOR",
+      "text": "Now the sun sets. Direct sunlight stops reaching this room. But in this room, the warmed masonry is still warmer than the indoor air. It can keep transferring energy into the room after dark.",
+      "vi": "Rồi mặt trời lặn. Ánh nắng trực tiếp không còn chiếu tới căn phòng này. Nhưng trong căn phòng này, phần tường gạch đã nóng lên vẫn ấm hơn không khí bên trong. Nó có thể tiếp tục truyền năng lượng vào phòng khi trời đã tối.",
+      "start": 38.47333333333333,
+      "end": 48.39333333333333
+    },
+    {
+      "id": 8,
+      "scene": 1,
+      "speaker": "FINN",
+      "text": "So sunset clocks you out. It doesn't clock the wall out.",
+      "vi": "Vậy hoàng hôn cho mặt trời nghỉ. Chứ chưa cho bức tường nghỉ.",
+      "start": 48.773333333333326,
+      "end": 51.90933333333333
+    },
+    {
+      "id": 9,
+      "scene": 2,
+      "speaker": "NARRATOR",
+      "text": "Think of a mug of hot tea. Turning off the kettle doesn't make the tea cold. Energy has to leave the tea. The same basic idea applies to warmed building materials, although a building is much more complicated than a mug.",
+      "vi": "Hãy nghĩ đến một cốc trà nóng. Tắt ấm đun không khiến trà lạnh ngay. Năng lượng phải thoát ra khỏi trà. Vật liệu xây dựng đã nóng lên cũng tuân theo ý tưởng cơ bản ấy, dù tòa nhà phức tạp hơn cốc trà rất nhiều.",
+      "start": 52.75933333333332,
+      "end": 63.95933333333332
+    },
+    {
+      "id": 10,
+      "scene": 2,
+      "speaker": "NARRATOR",
+      "text": "How much energy a material stores as it warms depends on its mass, its material, and the temperature change. So a room is more than a box of air. Its floor, walls and furniture matter too.",
+      "vi": "Một vật tích bao nhiêu năng lượng khi nóng lên phụ thuộc vào khối lượng, chất liệu và mức thay đổi nhiệt độ. Vì vậy, căn phòng không chỉ là một hộp không khí. Sàn, tường và đồ đạc cũng có vai trò.",
+      "start": 64.33933333333333,
+      "end": 74.17399999999999
+    },
+    {
+      "id": 11,
+      "scene": 2,
+      "speaker": "WALL",
+      "text": "I prefer the term thermal battery.",
+      "vi": "Tôi thích được gọi là pin nhiệt hơn.",
+      "start": 74.554,
+      "end": 76.41
+    },
+    {
+      "id": 12,
+      "scene": 2,
+      "speaker": "FINN",
+      "text": "Your customer service is terrible.",
+      "vi": "Dịch vụ chăm sóc khách hàng của ông tệ thật.",
+      "start": 76.79,
+      "end": 78.53933333333335
+    },
+    {
+      "id": 13,
+      "scene": 2,
+      "speaker": "NARRATOR",
+      "text": "This isn't the whole explanation for every hot room. Weather, sunlight, ventilation and the building itself all matter. But it explains why darkness outside doesn't instantly cancel a hot afternoon indoors.",
+      "vi": "Đây không phải toàn bộ lời giải cho mọi căn phòng nóng. Thời tiết, ánh nắng, thông gió và chính tòa nhà đều có ảnh hưởng. Nhưng nó giải thích vì sao trời tối bên ngoài không lập tức xóa đi cái nóng tích lại trong nhà cả buổi chiều.",
+      "start": 78.91933333333334,
+      "end": 89.94866666666667
+    },
+    {
+      "id": 14,
+      "scene": 3,
+      "speaker": "NARRATOR",
+      "text": "Finn looks at the fan. If the wall is warming the room, why did the fan make him feel better without visibly changing the thermometer? Because cooling a person and cooling a room are different jobs.",
+      "vi": "Finn nhìn chiếc quạt. Nếu bức tường đang làm phòng nóng lên, vì sao quạt khiến anh dễ chịu hơn mà nhiệt kế chẳng đổi? Vì làm mát một người và làm mát cả căn phòng là hai việc khác nhau.",
+      "start": 90.79866666666668,
+      "end": 100.84666666666668
+    },
+    {
+      "id": 15,
+      "scene": 3,
+      "speaker": "FAN",
+      "text": "Finally. Somebody read my job description.",
+      "vi": "Cuối cùng cũng có người đọc mô tả công việc của tôi.",
+      "start": 101.22666666666667,
+      "end": 104.19200000000001
+    },
+    {
+      "id": 16,
+      "scene": 3,
+      "speaker": "NARRATOR",
+      "text": "Here, moving air helps Finn transfer heat away from his skin. Evaporating sweat also takes energy from his body. That can feel wonderfully cool, even while the room's air stays warm.",
+      "vi": "Ở đây, không khí chuyển động giúp Finn truyền nhiệt ra khỏi da. Mồ hôi bay hơi cũng lấy đi năng lượng từ cơ thể. Cảm giác ấy có thể rất dễ chịu, dù không khí trong phòng vẫn nóng.",
+      "start": 104.572,
+      "end": 114.53466666666667
+    },
+    {
+      "id": 17,
+      "scene": 3,
+      "speaker": "NARRATOR",
+      "text": "But this fan is circulating indoor air, not bringing cooler air in from outside. It isn't a refrigerator. And in extreme heat or high humidity, a fan is no guarantee of safe cooling.",
+      "vi": "Nhưng chiếc quạt này đang đảo không khí trong nhà, không đưa không khí mát hơn từ ngoài vào. Nó không phải tủ lạnh. Và khi quá nóng hoặc quá ẩm, quạt không bảo đảm giúp cơ thể mát một cách an toàn.",
+      "start": 114.91466666666668,
+      "end": 124.792
+    },
+    {
+      "id": 18,
+      "scene": 3,
+      "speaker": "FINN",
+      "text": "Fine. I'll just open the window.",
+      "vi": "Được rồi. Tôi mở cửa sổ là xong.",
+      "start": 125.17200000000001,
+      "end": 126.772
+    },
+    {
+      "id": 19,
+      "scene": 4,
+      "speaker": "NARRATOR",
+      "text": "He opens it. A breeze arrives. So does more warm air. Outside has not cooled below the room yet. Finn has confused the absence of sunshine with the presence of cold air.",
+      "vi": "Anh mở cửa. Gió tràn vào. Kèm theo đó là thêm không khí nóng. Ngoài trời vẫn chưa mát hơn căn phòng. Finn đã nhầm việc không còn nắng với việc đã có không khí lạnh.",
+      "start": 127.62200000000001,
+      "end": 136.64600000000002
+    },
+    {
+      "id": 20,
+      "scene": 4,
+      "speaker": "WALL",
+      "text": "Night is not a temperature.",
+      "vi": "Ban đêm không phải một mức nhiệt độ.",
+      "start": 137.026,
+      "end": 138.51933333333335
+    },
+    {
+      "id": 21,
+      "scene": 4,
+      "speaker": "NARRATOR",
+      "text": "If the air coming in is hotter than the room, opening a window is not a reliable way to lower the room's temperature. A breeze may still feel pleasant on skin. That doesn't mean it is carrying cooler air.",
+      "vi": "Nếu không khí đi vào nóng hơn trong phòng, mở cửa sổ không phải cách đáng tin cậy để hạ nhiệt độ phòng. Gió vẫn có thể khiến da thấy dễ chịu. Điều đó không có nghĩa nó đang đưa không khí mát hơn tới.",
+      "start": 138.89933333333335,
+      "end": 149.35266666666666
+    },
+    {
+      "id": 22,
+      "scene": 4,
+      "speaker": "NARRATOR",
+      "text": "Later, cooler outdoor air can help carry warmth out, if opening windows is safe and practical. But changing the air doesn't instantly cool every surface. The walls and floor can still be giving energy back.",
+      "vi": "Về sau, không khí mát hơn ngoài trời có thể giúp đưa nhiệt ra ngoài, nếu việc mở cửa là an toàn và phù hợp. Nhưng thay không khí không khiến mọi bề mặt lạnh ngay. Tường và sàn vẫn có thể tiếp tục nhả năng lượng.",
+      "start": 149.7326666666667,
+      "end": 160.63400000000001
+    },
+    {
+      "id": 23,
+      "scene": 5,
+      "speaker": "NARRATOR",
+      "text": "There's another reason the room can still feel warm. Warm surfaces exchange infrared radiation with their surroundings, including you. You don't have to touch a wall for its temperature to affect your comfort.",
+      "vi": "Còn một lý do khác khiến phòng vẫn có thể đem lại cảm giác nóng. Những bề mặt ấm trao đổi bức xạ hồng ngoại với môi trường xung quanh, trong đó có bạn. Bạn không cần chạm vào tường thì nhiệt độ của nó mới ảnh hưởng đến cảm giác dễ chịu.",
+      "start": 161.484,
+      "end": 172.364
+    },
+    {
+      "id": 24,
+      "scene": 5,
+      "speaker": "FINN",
+      "text": "So I fixed the air, but the room still has yesterday's attitude.",
+      "vi": "Vậy tôi đã xử lý không khí, nhưng căn phòng vẫn giữ thái độ nóng nảy từ trước.",
+      "start": 172.744,
+      "end": 176.37066666666666
+    },
+    {
+      "id": 25,
+      "scene": 5,
+      "speaker": "NARRATOR",
+      "text": "Not yesterday. Earlier today. And there's the real shift in the story. Finn has been trying to remove heat at bedtime. Some of the most useful work could have started before the room got hot.",
+      "vi": "Không phải hôm qua. Mà là lúc sớm hơn trong hôm nay. Và đây là bước ngoặt thực sự. Finn cứ cố tống nhiệt ra vào giờ đi ngủ. Một số việc hữu ích nhất lẽ ra có thể bắt đầu trước khi phòng nóng lên.",
+      "start": 176.75066666666666,
+      "end": 185.988
+    },
+    {
+      "id": 26,
+      "scene": 6,
+      "speaker": "NARRATOR",
+      "text": "Before sunlight pours through the window, shade it where you can. Close suitable curtains or blinds against the sun. If outside is hotter, keep that hot air from pouring in, while following the ventilation needs of your home.",
+      "vi": "Trước khi ánh nắng tràn qua cửa sổ, hãy che nắng khi có thể. Đóng rèm hoặc mành phù hợp để chắn nắng. Nếu ngoài trời nóng hơn, hạn chế để không khí nóng ùa vào, đồng thời vẫn đáp ứng nhu cầu thông gió của ngôi nhà.",
+      "start": 186.838,
+      "end": 197.50466666666665
+    },
+    {
+      "id": 27,
+      "scene": 6,
+      "speaker": "NARRATOR",
+      "text": "When outside becomes cooler, safe ventilation can help release heat. Turn off unnecessary heat-producing appliances. And if the home stays dangerously hot, find somewhere cooler rather than treating a fan as a rescue plan.",
+      "vi": "Khi ngoài trời mát hơn, thông gió an toàn có thể giúp thoát nhiệt. Tắt những thiết bị tỏa nhiệt không cần thiết. Nếu nhà vẫn nóng đến mức nguy hiểm, hãy tìm nơi mát hơn, thay vì xem chiếc quạt là phương án cứu hộ.",
+      "start": 197.88466666666665,
+      "end": 209.74599999999998
+    },
+    {
+      "id": 28,
+      "scene": 6,
+      "speaker": "NARRATOR",
+      "text": "None of this promises a cool room in every building or climate. It gives Finn a better question. Not just, why am I hot now? But, where did this energy come from, and where can it go?",
+      "vi": "Không cách nào ở đây hứa hẹn làm mát được mọi căn phòng, trong mọi tòa nhà hay khí hậu. Nhưng Finn đã có câu hỏi tốt hơn. Không chỉ là: sao bây giờ tôi nóng? Mà còn là: năng lượng này đến từ đâu, và có thể đi đâu?",
+      "start": 210.12599999999998,
+      "end": 219.1713333333333
+    },
+    {
+      "id": 29,
+      "scene": 7,
+      "speaker": "NARRATOR",
+      "text": "The next afternoon, Finn notices sunlight approaching the bedroom window. This time, he closes the blinds before the bright patch reaches the floor. No miracle temperature drop. Just less sunlight entering that room.",
+      "vi": "Chiều hôm sau, Finn thấy ánh nắng đang tiến tới cửa sổ phòng ngủ. Lần này, anh đóng mành trước khi vệt nắng chạm sàn. Không có màn giảm nhiệt thần kỳ. Chỉ là ít ánh nắng đi vào căn phòng ấy hơn.",
+      "start": 220.0213333333333,
+      "end": 231.3493333333333
+    },
+    {
+      "id": 30,
+      "scene": 7,
+      "speaker": "WALL",
+      "text": "Hey. I was going to save that for tonight.",
+      "vi": "Này. Tôi định để dành chỗ đó cho tối nay mà.",
+      "start": 231.7293333333333,
+      "end": 233.94799999999998
+    },
+    {
+      "id": 31,
+      "scene": 7,
+      "speaker": "FINN",
+      "text": "I know. That's why I'm canceling the deposit.",
+      "vi": "Tôi biết. Thế nên tôi hủy khoản gửi rồi.",
+      "start": 234.32799999999997,
+      "end": 236.7173333333333
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+
+  "Why Your Bedroom Stays Hot at Night"
+  35 chars   score 94/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              35 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Your Room Is Still Holding Today's Heat"
+  39 chars   score 94/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              39 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Why Your Bedroom Won't Cool Down"
+  32 chars   score 94/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              32 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "The Heat Your Bedroom Saved for Tonight"
+  39 chars   score 94/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              39 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Why Nighttime Doesn't Mean a Cooler Room"
+  40 chars   score 94/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              40 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Why Is Your Room Still Hot After Sunset?"
+  40 chars   score 84/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    x  front-load   the first three words are all filler - move the subject forward
+    ok              40 characters, inside the 60-character desktop cut
+    ok              open question in the title
+    ok              thumbnail and title carry different words
+
+  "The Sun Is Gone. Why Is Your Room Still Hot?"
+  44 chars   score 84/100
+    x  mobile       a mobile feed shows about "The Sun Is Gone. Why Is Your Room Still..." - check the subject survives
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              44 characters, inside the 60-character desktop cut
+    ok              open question in the title
+    ok              thumbnail and title carry different words
+
+  "Where Is That Heat Coming From After Sunset?"
+  44 chars   score 84/100
+    x  mobile       a mobile feed shows about "Where Is That Heat Coming From After..." - check the subject survives
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              44 characters, inside the 60-character desktop cut
+    ok              open question in the title
+    ok              thumbnail and title carry different words
+
+  "Why Your Fan Feels Cool but Your Room Doesn't"
+  45 chars   score 80/100
+    x  mobile       a mobile feed shows about "Why Your Fan Feels Cool but Your Room..." - check the subject survives
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              45 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Why Opening Your Window Can Make Your Room Hotter"
+  49 chars   score 80/100
+    x  mobile       a mobile feed shows about "Why Opening Your Window Can Make Your..." - check the subject survives
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              49 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words

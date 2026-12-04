@@ -1,0 +1,48 @@
+{
+  "duration": 239.4,
+  "shots": 57,
+  "panels": 48,
+  "hook_end": 2.6606666666666667,
+  "files": {
+    "en": {
+      "duration": "239.400000",
+      "width": 1280,
+      "height": 720,
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "fps": "30/1",
+      "frames": "7182",
+      "full_decode": "PASS",
+      "bytes": 13633763,
+      "sha256": "2b7d9109e64138ca6071a0e1dd5a2cc9064f57cb3970d687fa23fb7a8077f176"
+    },
+    "vi": {
+      "duration": "239.400000",
+      "width": 1280,
+      "height": 720,
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "fps": "30/1",
+      "frames": "7182",
+      "full_decode": "PASS",
+      "bytes": 13769568,
+      "sha256": "20b969f72f6839c25a29d2e84af74496267a1bef1b4c0a05be66baab7f9fd107"
+    }
+  },
+  "caption_checks": {
+    "en": {
+      "cues": 91,
+      "source_text_coverage": "EXACT",
+      "ordered_nonoverlap": true,
+      "minimum_cue_seconds": 0.59
+    },
+    "vi": {
+      "cues": 87,
+      "source_text_coverage": "EXACT",
+      "ordered_nonoverlap": true,
+      "minimum_cue_seconds": 0.719
+    }
+  }
+}

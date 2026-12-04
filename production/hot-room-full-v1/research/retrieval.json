@@ -1,0 +1,58 @@
+[
+  {
+    "id": "doe-passive",
+    "url": "https://www.energy.gov/energysaver/passive-solar-homes",
+    "status": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "doe-fans",
+    "url": "https://www.energy.gov/energysaver/fans-ventilation",
+    "status": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "doe-shades",
+    "url": "https://www.energy.gov/energysaver/energy-efficient-window-coverings",
+    "status": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "doe-ventilation",
+    "url": "https://www.energy.gov/energysaver/ventilation",
+    "status": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "radiation",
+    "url": "https://openstax.org/books/college-physics-2e/pages/14-7-radiation",
+    "status": "readable",
+    "lines": 558
+  },
+  {
+    "id": "ukhsa",
+    "url": "https://www.gov.uk/government/publications/heatwave-plan-for-england/beat-the-heat-staying-safe-in-hot-weather",
+    "status": "readable",
+    "lines": 62
+  },
+  {
+    "id": "thermal-mass",
+    "url": "https://www.yourhome.gov.au/passive-design/thermal-mass",
+    "status": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "doe-new",
+    "url": "https://www.energy.gov/energysaver/articles/passive-solar-homes",
+    "status": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "ukhsa-guidance",
+    "url": "https://www.gov.uk/guidance/beat-the-heat-advice-for-hot-weather",
+    "final_url": "https://www.gov.uk/guidance/beat-the-heat-advice-for-hot-weather",
+    "status": "readable",
+    "lines": 41
+  },
+  {
+    "id": "home-checklist",
+    "url": "https://www.gov.uk/government/publications/beat-the-heat-hot-weather-advice/beat-the-heat-keep-cool-at-home-checklist",
+    "final_url": "https://www.gov.uk/government/publications/beat-the-heat-resources-for-hot-weather/beat-the-heat-keep-cool-at-home-checklist",
+    "status": "readable",
+    "lines": 83
+  }
+]

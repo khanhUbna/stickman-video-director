@@ -1,0 +1,17 @@
+{
+  "images": "Original AI-generated illustrated scenes and thumbnail using creator-approved original style board; no third-party stock art.",
+  "voice": "Kokoro ONNX local CPU",
+  "voices": {
+    "NARRATOR": "am_eric",
+    "FINN": "am_fenrir",
+    "WALL": "am_puck",
+    "FAN": "am_echo"
+  },
+  "model_license": "Kokoro weights Apache-2.0; existing local model card copied.",
+  "music": "Original quiet procedural plucks and discovery tones synthesized locally in assemble.py; no external music.",
+  "paid_api_calls": 0,
+  "paid_tts_calls": 0,
+  "youtube_upload": false,
+  "visual_mode": "Static illustrated narrative with cuts and static detail crops; not articulated animation.",
+  "sources_attribution": "OpenStax College Physics 2e, CC BY 4.0; UKHSA checklist, Crown copyright / Open Government Licence v3.0. See sources.json and source texts."
+}

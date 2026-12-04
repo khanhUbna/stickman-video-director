@@ -1,0 +1,25 @@
+{
+ "words": 739,
+ "paragraphs": 32,
+ "errors": [
+  "paragraph 0: 10 words (keep 30-75: one breath-group, one take)",
+  "paragraph 1: 21 words (keep 30-75: one breath-group, one take)",
+  "paragraph 2: 6 words (keep 30-75: one breath-group, one take)",
+  "paragraph 3: 7 words (keep 30-75: one breath-group, one take)",
+  "paragraph 5: 9 words (keep 30-75: one breath-group, one take)",
+  "paragraph 6: 28 words (keep 30-75: one breath-group, one take)",
+  "paragraph 8: 11 words (keep 30-75: one breath-group, one take)",
+  "paragraph 11: 6 words (keep 30-75: one breath-group, one take)",
+  "paragraph 12: 5 words (keep 30-75: one breath-group, one take)",
+  "paragraph 15: 6 words (keep 30-75: one breath-group, one take)",
+  "paragraph 18: 6 words (keep 30-75: one breath-group, one take)",
+  "paragraph 20: 5 words (keep 30-75: one breath-group, one take)",
+  "paragraph 24: 12 words (keep 30-75: one breath-group, one take)",
+  "paragraph 30: 9 words (keep 30-75: one breath-group, one take)",
+  "paragraph 31: 8 words (keep 30-75: one breath-group, one take)",
+  "opening scores 38 on hookscore.py (need 60): 'The sun's gone. Why is my room still an oven?'"
+ ],
+ "warnings": [
+  "paragraph 31: 'I'm' is capitalised but not in names"
+ ]
+}
