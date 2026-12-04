@@ -1,0 +1,65 @@
+[
+  {
+    "at_native_master_seconds": 35.10316666666667,
+    "added_seconds": 0.19,
+    "after_turn": 4,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.00021038937848061323
+  },
+  {
+    "at_native_master_seconds": 48.397,
+    "added_seconds": 0.05,
+    "after_turn": 6,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.0008005944546312094
+  },
+  {
+    "at_native_master_seconds": 86.80595833333334,
+    "added_seconds": 0.21,
+    "after_turn": 10,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.0007567750290036201
+  },
+  {
+    "at_native_master_seconds": 117.417,
+    "added_seconds": 0.23,
+    "after_turn": 14,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.0003281214740127325
+  },
+  {
+    "at_native_master_seconds": 131.67283333333333,
+    "added_seconds": 0.03,
+    "after_turn": 16,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.00028226085123606026
+  },
+  {
+    "at_native_master_seconds": 160.05404166666668,
+    "added_seconds": 0.47,
+    "after_turn": 19,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.00028269016183912754
+  },
+  {
+    "at_native_master_seconds": 173.25716666666668,
+    "added_seconds": 0.03,
+    "after_turn": 21,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.00021383991406764835
+  },
+  {
+    "at_native_master_seconds": 197.55841666666666,
+    "added_seconds": 0.15,
+    "after_turn": 23,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.0004266906762495637
+  },
+  {
+    "at_native_master_seconds": 240.83491666666666,
+    "added_seconds": 0.21,
+    "after_turn": 27,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.00042552451486699283
+  }
+]

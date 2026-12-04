@@ -1,0 +1,306 @@
+[
+  {
+    "chapter": 0,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "text_sha256": "e075c489f9fd4d0c670a962a6788a09cec3742570ece9f1439c0ab504af68708",
+    "characters": 242,
+    "max_output_tokens": 1136,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 66,
+      "candidatesTokenCount": 558,
+      "totalTokenCount": 624,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 66
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 558
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 22.31,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.005055,
+    "invoice_verified": false,
+    "wav_sha256": "943129bb898ec352a7104ba920e4a6171fd1d7def7172fbeae99f3f6c7d65560"
+  },
+  {
+    "chapter": 1,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "text_sha256": "d5fea58c68d77f53e842b4925e6f57746442795f4027b11a44ba2d2558f2cdbe",
+    "characters": 678,
+    "max_output_tokens": 2536,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 144,
+      "candidatesTokenCount": 982,
+      "totalTokenCount": 1126,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 144
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 982
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 39.26,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.00891,
+    "invoice_verified": false,
+    "wav_sha256": "09e93149872ec38b341e40e7029a98fb0df0196c87eca1c5b48cf4b9197d2460"
+  },
+  {
+    "chapter": 2,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "text_sha256": "b9572a9e8f11e8346a653dbf152e9bec933df0dde442552577b55b1c152d1ff6",
+    "characters": 690,
+    "max_output_tokens": 2636,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 148,
+      "candidatesTokenCount": 1046,
+      "totalTokenCount": 1194,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 148
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1046
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 41.84,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.009488,
+    "invoice_verified": false,
+    "wav_sha256": "aa4845c6f29c32b0aa36bafb8b1f0ab7cc03a67c2262df6b591971741fcd9fc2"
+  },
+  {
+    "chapter": 3,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "text_sha256": "b4ffefcbb6e8818aab2fb1f2a3296c15b213302e9be0824da03de3bb61faf9f1",
+    "characters": 644,
+    "max_output_tokens": 2496,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 143,
+      "candidatesTokenCount": 1055,
+      "totalTokenCount": 1198,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 143
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1055
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 42.17,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.0095665,
+    "invoice_verified": false,
+    "wav_sha256": "833713ae7633b6d26ffa64280bd4f575baed80eeb0a078c46a2a56fbb88921d4"
+  },
+  {
+    "chapter": 4,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "text_sha256": "e1e383cf7c81440b184ed450dc2c1c05a13d5e9029f6309651a396c8b8eeec6b",
+    "characters": 612,
+    "max_output_tokens": 2476,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 136,
+      "candidatesTokenCount": 940,
+      "totalTokenCount": 1076,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 136
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 940
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 37.59,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.008528,
+    "invoice_verified": false,
+    "wav_sha256": "ca75de253d7aa8c9cde827bf7311568ea0f2ebda3471d5195864df52b5808974"
+  },
+  {
+    "chapter": 5,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "text_sha256": "363cf8185f5d0c5dce7e60e509afd1452756b8a3ff21160863e98468db18c86e",
+    "characters": 468,
+    "max_output_tokens": 1856,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 102,
+      "candidatesTokenCount": 718,
+      "totalTokenCount": 820,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 102
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 718
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 28.71,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.006513,
+    "invoice_verified": false,
+    "wav_sha256": "867324ec111327b247703b95f4004ba9761812930aa1a0e1b1ecf732e21f85f2"
+  },
+  {
+    "chapter": 6,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "text_sha256": "80ea0218f81acb54824303ccd309eba6c8e9cd8861f8eb162c76ff55265a970b",
+    "characters": 634,
+    "max_output_tokens": 2436,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 132,
+      "candidatesTokenCount": 898,
+      "totalTokenCount": 1030,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 132
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 898
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 35.89,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.008148,
+    "invoice_verified": false,
+    "wav_sha256": "5396a29e069b0eec9f15fd9c2ffd5a8a74cc5669c2f45ae4db98f8d3e7461355"
+  },
+  {
+    "chapter": 7,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "text_sha256": "b0c54420c762547b71ea0f0fba0ade218a1e724f660c785b883597caf41a4af3",
+    "characters": 307,
+    "max_output_tokens": 1256,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 67,
+      "candidatesTokenCount": 546,
+      "totalTokenCount": 613,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 67
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 546
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 21.83,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.0049475,
+    "invoice_verified": false,
+    "wav_sha256": "3206966a62bb9a8282912a17a5094def0205aa0bcf07a26071fa22d85831e1ee"
+  }
+]

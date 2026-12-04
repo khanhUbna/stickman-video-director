@@ -1,0 +1,12 @@
+{
+  "script_and_translation_unchanged": true,
+  "prior_independent_factcheck_applies": true,
+  "audio_model": "gemini-3.8-flash-tts",
+  "approved_voice": "Puck",
+  "native_audio_seconds": 269.6,
+  "presentation_seconds": 278.0333333333,
+  "post_recording_time_stretch": false,
+  "native_generations": 8,
+  "estimated_usd": 0.061156,
+  "invoice_verified": false
+}

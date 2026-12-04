@@ -1,0 +1,6 @@
+assets/*
+!assets/board-*.png
+!assets/narration.flac
+!assets/speech.json
+audio/chapter-*.wav
+__pycache__/

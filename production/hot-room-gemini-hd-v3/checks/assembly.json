@@ -1,0 +1,10 @@
+{
+  "duration": 278.03333333333336,
+  "shots": 57,
+  "illustrated_panels": 48,
+  "hook_complete_seconds": 3.59,
+  "paid_api_calls": 8,
+  "voice_provider": "Gemini Flash",
+  "voice": "Puck",
+  "speech_time_stretch": false
+}

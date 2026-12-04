@@ -1,0 +1,16 @@
+{
+  "voice_provider": "Google Gemini API",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Puck",
+  "character_voices": "One Puck storyteller reads all character dialogue and narration.",
+  "paid_generation_calls": 8,
+  "automatic_retries": 0,
+  "estimated_usd": 0.061156,
+  "invoice_verified": false,
+  "voice_scope": "This explicitly requested full Gemini revision; previous audition not included in this cost.",
+  "post_recording_time_stretch": false,
+  "added_pause_seconds": 1.57,
+  "music": "Original quiet procedural plucks and discovery tones synthesized locally.",
+  "images": "Original creator-approved detailed illustrations reused; source panels upscaled for 1080p output, not native-1080 drawing detail.",
+  "youtube_upload": false
+}
