@@ -1,0 +1,503 @@
+{
+  "duration": 340.8,
+  "shots": [
+    {
+      "start": 0.0,
+      "turn": 0,
+      "scene": 0,
+      "image_id": 1,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-01.jpg",
+      "end": 5.033333333333333
+    },
+    {
+      "start": 5.033333333333333,
+      "turn": 1,
+      "scene": 0,
+      "image_id": 4,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-04.jpg",
+      "end": 8.633333333333333
+    },
+    {
+      "start": 8.633333333333333,
+      "turn": 2,
+      "scene": 0,
+      "image_id": 2,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-02.jpg",
+      "end": 15.7
+    },
+    {
+      "start": 15.7,
+      "turn": 4,
+      "scene": 0,
+      "image_id": 5,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-05.jpg",
+      "end": 17.933333333333334
+    },
+    {
+      "start": 17.933333333333334,
+      "turn": 5,
+      "scene": 1,
+      "image_id": 1,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-01.jpg",
+      "end": 24.4
+    },
+    {
+      "start": 24.4,
+      "turn": 5,
+      "scene": 1,
+      "image_id": 6,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-06.jpg",
+      "end": 28.2
+    },
+    {
+      "start": 28.2,
+      "turn": 5,
+      "scene": 1,
+      "image_id": 2,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-02.jpg",
+      "end": 35.3
+    },
+    {
+      "start": 35.3,
+      "turn": 6,
+      "scene": 1,
+      "image_id": 4,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-04.jpg",
+      "end": 38.333333333333336
+    },
+    {
+      "start": 38.333333333333336,
+      "turn": 7,
+      "scene": 1,
+      "image_id": 5,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-05.jpg",
+      "end": 43.03333333333333
+    },
+    {
+      "start": 43.03333333333333,
+      "turn": 8,
+      "scene": 1,
+      "image_id": 7,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-07.jpg",
+      "end": 50.56666666666667
+    },
+    {
+      "start": 50.56666666666667,
+      "turn": 8,
+      "scene": 1,
+      "image_id": 2,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-02.jpg",
+      "end": 58.06666666666667
+    },
+    {
+      "start": 58.06666666666667,
+      "turn": 9,
+      "scene": 1,
+      "image_id": 4,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-04.jpg",
+      "end": 60.13333333333333
+    },
+    {
+      "start": 60.13333333333333,
+      "turn": 10,
+      "scene": 1,
+      "image_id": 5,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-05.jpg",
+      "end": 61.93333333333333
+    },
+    {
+      "start": 61.93333333333333,
+      "turn": 11,
+      "scene": 2,
+      "image_id": 8,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-08.jpg",
+      "end": 70.46666666666667
+    },
+    {
+      "start": 70.46666666666667,
+      "turn": 11,
+      "scene": 2,
+      "image_id": 5,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-05.jpg",
+      "end": 75.73333333333333
+    },
+    {
+      "start": 75.73333333333333,
+      "turn": 12,
+      "scene": 2,
+      "image_id": 8,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-08.jpg",
+      "end": 80.63333333333334
+    },
+    {
+      "start": 80.63333333333334,
+      "turn": 13,
+      "scene": 2,
+      "image_id": 4,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-04.jpg",
+      "end": 82.36666666666666
+    },
+    {
+      "start": 82.36666666666666,
+      "turn": 14,
+      "scene": 2,
+      "image_id": 8,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-08.jpg",
+      "end": 85.26666666666667
+    },
+    {
+      "start": 85.26666666666667,
+      "turn": 15,
+      "scene": 2,
+      "image_id": 9,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-09.jpg",
+      "end": 92.66666666666667
+    },
+    {
+      "start": 92.66666666666667,
+      "turn": 15,
+      "scene": 2,
+      "image_id": 10,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-10.jpg",
+      "end": 103.26666666666667
+    },
+    {
+      "start": 103.26666666666667,
+      "turn": 16,
+      "scene": 2,
+      "image_id": 2,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-02.jpg",
+      "end": 108.46666666666667
+    },
+    {
+      "start": 108.46666666666667,
+      "turn": 17,
+      "scene": 2,
+      "image_id": 10,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-10.jpg",
+      "end": 111.0
+    },
+    {
+      "start": 111.0,
+      "turn": 18,
+      "scene": 2,
+      "image_id": 11,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-11.jpg",
+      "end": 118.96666666666667
+    },
+    {
+      "start": 118.96666666666667,
+      "turn": 19,
+      "scene": 3,
+      "image_id": 12,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-12.jpg",
+      "end": 127.96666666666667
+    },
+    {
+      "start": 127.96666666666667,
+      "turn": 19,
+      "scene": 3,
+      "image_id": 13,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-13.jpg",
+      "end": 131.26666666666668
+    },
+    {
+      "start": 131.26666666666668,
+      "turn": 20,
+      "scene": 3,
+      "image_id": 14,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-14.jpg",
+      "end": 137.56666666666666
+    },
+    {
+      "start": 137.56666666666666,
+      "turn": 20,
+      "scene": 3,
+      "image_id": 3,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-03.jpg",
+      "end": 147.1
+    },
+    {
+      "start": 147.1,
+      "turn": 22,
+      "scene": 3,
+      "image_id": 5,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-05.jpg",
+      "end": 150.76666666666668
+    },
+    {
+      "start": 150.76666666666668,
+      "turn": 23,
+      "scene": 3,
+      "image_id": 14,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-14.jpg",
+      "end": 156.0
+    },
+    {
+      "start": 156.0,
+      "turn": 23,
+      "scene": 3,
+      "image_id": 3,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-03.jpg",
+      "end": 167.9
+    },
+    {
+      "start": 167.9,
+      "turn": 25,
+      "scene": 3,
+      "image_id": 5,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-05.jpg",
+      "end": 171.7
+    },
+    {
+      "start": 171.7,
+      "turn": 26,
+      "scene": 4,
+      "image_id": 15,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-15.jpg",
+      "end": 180.8
+    },
+    {
+      "start": 180.8,
+      "turn": 26,
+      "scene": 4,
+      "image_id": 16,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-16.jpg",
+      "end": 188.6
+    },
+    {
+      "start": 188.6,
+      "turn": 27,
+      "scene": 4,
+      "image_id": 17,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-17.jpg",
+      "end": 195.6
+    },
+    {
+      "start": 195.6,
+      "turn": 27,
+      "scene": 4,
+      "image_id": 18,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-18.jpg",
+      "end": 201.73333333333332
+    },
+    {
+      "start": 201.73333333333332,
+      "turn": 29,
+      "scene": 4,
+      "image_id": 19,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-19.jpg",
+      "end": 203.16666666666666
+    },
+    {
+      "start": 203.16666666666666,
+      "turn": 30,
+      "scene": 4,
+      "image_id": 20,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-20.jpg",
+      "end": 212.36666666666667
+    },
+    {
+      "start": 212.36666666666667,
+      "turn": 30,
+      "scene": 4,
+      "image_id": 19,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-19.jpg",
+      "end": 218.2
+    },
+    {
+      "start": 218.2,
+      "turn": 31,
+      "scene": 4,
+      "image_id": 20,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-20.jpg",
+      "end": 219.96666666666667
+    },
+    {
+      "start": 219.96666666666667,
+      "turn": 32,
+      "scene": 4,
+      "image_id": 19,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-19.jpg",
+      "end": 222.46666666666667
+    },
+    {
+      "start": 222.46666666666667,
+      "turn": 33,
+      "scene": 5,
+      "image_id": 22,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-22.jpg",
+      "end": 227.26666666666668
+    },
+    {
+      "start": 227.26666666666668,
+      "turn": 33,
+      "scene": 5,
+      "image_id": 23,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-23.jpg",
+      "end": 238.26666666666668
+    },
+    {
+      "start": 238.26666666666668,
+      "turn": 34,
+      "scene": 5,
+      "image_id": 24,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-24.jpg",
+      "end": 242.66666666666666
+    },
+    {
+      "start": 242.66666666666666,
+      "turn": 35,
+      "scene": 5,
+      "image_id": 25,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-25.jpg",
+      "end": 247.76666666666668
+    },
+    {
+      "start": 247.76666666666668,
+      "turn": 36,
+      "scene": 5,
+      "image_id": 22,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-22.jpg",
+      "end": 257.6
+    },
+    {
+      "start": 257.6,
+      "turn": 36,
+      "scene": 5,
+      "image_id": 21,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-21.jpg",
+      "end": 260.76666666666665
+    },
+    {
+      "start": 260.76666666666665,
+      "turn": 36,
+      "scene": 5,
+      "image_id": 26,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-26.jpg",
+      "end": 265.7
+    },
+    {
+      "start": 265.7,
+      "turn": 37,
+      "scene": 5,
+      "image_id": 27,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-27.jpg",
+      "end": 268.53333333333336
+    },
+    {
+      "start": 268.53333333333336,
+      "turn": 38,
+      "scene": 5,
+      "image_id": 26,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-26.jpg",
+      "end": 272.0
+    },
+    {
+      "start": 272.0,
+      "turn": 39,
+      "scene": 6,
+      "image_id": 28,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-28.jpg",
+      "end": 277.53333333333336
+    },
+    {
+      "start": 277.53333333333336,
+      "turn": 39,
+      "scene": 6,
+      "image_id": 29,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-29.jpg",
+      "end": 289.76666666666665
+    },
+    {
+      "start": 289.76666666666665,
+      "turn": 40,
+      "scene": 6,
+      "image_id": 28,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-28.jpg",
+      "end": 291.96666666666664
+    },
+    {
+      "start": 291.96666666666664,
+      "turn": 41,
+      "scene": 6,
+      "image_id": 29,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-29.jpg",
+      "end": 295.2
+    },
+    {
+      "start": 295.2,
+      "turn": 42,
+      "scene": 6,
+      "image_id": 30,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-30.jpg",
+      "end": 301.3
+    },
+    {
+      "start": 301.3,
+      "turn": 42,
+      "scene": 6,
+      "image_id": 31,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-31.jpg",
+      "end": 306.7
+    },
+    {
+      "start": 306.7,
+      "turn": 42,
+      "scene": 6,
+      "image_id": 32,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-32.jpg",
+      "end": 312.7
+    },
+    {
+      "start": 312.7,
+      "turn": 43,
+      "scene": 6,
+      "image_id": 31,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-31.jpg",
+      "end": 314.73333333333335
+    },
+    {
+      "start": 314.73333333333335,
+      "turn": 44,
+      "scene": 6,
+      "image_id": 32,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-32.jpg",
+      "end": 324.53333333333336
+    },
+    {
+      "start": 324.53333333333336,
+      "turn": 45,
+      "scene": 7,
+      "image_id": 29,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-29.jpg",
+      "end": 331.6
+    },
+    {
+      "start": 331.6,
+      "turn": 45,
+      "scene": 7,
+      "image_id": 32,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-32.jpg",
+      "end": 337.26666666666665
+    },
+    {
+      "start": 337.26666666666665,
+      "turn": 47,
+      "scene": 7,
+      "image_id": 33,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-33.jpg",
+      "end": 338.06666666666666
+    },
+    {
+      "start": 338.06666666666666,
+      "turn": 47,
+      "scene": 7,
+      "image_id": 34,
+      "image": "/workspace/stickman-video-director/production/fridge-painted-full-v5/assets/frame-34.jpg",
+      "ending_reaction": true,
+      "end": 340.8
+    }
+  ],
+  "visual_mode": "Individual full-frame painted illustrations, cuts only; not articulated animation. No vector scenes or burned captions."
+}

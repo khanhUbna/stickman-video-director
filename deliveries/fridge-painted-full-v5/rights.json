@@ -1,0 +1,10 @@
+{
+  "images": "31 newly generated individual full-frame painted illustrations plus 3 creator-approved review images; built-in image generation, no external paid image API. Original sources preserved in production/fridge-painted-full-v5/assets/.",
+  "native_image_dimensions": "1672\u00d7941 or approximately that aspect/size; 1920\u00d71080 video output is resampled. Not native Full-HD artwork. No small multi-panel crops.",
+  "voices": "Approved Google Gemini Flash/Puck narration reused as the exact accepted AAC packet stream; single storyteller reads all roles.",
+  "new_paid_tts_calls": 0,
+  "new_other_paid_api_calls": 0,
+  "voice_time_stretch": false,
+  "music": "Accepted original locally synthesized music and tones, unchanged.",
+  "subtitle_policy": "No burned subtitles. English/Vietnamese SRTs provided separately."
+}

@@ -1,0 +1,7 @@
+assets/frame-*.jpg
+assets/frames.txt
+assets/soundtrack.flac
+__pycache__/
+checks/render.progress
+checks/build.log
+checks/qa.log
