@@ -1,0 +1,11 @@
+{
+  "channel": "Psychology Facts",
+  "visuals": "Previously accepted channel-specific painted gray-haired green-waistcoat stickman, character packages and hobby-room art reused from production/rest-guilt-stickman-v2; no new image API call. Original local animated phone, drawing and book props.",
+  "code": "Project-local derivative of existing renderer; inherited MIT notice preserved.",
+  "voice": "One newly requested Gemini Flash TTS / Algieba AI-generated narration; native speed. Not a recording of a real person.",
+  "paid_calls": 1,
+  "estimated_usd": 0.003888,
+  "invoice_verified": false,
+  "sound_effects": "Original local deterministic synthesis. No stock music.",
+  "licenses_note": "MIT notice applies to inherited animation software; do not infer a third-party blanket license for provider-generated speech."
+}

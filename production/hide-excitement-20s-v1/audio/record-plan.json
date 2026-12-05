@@ -1,0 +1,28 @@
+{
+  "authorization": "User requested a 20-second preview after the proposed Gemini Algieba voice and hook; scope one recording for this preview.",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Algieba",
+  "language": "en-US",
+  "chapters": [
+    {
+      "chapter": 0,
+      "turn_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "words": 37,
+      "max_output_tokens": 700
+    }
+  ],
+  "agent_execution_ceiling_usd": 0.01,
+  "ceiling_note": "Agent-imposed limit, not a user-specified budget.",
+  "usd_per_million_text_tokens": 0.5,
+  "usd_per_million_audio_tokens": 9,
+  "pricing_source": "https://cloud.google.com/text-to-speech/pricing",
+  "pricing_note": "Same-day published Gemini 3.8 Flash TTS rate saved in fridge-gemini-hd-v2 research/gemini-pricing.txt; estimate, invoice not accessed.",
+  "automatic_retry": false
+}

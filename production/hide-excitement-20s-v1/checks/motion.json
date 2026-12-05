@@ -1,0 +1,50 @@
+{
+  "frames": 600,
+  "fps": 30,
+  "duration_seconds": 20,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "max_bone_error_px": 1.4210854715202004e-13,
+  "max_prop_contact_error_px": 0.0,
+  "max_planted_foot_drift_px": 0.0,
+  "max_same_shot_arm_joint_step_px": 5.902340550858355,
+  "shots": [
+    {
+      "time": 0.0,
+      "shot": "draft_delete"
+    },
+    {
+      "time": 4.4,
+      "shot": "proud_drawing"
+    },
+    {
+      "time": 7.56667,
+      "shot": "hesitation"
+    },
+    {
+      "time": 9.76667,
+      "shot": "close_hide"
+    },
+    {
+      "time": 11.66667,
+      "shot": "release"
+    },
+    {
+      "time": 13.53333,
+      "shot": "relief_question"
+    },
+    {
+      "time": 18.0,
+      "shot": "empty_draft_callback"
+    }
+  ],
+  "draft_ever_sent": false,
+  "human_playback_approval": "pending creator preview",
+  "limitations": [
+    "Local rig geometric assertions do not constitute a universal animation acceptance suite.",
+    "720p painted source; deliberate detail camera crops are resampled.",
+    "No claims of clinical causation; scene is illustrative fiction."
+  ]
+}

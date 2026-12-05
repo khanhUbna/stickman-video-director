@@ -1,0 +1,8 @@
+{
+  "mp4_probe_pass": true,
+  "full_decode_exit": 0,
+  "hook_complete_seconds": 3.49,
+  "captions": "separate sidecars, no subtitle stream or burned-in text captions",
+  "creator_approval": "pending",
+  "resolution": "720p, not native1080"
+}

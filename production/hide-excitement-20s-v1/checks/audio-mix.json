@@ -1,0 +1,10 @@
+{
+  "native_speech_speed_preserved": true,
+  "narration_source": "assets/narration.flac",
+  "tts_calls": 1,
+  "music": "none",
+  "effects": "original deterministic local synthesis",
+  "raw_peak": 0.7299911000675794,
+  "duration": 20,
+  "sample_rate": 24000
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "chapter": 0,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algieba",
+    "text_sha256": "ecc87c85eb6e4bcba15a922fb870e1c929cd259d6571ee9d6f40657b7dff14d6",
+    "characters": 213,
+    "max_output_tokens": 555,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 54,
+      "candidatesTokenCount": 429,
+      "totalTokenCount": 483,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 54
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 429
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 17.14,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.003888,
+    "invoice_verified": false,
+    "wav_sha256": "18e68668f4ff6c6a3e41cc00f536d843b251a4d026778d0c08a553953939eb0a"
+  }
+]

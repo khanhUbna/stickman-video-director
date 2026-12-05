@@ -1,0 +1,6 @@
+__pycache__/
+output/
+checks/preview-*.jpg
+checks/qa-*.jpg
+checks/frame-events.json
+assets/mix-raw.wav

@@ -1,0 +1,282 @@
+{
+  "model": "faster-whisper-base.en local CPU",
+  "method": "Native chapter audio recognized locally; exact script words mapped to matched timestamps; unmatched tokens interpolated. No TTS API or time stretching during alignment.",
+  "token_similarity": 0.972972972972973,
+  "chapters": [
+    {
+      "chapter": 0,
+      "similarity": 0.972972972972973,
+      "recognized": "You type, I made this. Then hit delete. A minute ago, you love that drawing. Now someone might see it. You hide the sketchbook. Nobody's criticized it, so why does keeping it secret already feel like relief?",
+      "differences": [
+        {
+          "type": "replace",
+          "source": "loved",
+          "recognized": "love"
+        }
+      ],
+      "native_duration": 17.14,
+      "start": 0.25
+    }
+  ],
+  "utterances": [
+    {
+      "id": 0,
+      "chapter": 0,
+      "words": [
+        {
+          "word": "You",
+          "start": 0.25,
+          "end": 0.47,
+          "asr_matched": true
+        },
+        {
+          "word": "type,",
+          "start": 0.47,
+          "end": 0.6699999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "I",
+          "start": 1.03,
+          "end": 1.37,
+          "asr_matched": true
+        },
+        {
+          "word": "made",
+          "start": 1.37,
+          "end": 1.59,
+          "asr_matched": true
+        },
+        {
+          "word": "this.",
+          "start": 1.59,
+          "end": 1.91,
+          "asr_matched": true
+        },
+        {
+          "word": "Then",
+          "start": 2.97,
+          "end": 3.05,
+          "asr_matched": true
+        },
+        {
+          "word": "hit",
+          "start": 3.05,
+          "end": 3.23,
+          "asr_matched": true
+        },
+        {
+          "word": "delete.",
+          "start": 3.23,
+          "end": 3.49,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "chapter": 0,
+      "words": [
+        {
+          "word": "A",
+          "start": 4.45,
+          "end": 4.87,
+          "asr_matched": true
+        },
+        {
+          "word": "minute",
+          "start": 4.87,
+          "end": 5.09,
+          "asr_matched": true
+        },
+        {
+          "word": "ago,",
+          "start": 5.09,
+          "end": 5.39,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 5.39,
+          "end": 5.67,
+          "asr_matched": true
+        },
+        {
+          "word": "loved",
+          "start": 5.699999999999999,
+          "end": 6.01,
+          "asr_matched": false
+        },
+        {
+          "word": "that",
+          "start": 6.01,
+          "end": 6.27,
+          "asr_matched": true
+        },
+        {
+          "word": "drawing.",
+          "start": 6.27,
+          "end": 6.55,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "chapter": 0,
+      "words": [
+        {
+          "word": "Now",
+          "start": 7.61,
+          "end": 7.83,
+          "asr_matched": true
+        },
+        {
+          "word": "someone",
+          "start": 7.83,
+          "end": 8.21,
+          "asr_matched": true
+        },
+        {
+          "word": "might",
+          "start": 8.21,
+          "end": 8.43,
+          "asr_matched": true
+        },
+        {
+          "word": "see",
+          "start": 8.43,
+          "end": 8.69,
+          "asr_matched": true
+        },
+        {
+          "word": "it.",
+          "start": 8.69,
+          "end": 8.91,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "chapter": 0,
+      "words": [
+        {
+          "word": "You",
+          "start": 9.81,
+          "end": 9.99,
+          "asr_matched": true
+        },
+        {
+          "word": "hide",
+          "start": 9.99,
+          "end": 10.17,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 10.17,
+          "end": 10.31,
+          "asr_matched": true
+        },
+        {
+          "word": "sketchbook.",
+          "start": 10.31,
+          "end": 10.71,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "chapter": 0,
+      "words": [
+        {
+          "word": "Nobody's",
+          "start": 11.71,
+          "end": 12.27,
+          "asr_matched": true
+        },
+        {
+          "word": "criticized",
+          "start": 12.27,
+          "end": 12.51,
+          "asr_matched": true
+        },
+        {
+          "word": "it.",
+          "start": 12.51,
+          "end": 13.07,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "chapter": 0,
+      "words": [
+        {
+          "word": "So",
+          "start": 13.57,
+          "end": 14.11,
+          "asr_matched": true
+        },
+        {
+          "word": "why",
+          "start": 14.11,
+          "end": 14.33,
+          "asr_matched": true
+        },
+        {
+          "word": "does",
+          "start": 14.33,
+          "end": 14.45,
+          "asr_matched": true
+        },
+        {
+          "word": "keeping",
+          "start": 14.45,
+          "end": 14.65,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 14.65,
+          "end": 14.89,
+          "asr_matched": true
+        },
+        {
+          "word": "secret",
+          "start": 14.89,
+          "end": 15.19,
+          "asr_matched": true
+        },
+        {
+          "word": "already",
+          "start": 15.19,
+          "end": 15.69,
+          "asr_matched": true
+        },
+        {
+          "word": "feel",
+          "start": 15.69,
+          "end": 16.09,
+          "asr_matched": true
+        },
+        {
+          "word": "like",
+          "start": 16.09,
+          "end": 16.35,
+          "asr_matched": true
+        },
+        {
+          "word": "relief?",
+          "start": 16.35,
+          "end": 16.65,
+          "asr_matched": true
+        }
+      ]
+    }
+  ],
+  "limitation": "Automatic recognition comparison and estimated timestamps; not human listening or proof of every pronunciation."
+}
