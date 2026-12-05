@@ -1,0 +1,81 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Algieba",
+  "agent_execution_ceiling_usd": 0.15,
+  "usd_per_million_text_tokens": 0.5,
+  "usd_per_million_audio_tokens": 9,
+  "pricing_date": "2026-12-05",
+  "chapters": [
+    {
+      "chapter": 0,
+      "words": 37,
+      "turn_ids": [
+        0
+      ],
+      "reuse_only": true
+    },
+    {
+      "chapter": 1,
+      "words": 68,
+      "turn_ids": [
+        1
+      ],
+      "max_output_tokens": 1292
+    },
+    {
+      "chapter": 2,
+      "words": 92,
+      "turn_ids": [
+        2
+      ],
+      "max_output_tokens": 1748
+    },
+    {
+      "chapter": 3,
+      "words": 74,
+      "turn_ids": [
+        3
+      ],
+      "max_output_tokens": 1406
+    },
+    {
+      "chapter": 4,
+      "words": 68,
+      "turn_ids": [
+        4
+      ],
+      "max_output_tokens": 1292
+    },
+    {
+      "chapter": 5,
+      "words": 114,
+      "turn_ids": [
+        5
+      ],
+      "max_output_tokens": 2166
+    },
+    {
+      "chapter": 6,
+      "words": 71,
+      "turn_ids": [
+        6
+      ],
+      "max_output_tokens": 1349
+    },
+    {
+      "chapter": 7,
+      "words": 63,
+      "turn_ids": [
+        7
+      ],
+      "max_output_tokens": 1200
+    }
+  ],
+  "reused_opening": {
+    "chapter": 0,
+    "source": "../hide-excitement-20s-v1/audio/chapter-00.wav",
+    "native_seconds": 17.14
+  },
+  "automatic_retry": false,
+  "user_set_budget": false
+}

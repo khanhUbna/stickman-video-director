@@ -1,0 +1,632 @@
+{
+  "duration": 241.0,
+  "fps": 30,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "native_audio_preserved": true,
+  "shots": [
+    {
+      "start": 0,
+      "action": "phone_delete",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 0,
+      "anchor": "You type",
+      "end": 4.39
+    },
+    {
+      "start": 4.39,
+      "action": "proud_hold",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 0,
+      "anchor": "A minute ago",
+      "end": 7.55
+    },
+    {
+      "start": 7.55,
+      "action": "inspect_art",
+      "set": "studio",
+      "camera": "face",
+      "chapter": 0,
+      "anchor": "Now someone",
+      "end": 9.75
+    },
+    {
+      "start": 9.75,
+      "action": "hide_book",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 0,
+      "anchor": "You hide",
+      "end": 11.65
+    },
+    {
+      "start": 11.65,
+      "action": "relief",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 0,
+      "anchor": "Nobody's criticized",
+      "end": 13.51
+    },
+    {
+      "start": 13.51,
+      "action": "phone_empty",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 0,
+      "anchor": "So why",
+      "end": 18.23
+    },
+    {
+      "start": 18.23,
+      "action": "walk_in",
+      "set": "studio",
+      "camera": "wide",
+      "chapter": 1,
+      "anchor": "Let's stay",
+      "end": 21.41
+    },
+    {
+      "start": 21.41,
+      "action": "draw_tree",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 1,
+      "anchor": "You spent",
+      "end": 24.81
+    },
+    {
+      "start": 24.81,
+      "action": "bird_detail",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 1,
+      "anchor": "One bird",
+      "end": 26.81
+    },
+    {
+      "start": 26.81,
+      "action": "enjoy_hold",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 1,
+      "anchor": "You don't care",
+      "end": 29.89
+    },
+    {
+      "start": 29.89,
+      "action": "phone_photo",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 1,
+      "anchor": "Then you photograph",
+      "end": 32.21
+    },
+    {
+      "start": 32.21,
+      "action": "inspect_art",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 1,
+      "anchor": "Before you even",
+      "end": 35.73
+    },
+    {
+      "start": 35.73,
+      "action": "inspect_art",
+      "set": "studio",
+      "camera": "face",
+      "chapter": 1,
+      "anchor": "You start looking",
+      "end": 39.95
+    },
+    {
+      "start": 39.95,
+      "action": "judge_self",
+      "set": "studio",
+      "camera": "wide",
+      "chapter": 1,
+      "anchor": "The audience",
+      "end": 44.18
+    },
+    {
+      "start": 44.18,
+      "action": "friend_show",
+      "set": "living",
+      "camera": "wide",
+      "chapter": 2,
+      "anchor": "Maybe you remember",
+      "end": 50.34
+    },
+    {
+      "start": 50.34,
+      "action": "friend_kind",
+      "set": "living",
+      "camera": "medium",
+      "chapter": 2,
+      "anchor": "They meant",
+      "end": 51.56
+    },
+    {
+      "start": 51.56,
+      "action": "enjoy_hold",
+      "set": "living",
+      "camera": "face",
+      "chapter": 2,
+      "anchor": "You smiled",
+      "end": 52.96
+    },
+    {
+      "start": 52.96,
+      "action": "shop",
+      "set": "studio",
+      "camera": "desk",
+      "chapter": 2,
+      "anchor": "Later",
+      "end": 58.0
+    },
+    {
+      "start": 58.0,
+      "action": "draw_tree",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 2,
+      "anchor": "You had wanted",
+      "end": 59.86
+    },
+    {
+      "start": 59.86,
+      "action": "deadline",
+      "set": "studio",
+      "camera": "desk",
+      "chapter": 2,
+      "anchor": "Somehow",
+      "end": 63.14
+    },
+    {
+      "start": 63.14,
+      "action": "shop_close",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 2,
+      "anchor": "Your friend",
+      "end": 65.4
+    },
+    {
+      "start": 65.4,
+      "action": "thoughtful",
+      "set": "studio",
+      "camera": "face",
+      "chapter": 2,
+      "anchor": "You had heard",
+      "end": 68.92
+    },
+    {
+      "start": 68.92,
+      "action": "drawer_close",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 2,
+      "anchor": "Soon",
+      "end": 72.8
+    },
+    {
+      "start": 72.8,
+      "action": "deadline",
+      "set": "studio",
+      "camera": "desk",
+      "chapter": 2,
+      "anchor": "A pleasant",
+      "end": 77.37
+    },
+    {
+      "start": 77.37,
+      "action": "inspect_art",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 3,
+      "anchor": "That can",
+      "end": 81.65
+    },
+    {
+      "start": 81.65,
+      "action": "judge_self",
+      "set": "studio",
+      "camera": "wide",
+      "chapter": 3,
+      "anchor": "An activity",
+      "end": 86.41
+    },
+    {
+      "start": 86.41,
+      "action": "choice",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 3,
+      "anchor": "Research",
+      "end": 90.17
+    },
+    {
+      "start": 90.17,
+      "action": "deadline",
+      "set": "studio",
+      "camera": "desk",
+      "chapter": 3,
+      "anchor": "Pressure",
+      "end": 94.29
+    },
+    {
+      "start": 94.29,
+      "action": "draw_free",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 3,
+      "anchor": "while meaningful",
+      "end": 99.43
+    },
+    {
+      "start": 99.43,
+      "action": "thoughtful",
+      "set": "studio",
+      "camera": "face",
+      "chapter": 3,
+      "anchor": "That doesn't prove",
+      "end": 102.39
+    },
+    {
+      "start": 102.39,
+      "action": "phone_empty",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 3,
+      "anchor": "It gives",
+      "end": 103.87
+    },
+    {
+      "start": 103.87,
+      "action": "judge_self",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 3,
+      "anchor": "When you imagine",
+      "end": 109.49
+    },
+    {
+      "start": 109.49,
+      "action": "deadline",
+      "set": "studio",
+      "camera": "desk",
+      "chapter": 4,
+      "anchor": "A better",
+      "end": 111.37
+    },
+    {
+      "start": 111.37,
+      "action": "shop",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 4,
+      "anchor": "A finished",
+      "end": 116.75
+    },
+    {
+      "start": 116.75,
+      "action": "drawer_close",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 4,
+      "anchor": "But here's",
+      "end": 120.41
+    },
+    {
+      "start": 120.41,
+      "action": "walk_away",
+      "set": "living",
+      "camera": "wide",
+      "chapter": 4,
+      "anchor": "and the pressure",
+      "end": 122.65
+    },
+    {
+      "start": 122.65,
+      "action": "hesitate",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 4,
+      "anchor": "Now you won't",
+      "end": 126.67
+    },
+    {
+      "start": 126.67,
+      "action": "erase",
+      "set": "studio",
+      "camera": "desk",
+      "chapter": 4,
+      "anchor": "You erase",
+      "end": 129.63
+    },
+    {
+      "start": 129.63,
+      "action": "inspect_art",
+      "set": "studio",
+      "camera": "face",
+      "chapter": 4,
+      "anchor": "You practice",
+      "end": 133.47
+    },
+    {
+      "start": 133.47,
+      "action": "empty_room",
+      "set": "studio",
+      "camera": "wide",
+      "chapter": 4,
+      "anchor": "Nobody entered",
+      "end": 135.13
+    },
+    {
+      "start": 135.13,
+      "action": "judge_self",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 4,
+      "anchor": "Yet you",
+      "end": 139.92
+    },
+    {
+      "start": 139.92,
+      "action": "boundary",
+      "set": "living",
+      "camera": "medium",
+      "chapter": 5,
+      "anchor": "This is where",
+      "end": 144.0
+    },
+    {
+      "start": 144.0,
+      "action": "draw_free",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 5,
+      "anchor": "You can keep",
+      "end": 147.32
+    },
+    {
+      "start": 147.32,
+      "action": "phone_empty",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 5,
+      "anchor": "You don't owe",
+      "end": 149.76
+    },
+    {
+      "start": 149.76,
+      "action": "thoughtful",
+      "set": "studio",
+      "camera": "face",
+      "chapter": 5,
+      "anchor": "The problem",
+      "end": 153.14
+    },
+    {
+      "start": 153.14,
+      "action": "judge_self",
+      "set": "studio",
+      "camera": "wide",
+      "chapter": 5,
+      "anchor": "It's that",
+      "end": 159.0
+    },
+    {
+      "start": 159.0,
+      "action": "comments",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 5,
+      "anchor": "Posting everything",
+      "end": 162.0
+    },
+    {
+      "start": 162.0,
+      "action": "judge_self",
+      "set": "living",
+      "camera": "wide",
+      "chapter": 5,
+      "anchor": "You could carry",
+      "end": 165.92
+    },
+    {
+      "start": 165.92,
+      "action": "boundary",
+      "set": "living",
+      "camera": "medium",
+      "chapter": 5,
+      "anchor": "Of course",
+      "end": 171.56
+    },
+    {
+      "start": 171.56,
+      "action": "enjoy_hold",
+      "set": "studio",
+      "camera": "wide",
+      "chapter": 5,
+      "anchor": "Sometimes",
+      "end": 174.68
+    },
+    {
+      "start": 174.68,
+      "action": "choice",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 5,
+      "anchor": "The useful question",
+      "end": 179.22
+    },
+    {
+      "start": 179.22,
+      "action": "hesitate",
+      "set": "studio",
+      "camera": "face",
+      "chapter": 5,
+      "anchor": "or whether",
+      "end": 183.09
+    },
+    {
+      "start": 183.09,
+      "action": "walk_in",
+      "set": "studio",
+      "camera": "wide",
+      "chapter": 6,
+      "anchor": "So you try",
+      "end": 185.35
+    },
+    {
+      "start": 185.35,
+      "action": "reopen_drawer",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 6,
+      "anchor": "You open",
+      "end": 186.49
+    },
+    {
+      "start": 186.49,
+      "action": "timer",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 6,
+      "anchor": "Set a timer",
+      "end": 187.55
+    },
+    {
+      "start": 187.55,
+      "action": "draw_bird",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 6,
+      "anchor": "Draw one",
+      "end": 189.89
+    },
+    {
+      "start": 189.89,
+      "action": "draw_free",
+      "set": "studio",
+      "camera": "desk",
+      "chapter": 6,
+      "anchor": "No photograph",
+      "end": 193.01
+    },
+    {
+      "start": 193.01,
+      "action": "draw_free",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 6,
+      "anchor": "Just ten",
+      "end": 195.13
+    },
+    {
+      "start": 195.13,
+      "action": "friend_kind",
+      "set": "living",
+      "camera": "wide",
+      "chapter": 6,
+      "anchor": "Then",
+      "end": 200.11
+    },
+    {
+      "start": 200.11,
+      "action": "thoughtful",
+      "set": "studio",
+      "camera": "face",
+      "chapter": 6,
+      "anchor": "Not",
+      "end": 202.47
+    },
+    {
+      "start": 202.47,
+      "action": "invite_detail",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 6,
+      "anchor": "More like",
+      "end": 207.45
+    },
+    {
+      "start": 207.45,
+      "action": "friend_show",
+      "set": "living",
+      "camera": "medium",
+      "chapter": 6,
+      "anchor": "Sharing can",
+      "end": 212.15
+    },
+    {
+      "start": 212.15,
+      "action": "phone_photo",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 7,
+      "anchor": "You open",
+      "end": 215.55
+    },
+    {
+      "start": 215.55,
+      "action": "phone_send",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 7,
+      "anchor": "Your thumb",
+      "end": 219.49
+    },
+    {
+      "start": 219.49,
+      "action": "relief",
+      "set": "studio",
+      "camera": "wide",
+      "chapter": 7,
+      "anchor": "Nothing spectacular",
+      "end": 223.71
+    },
+    {
+      "start": 223.71,
+      "action": "phone_tremble",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 7,
+      "anchor": "Your hand",
+      "end": 225.89
+    },
+    {
+      "start": 225.89,
+      "action": "phone_down",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 7,
+      "anchor": "But this time",
+      "end": 230.43
+    },
+    {
+      "start": 230.43,
+      "action": "pencil_pickup",
+      "set": "studio",
+      "camera": "medium",
+      "chapter": 7,
+      "anchor": "and pick up",
+      "end": 232.57
+    },
+    {
+      "start": 232.57,
+      "action": "blank_payoff",
+      "set": "studio",
+      "camera": "insert",
+      "chapter": 7,
+      "anchor": "The next page",
+      "end": 241.0
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+# Native1080 story plan
+
+- 0.00–4.39s: studio / insert, phone_delete; spoken cue: You type.
+- 4.39–7.55s: studio / medium, proud_hold; spoken cue: A minute ago.
+- 7.55–9.75s: studio / face, inspect_art; spoken cue: Now someone.
+- 9.75–11.65s: studio / medium, hide_book; spoken cue: You hide.
+- 11.65–13.51s: studio / medium, relief; spoken cue: Nobody's criticized.
+- 13.51–18.23s: studio / insert, phone_empty; spoken cue: So why.
+- 18.23–21.41s: studio / wide, walk_in; spoken cue: Let's stay.
+- 21.41–24.81s: studio / medium, draw_tree; spoken cue: You spent.
+- 24.81–26.81s: studio / insert, bird_detail; spoken cue: One bird.
+- 26.81–29.89s: studio / medium, enjoy_hold; spoken cue: You don't care.
+- 29.89–32.21s: studio / insert, phone_photo; spoken cue: Then you photograph.
+- 32.21–35.73s: studio / medium, inspect_art; spoken cue: Before you even.
+- 35.73–39.95s: studio / face, inspect_art; spoken cue: You start looking.
+- 39.95–44.18s: studio / wide, judge_self; spoken cue: The audience.
+- 44.18–50.34s: living / wide, friend_show; spoken cue: Maybe you remember.
+- 50.34–51.56s: living / medium, friend_kind; spoken cue: They meant.
+- 51.56–52.96s: living / face, enjoy_hold; spoken cue: You smiled.
+- 52.96–58.00s: studio / desk, shop; spoken cue: Later.
+- 58.00–59.86s: studio / medium, draw_tree; spoken cue: You had wanted.
+- 59.86–63.14s: studio / desk, deadline; spoken cue: Somehow.
+- 63.14–65.40s: studio / medium, shop_close; spoken cue: Your friend.
+- 65.40–68.92s: studio / face, thoughtful; spoken cue: You had heard.
+- 68.92–72.80s: studio / medium, drawer_close; spoken cue: Soon.
+- 72.80–77.37s: studio / desk, deadline; spoken cue: A pleasant.
+- 77.37–81.65s: studio / medium, inspect_art; spoken cue: That can.
+- 81.65–86.41s: studio / wide, judge_self; spoken cue: An activity.
+- 86.41–90.17s: studio / medium, choice; spoken cue: Research.
+- 90.17–94.29s: studio / desk, deadline; spoken cue: Pressure.
+- 94.29–99.43s: studio / medium, draw_free; spoken cue: while meaningful.
+- 99.43–102.39s: studio / face, thoughtful; spoken cue: That doesn't prove.
+- 102.39–103.87s: studio / insert, phone_empty; spoken cue: It gives.
+- 103.87–109.49s: studio / medium, judge_self; spoken cue: When you imagine.
+- 109.49–111.37s: studio / desk, deadline; spoken cue: A better.
+- 111.37–116.75s: studio / medium, shop; spoken cue: A finished.
+- 116.75–120.41s: studio / medium, drawer_close; spoken cue: But here's.
+- 120.41–122.65s: living / wide, walk_away; spoken cue: and the pressure.
+- 122.65–126.67s: studio / medium, hesitate; spoken cue: Now you won't.
+- 126.67–129.63s: studio / desk, erase; spoken cue: You erase.
+- 129.63–133.47s: studio / face, inspect_art; spoken cue: You practice.
+- 133.47–135.13s: studio / wide, empty_room; spoken cue: Nobody entered.
+- 135.13–139.92s: studio / medium, judge_self; spoken cue: Yet you.
+- 139.92–144.00s: living / medium, boundary; spoken cue: This is where.
+- 144.00–147.32s: studio / medium, draw_free; spoken cue: You can keep.
+- 147.32–149.76s: studio / insert, phone_empty; spoken cue: You don't owe.
+- 149.76–153.14s: studio / face, thoughtful; spoken cue: The problem.
+- 153.14–159.00s: studio / wide, judge_self; spoken cue: It's that.
+- 159.00–162.00s: studio / insert, comments; spoken cue: Posting everything.
+- 162.00–165.92s: living / wide, judge_self; spoken cue: You could carry.
+- 165.92–171.56s: living / medium, boundary; spoken cue: Of course.
+- 171.56–174.68s: studio / wide, enjoy_hold; spoken cue: Sometimes.
+- 174.68–179.22s: studio / medium, choice; spoken cue: The useful question.
+- 179.22–183.09s: studio / face, hesitate; spoken cue: or whether.
+- 183.09–185.35s: studio / wide, walk_in; spoken cue: So you try.
+- 185.35–186.49s: studio / medium, reopen_drawer; spoken cue: You open.
+- 186.49–187.55s: studio / insert, timer; spoken cue: Set a timer.
+- 187.55–189.89s: studio / medium, draw_bird; spoken cue: Draw one.
+- 189.89–193.01s: studio / desk, draw_free; spoken cue: No photograph.
+- 193.01–195.13s: studio / medium, draw_free; spoken cue: Just ten.
+- 195.13–200.11s: living / wide, friend_kind; spoken cue: Then.
+- 200.11–202.47s: studio / face, thoughtful; spoken cue: Not.
+- 202.47–207.45s: studio / insert, invite_detail; spoken cue: More like.
+- 207.45–212.15s: living / medium, friend_show; spoken cue: Sharing can.
+- 212.15–215.55s: studio / insert, phone_photo; spoken cue: You open.
+- 215.55–219.49s: studio / insert, phone_send; spoken cue: Your thumb.
+- 219.49–223.71s: studio / wide, relief; spoken cue: Nothing spectacular.
+- 223.71–225.89s: studio / medium, phone_tremble; spoken cue: Your hand.
+- 225.89–230.43s: studio / medium, phone_down; spoken cue: But this time.
+- 230.43–232.57s: studio / medium, pencil_pickup; spoken cue: and pick up.
+- 232.57–241.00s: studio / insert, blank_payoff; spoken cue: The next page.
+
+Prop continuity: photograph/draft → unsent deletion; original drawing → uninvited shop plan → closed book into drawer; chosen new drawing → invitation sent → phone facedown and pencil pickup. Final source artwork is kept at or below native source pixel size, with new output-sized architectural framing and direct-rendered actor/props; never claim all source plates were generated at1920×1080.

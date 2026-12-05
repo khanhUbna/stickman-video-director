@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "title": "Why You Hide Things You’re Excited About",
+  "profile": {
+    "schema_version": 1,
+    "channel": "Psychology Facts",
+    "niches": [
+      "Psychology Facts",
+      "Human Behavior"
+    ],
+    "spoken_language": "Natural American English",
+    "review_language": "Vietnamese",
+    "duration_seconds": {
+      "min": 240,
+      "max": 300
+    },
+    "spoken_words": {
+      "min": 550,
+      "max": 650
+    },
+    "word_count_method": "Whitespace-separated words in spoken text only, matching upstream scriptcheck.py",
+    "planning_words_per_minute": 140,
+    "style": [
+      "Emotional Storytelling",
+      "Curiosity Gap",
+      "Psychological Insights"
+    ],
+    "framework": [
+      "Hook",
+      "Open Loop",
+      "Setup",
+      "Build-up",
+      "Climax",
+      "Payoff",
+      "Emotional Ending"
+    ],
+    "automatic_skills": [
+      "yt-research",
+      "yt-script",
+      "yt-package",
+      "yt-seo"
+    ],
+    "output_root": "youtube-videos",
+    "paid_apis_allowed": false,
+    "publication_allowed": false,
+    "script_approval_before_full_production": true,
+    "require_credible_scientific_sources": true,
+    "invent_research_or_statistics": false
+  },
+  "status": "Corrected upload master complete; technical checks and scoped independent review saved",
+  "script_approved": false,
+  "production_authorized": true,
+  "approval_note": "Creator explicitly requested full film after accepting recap. Separate unseen script is not labelled creator-approved.",
+  "audio_generated": true,
+  "paid_api_calls_actual": 7,
+  "estimated_new_voice_usd": 0.048541,
+  "published": false,
+  "stages": {
+    "yt-research": "retrieved source and independent corrected fact-check",
+    "yt-script": "587-word bilingual story; approved opening hook retained",
+    "yt-package": "approved title retained; ten candidates linted",
+    "yt-seo": "draft upload metadata; real measured chapters"
+  },
+  "duration_seconds": 241,
+  "frames": 7230,
+  "actual_video_file": "deliveries/hide-excitement-full-hd-v1/why-you-hide-things-1080p-en.mp4",
+  "final_sha256": "625cd8dc7e6d4776f677784acaeea96d9c7b853c77fd69166ec68d7f0b73cbc0",
+  "independent_visual_review": "PASS for targeted final native states"
+}

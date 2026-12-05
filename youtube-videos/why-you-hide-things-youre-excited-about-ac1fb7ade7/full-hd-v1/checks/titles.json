@@ -1,0 +1,165 @@
+[
+  {
+    "title": "You Love It. So Why Hide It?",
+    "chars": 28,
+    "score": 98,
+    "issues": [
+      [
+        "no-number",
+        "no figure - if there is a real number, name or date for this, use it"
+      ]
+    ],
+    "good": [
+      "28 characters, inside the 60-character desktop cut",
+      "open question in the title",
+      "thumbnail and title carry different words"
+    ]
+  },
+  {
+    "title": "Why You Hide Things You’re Excited About",
+    "chars": 40,
+    "score": 94,
+    "issues": [
+      [
+        "no-number",
+        "no figure - if there is a real number, name or date for this, use it"
+      ]
+    ],
+    "good": [
+      "40 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  {
+    "title": "Why You Hide the Things You Love",
+    "chars": 32,
+    "score": 94,
+    "issues": [
+      [
+        "no-number",
+        "no figure - if there is a real number, name or date for this, use it"
+      ]
+    ],
+    "good": [
+      "32 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  {
+    "title": "Why Sharing Your Hobby Feels So Hard",
+    "chars": 36,
+    "score": 94,
+    "issues": [
+      [
+        "no-number",
+        "no figure - if there is a real number, name or date for this, use it"
+      ]
+    ],
+    "good": [
+      "36 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  {
+    "title": "Why You Keep Your Excitement to Yourself",
+    "chars": 40,
+    "score": 94,
+    "issues": [
+      [
+        "no-number",
+        "no figure - if there is a real number, name or date for this, use it"
+      ]
+    ],
+    "good": [
+      "40 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  {
+    "title": "The Drawing You Never Sent",
+    "chars": 26,
+    "score": 94,
+    "issues": [
+      [
+        "no-number",
+        "no figure - if there is a real number, name or date for this, use it"
+      ]
+    ],
+    "good": [
+      "26 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  {
+    "title": "Why You Hide What You’re Proud Of",
+    "chars": 33,
+    "score": 94,
+    "issues": [
+      [
+        "no-number",
+        "no figure - if there is a real number, name or date for this, use it"
+      ]
+    ],
+    "good": [
+      "33 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  {
+    "title": "Why You Delete the Things You Want to Share",
+    "chars": 43,
+    "score": 80,
+    "issues": [
+      [
+        "mobile",
+        "a mobile feed shows about \"Why You Delete the Things You Want to...\" - check the subject survives"
+      ],
+      [
+        "no-number",
+        "no figure - if there is a real number, name or date for this, use it"
+      ]
+    ],
+    "good": [
+      "43 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  {
+    "title": "Why Your Favorite Hobby Feels Like a Test",
+    "chars": 41,
+    "score": 80,
+    "issues": [
+      [
+        "mobile",
+        "a mobile feed shows about \"Why Your Favorite Hobby Feels Like a...\" - check the subject survives"
+      ],
+      [
+        "no-number",
+        "no figure - if there is a real number, name or date for this, use it"
+      ]
+    ],
+    "good": [
+      "41 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  {
+    "title": "When Your Hobby Starts Feeling Like Homework",
+    "chars": 44,
+    "score": 80,
+    "issues": [
+      [
+        "mobile",
+        "a mobile feed shows about \"When Your Hobby Starts Feeling Like...\" - check the subject survives"
+      ],
+      [
+        "no-number",
+        "no figure - if there is a real number, name or date for this, use it"
+      ]
+    ],
+    "good": [
+      "44 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  }
+]

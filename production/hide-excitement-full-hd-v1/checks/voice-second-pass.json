@@ -1,0 +1,842 @@
+[
+  {
+    "chapter": 2,
+    "words": [
+      {
+        "word": "Maybe",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "you",
+        "start": 0.2,
+        "end": 0.44
+      },
+      {
+        "word": "remember",
+        "start": 0.44,
+        "end": 0.8
+      },
+      {
+        "word": "the",
+        "start": 0.8,
+        "end": 0.98
+      },
+      {
+        "word": "last",
+        "start": 0.98,
+        "end": 1.22
+      },
+      {
+        "word": "time",
+        "start": 1.22,
+        "end": 1.48
+      },
+      {
+        "word": "you",
+        "start": 1.48,
+        "end": 1.66
+      },
+      {
+        "word": "shared",
+        "start": 1.66,
+        "end": 1.94
+      },
+      {
+        "word": "something.",
+        "start": 1.94,
+        "end": 2.36
+      },
+      {
+        "word": "A",
+        "start": 2.98,
+        "end": 3.12
+      },
+      {
+        "word": "friend",
+        "start": 3.12,
+        "end": 3.32
+      },
+      {
+        "word": "glanced",
+        "start": 3.32,
+        "end": 3.72
+      },
+      {
+        "word": "at",
+        "start": 3.72,
+        "end": 3.86
+      },
+      {
+        "word": "your",
+        "start": 3.86,
+        "end": 3.98
+      },
+      {
+        "word": "drawing",
+        "start": 3.98,
+        "end": 4.36
+      },
+      {
+        "word": "and",
+        "start": 4.36,
+        "end": 4.58
+      },
+      {
+        "word": "said",
+        "start": 4.58,
+        "end": 4.9
+      },
+      {
+        "word": "you",
+        "start": 4.9,
+        "end": 5.08
+      },
+      {
+        "word": "could",
+        "start": 5.08,
+        "end": 5.2
+      },
+      {
+        "word": "sell",
+        "start": 5.2,
+        "end": 5.38
+      },
+      {
+        "word": "those.",
+        "start": 5.38,
+        "end": 5.64
+      },
+      {
+        "word": "They",
+        "start": 6.2,
+        "end": 6.3
+      },
+      {
+        "word": "meant",
+        "start": 6.3,
+        "end": 6.44
+      },
+      {
+        "word": "it",
+        "start": 6.44,
+        "end": 6.6
+      },
+      {
+        "word": "kindly,",
+        "start": 6.6,
+        "end": 6.94
+      },
+      {
+        "word": "you",
+        "start": 7.36,
+        "end": 7.44
+      },
+      {
+        "word": "smiled.",
+        "start": 7.44,
+        "end": 7.78
+      },
+      {
+        "word": "Later",
+        "start": 8.74,
+        "end": 9.02
+      },
+      {
+        "word": "you",
+        "start": 9.02,
+        "end": 9.26
+      },
+      {
+        "word": "opened",
+        "start": 9.26,
+        "end": 9.46
+      },
+      {
+        "word": "a",
+        "start": 9.46,
+        "end": 9.62
+      },
+      {
+        "word": "shop",
+        "start": 9.62,
+        "end": 9.8
+      },
+      {
+        "word": "page",
+        "start": 9.8,
+        "end": 10.22
+      },
+      {
+        "word": "compared",
+        "start": 10.22,
+        "end": 10.62
+      },
+      {
+        "word": "prices",
+        "start": 10.62,
+        "end": 11.1
+      },
+      {
+        "word": "and",
+        "start": 11.1,
+        "end": 11.42
+      },
+      {
+        "word": "wondered",
+        "start": 11.42,
+        "end": 11.98
+      },
+      {
+        "word": "whether",
+        "start": 11.98,
+        "end": 12.28
+      },
+      {
+        "word": "anyone",
+        "start": 12.28,
+        "end": 12.64
+      },
+      {
+        "word": "would",
+        "start": 12.64,
+        "end": 12.86
+      },
+      {
+        "word": "buy.",
+        "start": 12.86,
+        "end": 13.14
+      },
+      {
+        "word": "You",
+        "start": 13.84,
+        "end": 14.06
+      },
+      {
+        "word": "had",
+        "start": 14.06,
+        "end": 14.2
+      },
+      {
+        "word": "wanted",
+        "start": 14.2,
+        "end": 14.38
+      },
+      {
+        "word": "to",
+        "start": 14.38,
+        "end": 14.58
+      },
+      {
+        "word": "draw",
+        "start": 14.58,
+        "end": 14.8
+      },
+      {
+        "word": "a",
+        "start": 14.8,
+        "end": 14.96
+      },
+      {
+        "word": "tree.",
+        "start": 14.96,
+        "end": 15.16
+      },
+      {
+        "word": "Somehow",
+        "start": 15.8,
+        "end": 16.1
+      },
+      {
+        "word": "you",
+        "start": 16.1,
+        "end": 16.66
+      },
+      {
+        "word": "were",
+        "start": 16.66,
+        "end": 16.74
+      },
+      {
+        "word": "now",
+        "start": 16.74,
+        "end": 16.88
+      },
+      {
+        "word": "preparing",
+        "start": 16.88,
+        "end": 17.16
+      },
+      {
+        "word": "a",
+        "start": 17.16,
+        "end": 17.4
+      },
+      {
+        "word": "business",
+        "start": 17.4,
+        "end": 17.62
+      },
+      {
+        "word": "proposal.",
+        "start": 17.62,
+        "end": 18.04
+      },
+      {
+        "word": "Your",
+        "start": 18.8,
+        "end": 19.1
+      },
+      {
+        "word": "friend",
+        "start": 19.1,
+        "end": 19.48
+      },
+      {
+        "word": "hadn't",
+        "start": 19.48,
+        "end": 19.8
+      },
+      {
+        "word": "assigned",
+        "start": 19.8,
+        "end": 20.06
+      },
+      {
+        "word": "that",
+        "start": 20.06,
+        "end": 20.34
+      },
+      {
+        "word": "homework.",
+        "start": 20.34,
+        "end": 20.6
+      },
+      {
+        "word": "You",
+        "start": 21.24,
+        "end": 21.52
+      },
+      {
+        "word": "had",
+        "start": 21.52,
+        "end": 21.7
+      },
+      {
+        "word": "heard",
+        "start": 21.7,
+        "end": 21.88
+      },
+      {
+        "word": "an",
+        "start": 21.88,
+        "end": 22.06
+      },
+      {
+        "word": "expectation",
+        "start": 22.06,
+        "end": 22.54
+      },
+      {
+        "word": "inside",
+        "start": 22.54,
+        "end": 23.24
+      },
+      {
+        "word": "a",
+        "start": 23.24,
+        "end": 23.46
+      },
+      {
+        "word": "compliment.",
+        "start": 23.46,
+        "end": 23.88
+      },
+      {
+        "word": "Soon",
+        "start": 24.9,
+        "end": 25.28
+      },
+      {
+        "word": "opening",
+        "start": 25.28,
+        "end": 25.74
+      },
+      {
+        "word": "the",
+        "start": 25.74,
+        "end": 25.92
+      },
+      {
+        "word": "sketchbook",
+        "start": 25.92,
+        "end": 26.36
+      },
+      {
+        "word": "reminds",
+        "start": 26.36,
+        "end": 26.68
+      },
+      {
+        "word": "you",
+        "start": 26.68,
+        "end": 26.92
+      },
+      {
+        "word": "of",
+        "start": 26.92,
+        "end": 27.04
+      },
+      {
+        "word": "the",
+        "start": 27.04,
+        "end": 27.14
+      },
+      {
+        "word": "shop",
+        "start": 27.14,
+        "end": 27.32
+      },
+      {
+        "word": "you",
+        "start": 27.32,
+        "end": 27.5
+      },
+      {
+        "word": "never",
+        "start": 27.5,
+        "end": 27.64
+      },
+      {
+        "word": "launched.",
+        "start": 27.64,
+        "end": 28.08
+      },
+      {
+        "word": "A",
+        "start": 28.08,
+        "end": 28.7
+      },
+      {
+        "word": "pleasant",
+        "start": 28.7,
+        "end": 28.92
+      },
+      {
+        "word": "afternoon",
+        "start": 28.92,
+        "end": 29.5
+      },
+      {
+        "word": "has",
+        "start": 29.5,
+        "end": 30.0
+      },
+      {
+        "word": "acquired",
+        "start": 30.0,
+        "end": 30.36
+      },
+      {
+        "word": "a",
+        "start": 30.36,
+        "end": 30.5
+      },
+      {
+        "word": "deadline",
+        "start": 30.5,
+        "end": 30.82
+      },
+      {
+        "word": "nobody",
+        "start": 30.82,
+        "end": 31.32
+      },
+      {
+        "word": "agreed",
+        "start": 31.32,
+        "end": 31.66
+      },
+      {
+        "word": "to.",
+        "start": 31.66,
+        "end": 31.94
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "words": [
+      {
+        "word": "That",
+        "start": 0.0,
+        "end": 0.2
+      },
+      {
+        "word": "can",
+        "start": 0.2,
+        "end": 0.46
+      },
+      {
+        "word": "be",
+        "start": 0.46,
+        "end": 0.64
+      },
+      {
+        "word": "one",
+        "start": 0.64,
+        "end": 0.94
+      },
+      {
+        "word": "reason",
+        "start": 0.94,
+        "end": 1.32
+      },
+      {
+        "word": "excitement",
+        "start": 1.32,
+        "end": 1.92
+      },
+      {
+        "word": "becomes",
+        "start": 1.92,
+        "end": 2.42
+      },
+      {
+        "word": "harder",
+        "start": 2.42,
+        "end": 2.94
+      },
+      {
+        "word": "to",
+        "start": 2.94,
+        "end": 3.16
+      },
+      {
+        "word": "share.",
+        "start": 3.16,
+        "end": 3.5
+      },
+      {
+        "word": "An",
+        "start": 4.1,
+        "end": 4.36
+      },
+      {
+        "word": "activity",
+        "start": 4.36,
+        "end": 4.88
+      },
+      {
+        "word": "that",
+        "start": 4.88,
+        "end": 5.24
+      },
+      {
+        "word": "felt",
+        "start": 5.24,
+        "end": 5.56
+      },
+      {
+        "word": "like",
+        "start": 5.56,
+        "end": 5.76
+      },
+      {
+        "word": "yours",
+        "start": 5.76,
+        "end": 6.16
+      },
+      {
+        "word": "starts",
+        "start": 6.16,
+        "end": 6.72
+      },
+      {
+        "word": "feeling",
+        "start": 6.72,
+        "end": 7.1
+      },
+      {
+        "word": "like",
+        "start": 7.1,
+        "end": 7.36
+      },
+      {
+        "word": "a",
+        "start": 7.36,
+        "end": 7.54
+      },
+      {
+        "word": "performance.",
+        "start": 7.54,
+        "end": 8.14
+      },
+      {
+        "word": "Research",
+        "start": 9.14,
+        "end": 9.58
+      },
+      {
+        "word": "on",
+        "start": 9.58,
+        "end": 9.92
+      },
+      {
+        "word": "motivation",
+        "start": 9.92,
+        "end": 10.36
+      },
+      {
+        "word": "offers",
+        "start": 10.36,
+        "end": 11.0
+      },
+      {
+        "word": "a",
+        "start": 11.0,
+        "end": 11.2
+      },
+      {
+        "word": "useful",
+        "start": 11.2,
+        "end": 11.52
+      },
+      {
+        "word": "distinction.",
+        "start": 11.52,
+        "end": 12.02
+      },
+      {
+        "word": "Pressure",
+        "start": 12.86,
+        "end": 13.38
+      },
+      {
+        "word": "and",
+        "start": 13.38,
+        "end": 13.74
+      },
+      {
+        "word": "controlling",
+        "start": 13.74,
+        "end": 14.32
+      },
+      {
+        "word": "evaluation",
+        "start": 14.32,
+        "end": 15.04
+      },
+      {
+        "word": "can",
+        "start": 15.04,
+        "end": 15.38
+      },
+      {
+        "word": "undermine",
+        "start": 15.38,
+        "end": 15.98
+      },
+      {
+        "word": "enjoyment,",
+        "start": 15.98,
+        "end": 16.66
+      },
+      {
+        "word": "while",
+        "start": 17.12,
+        "end": 17.42
+      },
+      {
+        "word": "meaningful",
+        "start": 17.42,
+        "end": 17.76
+      },
+      {
+        "word": "choice",
+        "start": 17.76,
+        "end": 18.38
+      },
+      {
+        "word": "and",
+        "start": 18.38,
+        "end": 18.7
+      },
+      {
+        "word": "feedback",
+        "start": 18.7,
+        "end": 19.12
+      },
+      {
+        "word": "that",
+        "start": 19.12,
+        "end": 19.54
+      },
+      {
+        "word": "helps",
+        "start": 19.54,
+        "end": 19.74
+      },
+      {
+        "word": "you",
+        "start": 19.74,
+        "end": 19.92
+      },
+      {
+        "word": "feel",
+        "start": 19.92,
+        "end": 20.14
+      },
+      {
+        "word": "capable",
+        "start": 20.14,
+        "end": 20.64
+      },
+      {
+        "word": "can",
+        "start": 20.64,
+        "end": 21.12
+      },
+      {
+        "word": "support",
+        "start": 21.12,
+        "end": 21.42
+      },
+      {
+        "word": "it.",
+        "start": 21.42,
+        "end": 21.64
+      },
+      {
+        "word": "That",
+        "start": 22.26,
+        "end": 22.66
+      },
+      {
+        "word": "doesn't",
+        "start": 22.66,
+        "end": 22.96
+      },
+      {
+        "word": "prove",
+        "start": 22.96,
+        "end": 23.36
+      },
+      {
+        "word": "why",
+        "start": 23.36,
+        "end": 23.68
+      },
+      {
+        "word": "you",
+        "start": 23.68,
+        "end": 23.92
+      },
+      {
+        "word": "hide",
+        "start": 23.92,
+        "end": 24.12
+      },
+      {
+        "word": "your",
+        "start": 24.12,
+        "end": 24.3
+      },
+      {
+        "word": "hobbies.",
+        "start": 24.3,
+        "end": 24.56
+      },
+      {
+        "word": "It",
+        "start": 25.06,
+        "end": 25.2
+      },
+      {
+        "word": "gives",
+        "start": 25.2,
+        "end": 25.32
+      },
+      {
+        "word": "us",
+        "start": 25.32,
+        "end": 25.5
+      },
+      {
+        "word": "a",
+        "start": 25.5,
+        "end": 25.58
+      },
+      {
+        "word": "question.",
+        "start": 25.58,
+        "end": 25.96
+      },
+      {
+        "word": "When",
+        "start": 26.68,
+        "end": 26.92
+      },
+      {
+        "word": "you",
+        "start": 26.92,
+        "end": 27.04
+      },
+      {
+        "word": "imagine",
+        "start": 27.04,
+        "end": 27.46
+      },
+      {
+        "word": "showing",
+        "start": 27.46,
+        "end": 27.92
+      },
+      {
+        "word": "someone,",
+        "start": 27.92,
+        "end": 28.42
+      },
+      {
+        "word": "What",
+        "start": 28.42,
+        "end": 29.06
+      },
+      {
+        "word": "do",
+        "start": 29.06,
+        "end": 29.24
+      },
+      {
+        "word": "you",
+        "start": 29.24,
+        "end": 29.36
+      },
+      {
+        "word": "think",
+        "start": 29.36,
+        "end": 29.52
+      },
+      {
+        "word": "you'll",
+        "start": 29.52,
+        "end": 29.8
+      },
+      {
+        "word": "owe",
+        "start": 29.8,
+        "end": 30.06
+      },
+      {
+        "word": "them",
+        "start": 30.06,
+        "end": 30.32
+      },
+      {
+        "word": "afterward?",
+        "start": 30.32,
+        "end": 30.84
+      }
+    ]
+  }
+]

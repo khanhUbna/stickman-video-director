@@ -1,0 +1,24 @@
+{
+  "final_sha256": "625cd8dc7e6d4776f677784acaeea96d9c7b853c77fd69166ec68d7f0b73cbc0",
+  "video_dimensions": [
+    1920,
+    1080
+  ],
+  "fps": "30/1",
+  "frames": 7230,
+  "duration_seconds": 241,
+  "full_decode_errors": 0,
+  "video_codec": "H.264 yuv420p",
+  "audio_codec": "AAC48kHz",
+  "final_audio_lufs": -16.46,
+  "final_audio_true_peak_db": -1.89,
+  "hook_ends_seconds": 3.49,
+  "new_tts_calls": 7,
+  "estimated_new_tts_usd": 0.048541,
+  "baked_captions": false,
+  "caption_text_exact_match": true,
+  "scientific_review": "Independent, corrected before recording; zero unresolved contradictions/overstatements.",
+  "visual_review": "Independent targeted native-frame PASS after correction; not continuous listening/playback certification.",
+  "creator_final_av_acceptance": "Not yet observed; final film delivered for creator upload.",
+  "youtube_published": false
+}

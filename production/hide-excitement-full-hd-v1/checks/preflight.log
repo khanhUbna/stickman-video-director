@@ -1,0 +1,51 @@
+Samples 1096 failures 8
+[
+  {
+    "shot": 53,
+    "action": "reopen_drawer",
+    "time": 185.635,
+    "error": "hero:arm:right: unreachable 280.707/256.410"
+  },
+  {
+    "shot": 53,
+    "action": "reopen_drawer",
+    "time": 185.70625,
+    "error": "hero:arm:right: unreachable 319.113/256.410"
+  },
+  {
+    "shot": 53,
+    "action": "reopen_drawer",
+    "time": 185.7775,
+    "error": "hero:arm:right: unreachable 353.644/256.410"
+  },
+  {
+    "shot": 53,
+    "action": "reopen_drawer",
+    "time": 185.84875,
+    "error": "hero:arm:right: unreachable 363.356/256.410"
+  },
+  {
+    "shot": 53,
+    "action": "reopen_drawer",
+    "time": 185.92000000000002,
+    "error": "hero:arm:right: unreachable 355.901/256.410"
+  },
+  {
+    "shot": 53,
+    "action": "reopen_drawer",
+    "time": 185.99125,
+    "error": "hero:arm:right: unreachable 330.605/256.410"
+  },
+  {
+    "shot": 53,
+    "action": "reopen_drawer",
+    "time": 186.0625,
+    "error": "hero:arm:right: unreachable 296.189/256.410"
+  },
+  {
+    "shot": 53,
+    "action": "reopen_drawer",
+    "time": 186.13375,
+    "error": "hero:arm:right: unreachable 261.878/256.410"
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "backgrounds": {
+    "studio": [
+      1672,
+      941
+    ],
+    "living": [
+      1672,
+      941
+    ],
+    "raster_factor": 1,
+    "surround": "Original1920x1080 code-authored architectural framing and foreground oak planks; no720p video upscale."
+  },
+  "heads": [
+    {
+      "who": "hero",
+      "expression": "normal",
+      "source_dimensions": [
+        1339,
+        1174
+      ],
+      "maximum_used_raster_factor": 0.4102839600920952,
+      "source_enlarged": false
+    },
+    {
+      "who": "hero",
+      "expression": "worried",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "maximum_used_raster_factor": 0.44000000000000006,
+      "source_enlarged": false
+    },
+    {
+      "who": "hero",
+      "expression": "relieved",
+      "source_dimensions": [
+        369,
+        323
+      ],
+      "maximum_used_raster_factor": 0.9926829268292684,
+      "source_enlarged": false
+    },
+    {
+      "who": "friend",
+      "expression": "normal",
+      "source_dimensions": [
+        415,
+        371
+      ],
+      "maximum_used_raster_factor": 0.9022650602409639,
+      "source_enlarged": false
+    }
+  ],
+  "note": "Final frame composition is1080p. Generated background image files themselves are not1920x1080."
+}

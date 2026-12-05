@@ -1,0 +1,5 @@
+
+  production/hide-excitement-full-hd-v1/script.json: 587 words, 10 paragraphs, 1 errors, 1 warnings
+
+    x  opening scores 44 on hookscore.py (need 60): 'You type, I made this. Then hit delete. A minute ago, you loved that d'
+    !  paragraph 8: 'I'm' is capitalised but not in names

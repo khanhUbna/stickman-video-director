@@ -1,0 +1,1 @@
+Actual Gemini Algieba narration and measured alignment are in production/hide-excitement-full-hd-v1/audio and assets. Opening reused; seven new chapter requests. No time stretching or revoice. Creator explicitly approved full production in this turn.

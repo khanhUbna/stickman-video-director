@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C1",
+    "paragraph": 4,
+    "claim": "Pressure and controlling evaluation can undermine intrinsic enjoyment.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1"
+    ],
+    "evidence_locator": "Ryan & Deci 2000, pp70\u201371; saved text lines182\u2013191",
+    "evidence_excerpt": "pressured evaluations ... diminish intrinsic motivation",
+    "limitations": "Not a direct study of hiding hobbies; narration explicitly limits this inference."
+  },
+  {
+    "id": "C2",
+    "paragraph": 4,
+    "claim": "Meaningful choice and feedback supporting felt competence can support intrinsic motivation.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1"
+    ],
+    "evidence_locator": "saved text lines142\u2013163,182\u2013191",
+    "evidence_excerpt": "positive performance feedback enhanced intrinsic motivation ... accompanied by a sense of autonomy",
+    "limitations": "Not all praise or disclosure helps; conditional can retained."
+  },
+  {
+    "id": "C3",
+    "paragraph": 6,
+    "claim": "Autonomy does not require isolation or secrecy.",
+    "verdict": "SUPPORTED",
+    "source_ids": [
+      "S1"
+    ],
+    "evidence_locator": "saved text lines426\u2013449",
+    "evidence_excerpt": "autonomy refers not to being independent, detached, or selfish but rather to the feeling of volition",
+    "limitations": "Applied as an interpretive distinction in this explicitly fictional story, not a diagnostic test."
+  }
+]

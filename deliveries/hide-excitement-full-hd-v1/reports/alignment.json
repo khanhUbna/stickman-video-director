@@ -1,0 +1,3690 @@
+{
+  "model": "faster-whisper-base.en local CPU",
+  "method": "Native chapter audio recognized locally; exact script words mapped to matched timestamps; unmatched tokens interpolated. No TTS API or time stretching during alignment.",
+  "token_similarity": 0.9847198641765704,
+  "chapters": [
+    {
+      "chapter": 0,
+      "similarity": 0.972972972972973,
+      "recognized": "You type, I made this. Then hit delete. A minute ago, you love that drawing. Now someone might see it. You hide the sketchbook. Nobody's criticized it, so why does keeping it secret already feel like relief?",
+      "differences": [
+        {
+          "type": "replace",
+          "source": "loved",
+          "recognized": "love"
+        }
+      ],
+      "native_duration": 17.14,
+      "start": 0.25
+    },
+    {
+      "chapter": 1,
+      "similarity": 0.9852941176470589,
+      "recognized": "Let's stay with that sketchbook. It's Saturday. You spend an hour drawing a tree. The branches are crooked. One bird looks like a potato. You don't care. You were enjoying yourself. Then you photograph the page. Before you even choose who to send it to, something changes. You start looking for everything wrong with it. The tree hasn't changed. The audience has arrived, even though nobody is there.",
+      "differences": [
+        {
+          "type": "replace",
+          "source": "spent",
+          "recognized": "spend"
+        }
+      ],
+      "native_duration": 25.05,
+      "start": 18.29
+    },
+    {
+      "chapter": 2,
+      "similarity": 0.956989247311828,
+      "recognized": "Maybe you remember the last time you shared something. A friend glanced at your drawing and said you could sell those. They meant it kindly. You smiled. Later, you opened a shop page, compared prices, and wondered whether anyone would buy. You would want it to draw a tree. Somehow, you are now preparing a business proposal. Your friend hadn't assigned that homework. You had heard an expectation inside a compliment. Soon, opening the sketchbook reminds you of the shop you never launched. launched. A pleasant afternoon has acquired a deadline nobody agreed to.",
+      "differences": [
+        {
+          "type": "replace",
+          "source": "had wanted",
+          "recognized": "would want it"
+        },
+        {
+          "type": "replace",
+          "source": "were",
+          "recognized": "are"
+        },
+        {
+          "type": "insert",
+          "source": "",
+          "recognized": "launched"
+        }
+      ],
+      "native_duration": 32.29,
+      "start": 44.239999999999995
+    },
+    {
+      "chapter": 3,
+      "similarity": 0.9932885906040269,
+      "recognized": "That can be one reason excitement becomes harder to share. An activity that felt like yours starts feeling like a performance. Research on motivation offers a useful distinction. Pressure and controlling evaluation can undermine enjoyment, while meaningful choice and feedback that helps you feel capable can support it. That doesn't prove why you hide your hobbies. It gives us a question. When you imagine showing someone, one, what do you think you'll owe them afterward?",
+      "differences": [
+        {
+          "type": "insert",
+          "source": "",
+          "recognized": "one"
+        }
+      ],
+      "native_duration": 31.22,
+      "start": 77.42999999999999
+    },
+    {
+      "chapter": 4,
+      "similarity": 1.0,
+      "recognized": "A better drawing next week? A finished project? Evidence that this isn't another thing you'll abandon? But here's the strange part. You close the drawer, and the pressure follows you. Now you won't draw unless you have a brilliant idea. You erase the bird before it has wings. You practice explaining why you're not very good. Nobody entered the room, yet you are already drawing for a judge.",
+      "differences": [],
+      "native_duration": 29.53,
+      "start": 109.54999999999998
+    },
+    {
+      "chapter": 5,
+      "similarity": 1.0,
+      "recognized": "This is where privacy and hiding can feel different. You can keep something private and enjoy it freely. You don't owe the internet your sketchbook. The problem in this story isn't the closed drawer. It's that the person who used to enjoy drawing has started asking permission from an imaginary audience. Posting everything wouldn't necessarily fix that. You could carry the same imagined judge into every comment section. Of course, some people really are unkind, and choosing not to share with them can be sensible. Sometimes, you simply prefer being alone. The useful question is whether keeping this private leaves you more room to enjoy it, or whether the fear is shrinking that room.",
+      "differences": [],
+      "native_duration": 42.27,
+      "start": 139.98
+    },
+    {
+      "chapter": 6,
+      "similarity": 0.9859154929577465,
+      "recognized": "So you try something smaller. You open the drawer, set a timer, draw one ridiculous bird. No photograph, no plan to improve your brand. Just 10 minutes with a pencil. Then if you want company, you choose one person and make a different invitation. Not tell me whether I'm talented. More like, I had fun making this. Want to draw something terrible together? Sharing can be company without becoming an audition.",
+      "differences": [
+        {
+          "type": "replace",
+          "source": "ten",
+          "recognized": "10"
+        }
+      ],
+      "native_duration": 28.16,
+      "start": 183.14999999999998
+    },
+    {
+      "chapter": 7,
+      "similarity": 0.9763779527559056,
+      "recognized": "You open the message again, attach the drawing. Your thumb hesitates. You send the invitation anyway. Nothing spectacular happens. The room doesn't applaud. Your hand still shakes a little. But this time, you don't sit there refreshing the screen. You turn the phone face down and pick up the pencil. The next page is still blank. For once, it doesn't feel like a verdict.",
+      "differences": [
+        {
+          "type": "replace",
+          "source": "facedown",
+          "recognized": "face down"
+        }
+      ],
+      "native_duration": 25.54,
+      "start": 212.20999999999998
+    }
+  ],
+  "utterances": [
+    {
+      "id": 0,
+      "chapter": 0,
+      "words": [
+        {
+          "word": "You",
+          "start": 0.25,
+          "end": 0.47,
+          "asr_matched": true
+        },
+        {
+          "word": "type,",
+          "start": 0.47,
+          "end": 0.6699999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "I",
+          "start": 1.03,
+          "end": 1.37,
+          "asr_matched": true
+        },
+        {
+          "word": "made",
+          "start": 1.37,
+          "end": 1.59,
+          "asr_matched": true
+        },
+        {
+          "word": "this.",
+          "start": 1.59,
+          "end": 1.91,
+          "asr_matched": true
+        },
+        {
+          "word": "Then",
+          "start": 2.97,
+          "end": 3.05,
+          "asr_matched": true
+        },
+        {
+          "word": "hit",
+          "start": 3.05,
+          "end": 3.23,
+          "asr_matched": true
+        },
+        {
+          "word": "delete.",
+          "start": 3.23,
+          "end": 3.49,
+          "asr_matched": true
+        },
+        {
+          "word": "A",
+          "start": 4.45,
+          "end": 4.87,
+          "asr_matched": true
+        },
+        {
+          "word": "minute",
+          "start": 4.87,
+          "end": 5.09,
+          "asr_matched": true
+        },
+        {
+          "word": "ago,",
+          "start": 5.09,
+          "end": 5.39,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 5.39,
+          "end": 5.67,
+          "asr_matched": true
+        },
+        {
+          "word": "loved",
+          "start": 5.699999999999999,
+          "end": 6.01,
+          "asr_matched": false
+        },
+        {
+          "word": "that",
+          "start": 6.01,
+          "end": 6.27,
+          "asr_matched": true
+        },
+        {
+          "word": "drawing.",
+          "start": 6.27,
+          "end": 6.55,
+          "asr_matched": true
+        },
+        {
+          "word": "Now",
+          "start": 7.61,
+          "end": 7.83,
+          "asr_matched": true
+        },
+        {
+          "word": "someone",
+          "start": 7.83,
+          "end": 8.21,
+          "asr_matched": true
+        },
+        {
+          "word": "might",
+          "start": 8.21,
+          "end": 8.43,
+          "asr_matched": true
+        },
+        {
+          "word": "see",
+          "start": 8.43,
+          "end": 8.69,
+          "asr_matched": true
+        },
+        {
+          "word": "it.",
+          "start": 8.69,
+          "end": 8.91,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 9.81,
+          "end": 9.99,
+          "asr_matched": true
+        },
+        {
+          "word": "hide",
+          "start": 9.99,
+          "end": 10.17,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 10.17,
+          "end": 10.31,
+          "asr_matched": true
+        },
+        {
+          "word": "sketchbook.",
+          "start": 10.31,
+          "end": 10.71,
+          "asr_matched": true
+        },
+        {
+          "word": "Nobody's",
+          "start": 11.71,
+          "end": 12.27,
+          "asr_matched": true
+        },
+        {
+          "word": "criticized",
+          "start": 12.27,
+          "end": 12.51,
+          "asr_matched": true
+        },
+        {
+          "word": "it.",
+          "start": 12.51,
+          "end": 13.07,
+          "asr_matched": true
+        },
+        {
+          "word": "So",
+          "start": 13.57,
+          "end": 14.11,
+          "asr_matched": true
+        },
+        {
+          "word": "why",
+          "start": 14.11,
+          "end": 14.33,
+          "asr_matched": true
+        },
+        {
+          "word": "does",
+          "start": 14.33,
+          "end": 14.45,
+          "asr_matched": true
+        },
+        {
+          "word": "keeping",
+          "start": 14.45,
+          "end": 14.65,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 14.65,
+          "end": 14.89,
+          "asr_matched": true
+        },
+        {
+          "word": "secret",
+          "start": 14.89,
+          "end": 15.19,
+          "asr_matched": true
+        },
+        {
+          "word": "already",
+          "start": 15.19,
+          "end": 15.69,
+          "asr_matched": true
+        },
+        {
+          "word": "feel",
+          "start": 15.69,
+          "end": 16.09,
+          "asr_matched": true
+        },
+        {
+          "word": "like",
+          "start": 16.09,
+          "end": 16.35,
+          "asr_matched": true
+        },
+        {
+          "word": "relief?",
+          "start": 16.35,
+          "end": 16.65,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "chapter": 1,
+      "words": [
+        {
+          "word": "Let's",
+          "start": 18.29,
+          "end": 18.669999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "stay",
+          "start": 18.669999999999998,
+          "end": 18.97,
+          "asr_matched": true
+        },
+        {
+          "word": "with",
+          "start": 18.97,
+          "end": 19.13,
+          "asr_matched": true
+        },
+        {
+          "word": "that",
+          "start": 19.13,
+          "end": 19.31,
+          "asr_matched": true
+        },
+        {
+          "word": "sketchbook.",
+          "start": 19.31,
+          "end": 19.869999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "It's",
+          "start": 20.43,
+          "end": 20.57,
+          "asr_matched": true
+        },
+        {
+          "word": "Saturday.",
+          "start": 20.57,
+          "end": 20.75,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 21.47,
+          "end": 21.509999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "spent",
+          "start": 21.57,
+          "end": 21.669999999999998,
+          "asr_matched": false
+        },
+        {
+          "word": "an",
+          "start": 21.669999999999998,
+          "end": 21.83,
+          "asr_matched": true
+        },
+        {
+          "word": "hour",
+          "start": 21.83,
+          "end": 22.07,
+          "asr_matched": true
+        },
+        {
+          "word": "drawing",
+          "start": 22.07,
+          "end": 22.43,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 22.43,
+          "end": 22.65,
+          "asr_matched": true
+        },
+        {
+          "word": "tree.",
+          "start": 22.65,
+          "end": 22.81,
+          "asr_matched": true
+        },
+        {
+          "word": "The",
+          "start": 23.549999999999997,
+          "end": 23.59,
+          "asr_matched": true
+        },
+        {
+          "word": "branches",
+          "start": 23.59,
+          "end": 23.81,
+          "asr_matched": true
+        },
+        {
+          "word": "are",
+          "start": 23.81,
+          "end": 24.03,
+          "asr_matched": true
+        },
+        {
+          "word": "crooked.",
+          "start": 24.03,
+          "end": 24.189999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "One",
+          "start": 24.869999999999997,
+          "end": 24.99,
+          "asr_matched": true
+        },
+        {
+          "word": "bird",
+          "start": 24.99,
+          "end": 25.25,
+          "asr_matched": true
+        },
+        {
+          "word": "looks",
+          "start": 25.25,
+          "end": 25.49,
+          "asr_matched": true
+        },
+        {
+          "word": "like",
+          "start": 25.49,
+          "end": 25.77,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 25.77,
+          "end": 25.869999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "potato.",
+          "start": 25.869999999999997,
+          "end": 26.07,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 26.869999999999997,
+          "end": 27.09,
+          "asr_matched": true
+        },
+        {
+          "word": "don't",
+          "start": 27.09,
+          "end": 27.369999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "care.",
+          "start": 27.369999999999997,
+          "end": 27.63,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 28.13,
+          "end": 28.35,
+          "asr_matched": true
+        },
+        {
+          "word": "were",
+          "start": 28.35,
+          "end": 28.49,
+          "asr_matched": true
+        },
+        {
+          "word": "enjoying",
+          "start": 28.49,
+          "end": 28.65,
+          "asr_matched": true
+        },
+        {
+          "word": "yourself.",
+          "start": 28.65,
+          "end": 29.049999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "Then",
+          "start": 29.95,
+          "end": 30.25,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 30.25,
+          "end": 30.71,
+          "asr_matched": true
+        },
+        {
+          "word": "photograph",
+          "start": 30.71,
+          "end": 30.93,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 30.93,
+          "end": 31.27,
+          "asr_matched": true
+        },
+        {
+          "word": "page.",
+          "start": 31.27,
+          "end": 31.53,
+          "asr_matched": true
+        },
+        {
+          "word": "Before",
+          "start": 32.269999999999996,
+          "end": 32.28,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 32.269999999999996,
+          "end": 32.55,
+          "asr_matched": true
+        },
+        {
+          "word": "even",
+          "start": 32.55,
+          "end": 32.73,
+          "asr_matched": true
+        },
+        {
+          "word": "choose",
+          "start": 32.73,
+          "end": 33.07,
+          "asr_matched": true
+        },
+        {
+          "word": "who",
+          "start": 33.07,
+          "end": 33.35,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 33.35,
+          "end": 33.41,
+          "asr_matched": true
+        },
+        {
+          "word": "send",
+          "start": 33.41,
+          "end": 33.65,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 33.65,
+          "end": 33.769999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "to,",
+          "start": 33.769999999999996,
+          "end": 33.989999999999995,
+          "asr_matched": true
+        },
+        {
+          "word": "something",
+          "start": 34.33,
+          "end": 34.69,
+          "asr_matched": true
+        },
+        {
+          "word": "changes.",
+          "start": 34.69,
+          "end": 34.91,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 35.79,
+          "end": 36.03,
+          "asr_matched": true
+        },
+        {
+          "word": "start",
+          "start": 36.03,
+          "end": 36.17,
+          "asr_matched": true
+        },
+        {
+          "word": "looking",
+          "start": 36.17,
+          "end": 36.41,
+          "asr_matched": true
+        },
+        {
+          "word": "for",
+          "start": 36.41,
+          "end": 36.67,
+          "asr_matched": true
+        },
+        {
+          "word": "everything",
+          "start": 36.67,
+          "end": 36.93,
+          "asr_matched": true
+        },
+        {
+          "word": "wrong",
+          "start": 36.93,
+          "end": 37.230000000000004,
+          "asr_matched": true
+        },
+        {
+          "word": "with",
+          "start": 37.230000000000004,
+          "end": 37.51,
+          "asr_matched": true
+        },
+        {
+          "word": "it.",
+          "start": 37.51,
+          "end": 37.629999999999995,
+          "asr_matched": true
+        },
+        {
+          "word": "The",
+          "start": 38.31,
+          "end": 38.47,
+          "asr_matched": true
+        },
+        {
+          "word": "tree",
+          "start": 38.47,
+          "end": 38.67,
+          "asr_matched": true
+        },
+        {
+          "word": "hasn't",
+          "start": 38.67,
+          "end": 39.07,
+          "asr_matched": true
+        },
+        {
+          "word": "changed.",
+          "start": 39.07,
+          "end": 39.31,
+          "asr_matched": true
+        },
+        {
+          "word": "The",
+          "start": 40.01,
+          "end": 40.09,
+          "asr_matched": true
+        },
+        {
+          "word": "audience",
+          "start": 40.09,
+          "end": 40.47,
+          "asr_matched": true
+        },
+        {
+          "word": "has",
+          "start": 40.47,
+          "end": 40.71,
+          "asr_matched": true
+        },
+        {
+          "word": "arrived,",
+          "start": 40.71,
+          "end": 41.01,
+          "asr_matched": true
+        },
+        {
+          "word": "even",
+          "start": 41.01,
+          "end": 41.75,
+          "asr_matched": true
+        },
+        {
+          "word": "though",
+          "start": 41.75,
+          "end": 41.93,
+          "asr_matched": true
+        },
+        {
+          "word": "nobody",
+          "start": 41.93,
+          "end": 42.41,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 42.41,
+          "end": 42.59,
+          "asr_matched": true
+        },
+        {
+          "word": "there.",
+          "start": 42.59,
+          "end": 42.769999999999996,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "chapter": 2,
+      "words": [
+        {
+          "word": "Maybe",
+          "start": 44.239999999999995,
+          "end": 44.419999999999995,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 44.419999999999995,
+          "end": 44.66,
+          "asr_matched": true
+        },
+        {
+          "word": "remember",
+          "start": 44.66,
+          "end": 44.879999999999995,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 44.879999999999995,
+          "end": 45.199999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "last",
+          "start": 45.199999999999996,
+          "end": 45.39999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "time",
+          "start": 45.39999999999999,
+          "end": 45.699999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 45.699999999999996,
+          "end": 45.85999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "shared",
+          "start": 45.85999999999999,
+          "end": 46.08,
+          "asr_matched": true
+        },
+        {
+          "word": "something.",
+          "start": 46.08,
+          "end": 46.519999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "A",
+          "start": 47.279999999999994,
+          "end": 47.339999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "friend",
+          "start": 47.339999999999996,
+          "end": 47.53999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "glanced",
+          "start": 47.53999999999999,
+          "end": 47.76,
+          "asr_matched": true
+        },
+        {
+          "word": "at",
+          "start": 47.76,
+          "end": 48.099999999999994,
+          "asr_matched": true
+        },
+        {
+          "word": "your",
+          "start": 48.099999999999994,
+          "end": 48.199999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "drawing",
+          "start": 48.199999999999996,
+          "end": 48.49999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 48.49999999999999,
+          "end": 48.81999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "said",
+          "start": 48.81999999999999,
+          "end": 49.12,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 49.12,
+          "end": 49.3,
+          "asr_matched": true
+        },
+        {
+          "word": "could",
+          "start": 49.3,
+          "end": 49.419999999999995,
+          "asr_matched": true
+        },
+        {
+          "word": "sell",
+          "start": 49.419999999999995,
+          "end": 49.599999999999994,
+          "asr_matched": true
+        },
+        {
+          "word": "those.",
+          "start": 49.599999999999994,
+          "end": 49.839999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "They",
+          "start": 50.39999999999999,
+          "end": 50.49999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "meant",
+          "start": 50.49999999999999,
+          "end": 50.63999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 50.63999999999999,
+          "end": 50.8,
+          "asr_matched": true
+        },
+        {
+          "word": "kindly.",
+          "start": 50.8,
+          "end": 50.99999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 51.62,
+          "end": 51.66,
+          "asr_matched": true
+        },
+        {
+          "word": "smiled.",
+          "start": 51.66,
+          "end": 51.89999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "Later,",
+          "start": 53.019999999999996,
+          "end": 53.239999999999995,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 53.3,
+          "end": 53.48,
+          "asr_matched": true
+        },
+        {
+          "word": "opened",
+          "start": 53.48,
+          "end": 53.699999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 53.699999999999996,
+          "end": 53.839999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "shop",
+          "start": 53.839999999999996,
+          "end": 53.98,
+          "asr_matched": true
+        },
+        {
+          "word": "page,",
+          "start": 53.98,
+          "end": 54.31999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "compared",
+          "start": 54.63999999999999,
+          "end": 54.81999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "prices,",
+          "start": 54.81999999999999,
+          "end": 55.22,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 55.53999999999999,
+          "end": 55.62,
+          "asr_matched": true
+        },
+        {
+          "word": "wondered",
+          "start": 55.62,
+          "end": 56.16,
+          "asr_matched": true
+        },
+        {
+          "word": "whether",
+          "start": 56.16,
+          "end": 56.49999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "anyone",
+          "start": 56.49999999999999,
+          "end": 56.81999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "would",
+          "start": 56.81999999999999,
+          "end": 57.059999999999995,
+          "asr_matched": true
+        },
+        {
+          "word": "buy.",
+          "start": 57.059999999999995,
+          "end": 57.339999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 58.059999999999995,
+          "end": 58.279999999999994,
+          "asr_matched": true
+        },
+        {
+          "word": "had",
+          "start": 58.266666666666666,
+          "end": 58.47333333333333,
+          "asr_matched": false
+        },
+        {
+          "word": "wanted",
+          "start": 58.47333333333333,
+          "end": 58.67999999999999,
+          "asr_matched": false
+        },
+        {
+          "word": "to",
+          "start": 58.67999999999999,
+          "end": 58.779999999999994,
+          "asr_matched": true
+        },
+        {
+          "word": "draw",
+          "start": 58.779999999999994,
+          "end": 59.019999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 59.019999999999996,
+          "end": 59.099999999999994,
+          "asr_matched": true
+        },
+        {
+          "word": "tree.",
+          "start": 59.099999999999994,
+          "end": 59.39999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "Somehow,",
+          "start": 59.919999999999995,
+          "end": 60.199999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 60.67999999999999,
+          "end": 60.879999999999995,
+          "asr_matched": true
+        },
+        {
+          "word": "were",
+          "start": 60.81999999999999,
+          "end": 60.959999999999994,
+          "asr_matched": false
+        },
+        {
+          "word": "now",
+          "start": 60.959999999999994,
+          "end": 61.099999999999994,
+          "asr_matched": true
+        },
+        {
+          "word": "preparing",
+          "start": 61.099999999999994,
+          "end": 61.379999999999995,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 61.379999999999995,
+          "end": 61.599999999999994,
+          "asr_matched": true
+        },
+        {
+          "word": "business",
+          "start": 61.599999999999994,
+          "end": 61.8,
+          "asr_matched": true
+        },
+        {
+          "word": "proposal.",
+          "start": 61.8,
+          "end": 62.17999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "Your",
+          "start": 63.199999999999996,
+          "end": 63.339999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "friend",
+          "start": 63.339999999999996,
+          "end": 63.63999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "hadn't",
+          "start": 63.63999999999999,
+          "end": 64.03999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "assigned",
+          "start": 64.03999999999999,
+          "end": 64.25999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "that",
+          "start": 64.25999999999999,
+          "end": 64.52,
+          "asr_matched": true
+        },
+        {
+          "word": "homework.",
+          "start": 64.52,
+          "end": 64.8,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 65.46,
+          "end": 65.72,
+          "asr_matched": true
+        },
+        {
+          "word": "had",
+          "start": 65.72,
+          "end": 65.91999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "heard",
+          "start": 65.91999999999999,
+          "end": 66.08,
+          "asr_matched": true
+        },
+        {
+          "word": "an",
+          "start": 66.08,
+          "end": 66.24,
+          "asr_matched": true
+        },
+        {
+          "word": "expectation",
+          "start": 66.24,
+          "end": 66.6,
+          "asr_matched": true
+        },
+        {
+          "word": "inside",
+          "start": 66.6,
+          "end": 67.38,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 67.38,
+          "end": 67.66,
+          "asr_matched": true
+        },
+        {
+          "word": "compliment.",
+          "start": 67.66,
+          "end": 68.0,
+          "asr_matched": true
+        },
+        {
+          "word": "Soon,",
+          "start": 68.97999999999999,
+          "end": 69.46,
+          "asr_matched": true
+        },
+        {
+          "word": "opening",
+          "start": 69.66,
+          "end": 69.94,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 69.94,
+          "end": 70.13999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "sketchbook",
+          "start": 70.13999999999999,
+          "end": 70.58,
+          "asr_matched": true
+        },
+        {
+          "word": "reminds",
+          "start": 70.58,
+          "end": 70.88,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 70.88,
+          "end": 71.13999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "of",
+          "start": 71.13999999999999,
+          "end": 71.24,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 71.24,
+          "end": 71.36,
+          "asr_matched": true
+        },
+        {
+          "word": "shop",
+          "start": 71.36,
+          "end": 71.56,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 71.56,
+          "end": 71.72,
+          "asr_matched": true
+        },
+        {
+          "word": "never",
+          "start": 71.72,
+          "end": 71.84,
+          "asr_matched": true
+        },
+        {
+          "word": "launched.",
+          "start": 71.84,
+          "end": 72.11999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "A",
+          "start": 72.86,
+          "end": 72.94,
+          "asr_matched": true
+        },
+        {
+          "word": "pleasant",
+          "start": 72.94,
+          "end": 73.11999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "afternoon",
+          "start": 73.11999999999999,
+          "end": 73.66,
+          "asr_matched": true
+        },
+        {
+          "word": "has",
+          "start": 73.66,
+          "end": 74.24,
+          "asr_matched": true
+        },
+        {
+          "word": "acquired",
+          "start": 74.24,
+          "end": 74.53999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 74.53999999999999,
+          "end": 74.69999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "deadline",
+          "start": 74.69999999999999,
+          "end": 75.02,
+          "asr_matched": true
+        },
+        {
+          "word": "nobody",
+          "start": 75.02,
+          "end": 75.52,
+          "asr_matched": true
+        },
+        {
+          "word": "agreed",
+          "start": 75.52,
+          "end": 75.8,
+          "asr_matched": true
+        },
+        {
+          "word": "to.",
+          "start": 75.8,
+          "end": 76.16,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "chapter": 3,
+      "words": [
+        {
+          "word": "That",
+          "start": 77.42999999999999,
+          "end": 77.57,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 77.57,
+          "end": 77.86999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "be",
+          "start": 77.86999999999999,
+          "end": 78.02999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "one",
+          "start": 78.02999999999999,
+          "end": 78.30999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "reason",
+          "start": 78.30999999999999,
+          "end": 78.69,
+          "asr_matched": true
+        },
+        {
+          "word": "excitement",
+          "start": 78.69,
+          "end": 79.24999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "becomes",
+          "start": 79.24999999999999,
+          "end": 79.80999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "harder",
+          "start": 79.80999999999999,
+          "end": 80.28999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 80.28999999999999,
+          "end": 80.57,
+          "asr_matched": true
+        },
+        {
+          "word": "share.",
+          "start": 80.57,
+          "end": 80.86999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "An",
+          "start": 81.71,
+          "end": 81.75,
+          "asr_matched": true
+        },
+        {
+          "word": "activity",
+          "start": 81.75,
+          "end": 82.16999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "that",
+          "start": 82.16999999999999,
+          "end": 82.64999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "felt",
+          "start": 82.64999999999999,
+          "end": 82.92999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "like",
+          "start": 82.92999999999999,
+          "end": 83.16999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "yours",
+          "start": 83.16999999999999,
+          "end": 83.49,
+          "asr_matched": true
+        },
+        {
+          "word": "starts",
+          "start": 83.49,
+          "end": 84.10999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "feeling",
+          "start": 84.10999999999999,
+          "end": 84.47,
+          "asr_matched": true
+        },
+        {
+          "word": "like",
+          "start": 84.47,
+          "end": 84.78999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 84.78999999999999,
+          "end": 84.92999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "performance.",
+          "start": 84.92999999999999,
+          "end": 85.33,
+          "asr_matched": true
+        },
+        {
+          "word": "Research",
+          "start": 86.47,
+          "end": 86.97,
+          "asr_matched": true
+        },
+        {
+          "word": "on",
+          "start": 86.97,
+          "end": 87.30999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "motivation",
+          "start": 87.30999999999999,
+          "end": 87.60999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "offers",
+          "start": 87.60999999999999,
+          "end": 88.42999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 88.42999999999999,
+          "end": 88.58999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "useful",
+          "start": 88.58999999999999,
+          "end": 88.86999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "distinction.",
+          "start": 88.86999999999999,
+          "end": 89.41,
+          "asr_matched": true
+        },
+        {
+          "word": "Pressure",
+          "start": 90.22999999999999,
+          "end": 90.58999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 90.58999999999999,
+          "end": 91.13,
+          "asr_matched": true
+        },
+        {
+          "word": "controlling",
+          "start": 91.13,
+          "end": 91.58999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "evaluation",
+          "start": 91.58999999999999,
+          "end": 92.28999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 92.28999999999999,
+          "end": 92.77,
+          "asr_matched": true
+        },
+        {
+          "word": "undermine",
+          "start": 92.77,
+          "end": 93.25,
+          "asr_matched": true
+        },
+        {
+          "word": "enjoyment,",
+          "start": 93.25,
+          "end": 94.07,
+          "asr_matched": true
+        },
+        {
+          "word": "while",
+          "start": 94.35,
+          "end": 94.80999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "meaningful",
+          "start": 94.80999999999999,
+          "end": 95.19,
+          "asr_matched": true
+        },
+        {
+          "word": "choice",
+          "start": 95.19,
+          "end": 95.64999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 95.64999999999999,
+          "end": 96.08999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "feedback",
+          "start": 96.08999999999999,
+          "end": 96.55,
+          "asr_matched": true
+        },
+        {
+          "word": "that",
+          "start": 96.55,
+          "end": 96.94999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "helps",
+          "start": 96.94999999999999,
+          "end": 97.13,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 97.13,
+          "end": 97.32999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "feel",
+          "start": 97.32999999999998,
+          "end": 97.53,
+          "asr_matched": true
+        },
+        {
+          "word": "capable",
+          "start": 97.53,
+          "end": 97.82999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 97.82999999999998,
+          "end": 98.55,
+          "asr_matched": true
+        },
+        {
+          "word": "support",
+          "start": 98.55,
+          "end": 98.80999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "it.",
+          "start": 98.80999999999999,
+          "end": 98.99,
+          "asr_matched": true
+        },
+        {
+          "word": "That",
+          "start": 99.49,
+          "end": 100.07,
+          "asr_matched": true
+        },
+        {
+          "word": "doesn't",
+          "start": 100.07,
+          "end": 100.38999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "prove",
+          "start": 100.38999999999999,
+          "end": 100.75,
+          "asr_matched": true
+        },
+        {
+          "word": "why",
+          "start": 100.75,
+          "end": 101.07,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 101.07,
+          "end": 101.25,
+          "asr_matched": true
+        },
+        {
+          "word": "hide",
+          "start": 101.25,
+          "end": 101.50999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "your",
+          "start": 101.50999999999999,
+          "end": 101.69,
+          "asr_matched": true
+        },
+        {
+          "word": "hobbies.",
+          "start": 101.69,
+          "end": 101.94999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "It",
+          "start": 102.44999999999999,
+          "end": 102.60999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "gives",
+          "start": 102.60999999999999,
+          "end": 102.72999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "us",
+          "start": 102.72999999999999,
+          "end": 102.92999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 102.92999999999999,
+          "end": 102.99,
+          "asr_matched": true
+        },
+        {
+          "word": "question.",
+          "start": 102.99,
+          "end": 103.21,
+          "asr_matched": true
+        },
+        {
+          "word": "When",
+          "start": 103.92999999999999,
+          "end": 104.30999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 104.30999999999999,
+          "end": 104.44999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "imagine",
+          "start": 104.44999999999999,
+          "end": 104.86999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "showing",
+          "start": 104.86999999999999,
+          "end": 105.19,
+          "asr_matched": true
+        },
+        {
+          "word": "someone,",
+          "start": 105.19,
+          "end": 105.69,
+          "asr_matched": true
+        },
+        {
+          "word": "what",
+          "start": 106.10999999999999,
+          "end": 106.49,
+          "asr_matched": true
+        },
+        {
+          "word": "do",
+          "start": 106.49,
+          "end": 106.64999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 106.64999999999999,
+          "end": 106.75,
+          "asr_matched": true
+        },
+        {
+          "word": "think",
+          "start": 106.75,
+          "end": 106.97,
+          "asr_matched": true
+        },
+        {
+          "word": "you'll",
+          "start": 106.97,
+          "end": 107.19,
+          "asr_matched": true
+        },
+        {
+          "word": "owe",
+          "start": 107.19,
+          "end": 107.47,
+          "asr_matched": true
+        },
+        {
+          "word": "them",
+          "start": 107.47,
+          "end": 107.71,
+          "asr_matched": true
+        },
+        {
+          "word": "afterward?",
+          "start": 107.71,
+          "end": 108.16999999999999,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "chapter": 4,
+      "words": [
+        {
+          "word": "A",
+          "start": 109.54999999999998,
+          "end": 109.62999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "better",
+          "start": 109.62999999999998,
+          "end": 109.76999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "drawing",
+          "start": 109.76999999999998,
+          "end": 110.06999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "next",
+          "start": 110.06999999999998,
+          "end": 110.32999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "week?",
+          "start": 110.32999999999998,
+          "end": 110.66999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "A",
+          "start": 111.42999999999998,
+          "end": 111.43999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "finished",
+          "start": 111.42999999999998,
+          "end": 111.62999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "project?",
+          "start": 111.62999999999998,
+          "end": 112.08999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "Evidence",
+          "start": 112.96999999999998,
+          "end": 113.22999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "that",
+          "start": 113.22999999999999,
+          "end": 113.62999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "this",
+          "start": 113.62999999999998,
+          "end": 113.86999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "isn't",
+          "start": 113.86999999999998,
+          "end": 114.32999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "another",
+          "start": 114.32999999999998,
+          "end": 114.68999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "thing",
+          "start": 114.68999999999998,
+          "end": 115.06999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "you'll",
+          "start": 115.06999999999998,
+          "end": 115.48999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "abandon?",
+          "start": 115.48999999999998,
+          "end": 115.76999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "But",
+          "start": 116.80999999999999,
+          "end": 117.06999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "here's",
+          "start": 117.06999999999998,
+          "end": 117.30999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 117.30999999999999,
+          "end": 117.42999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "strange",
+          "start": 117.42999999999998,
+          "end": 117.62999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "part.",
+          "start": 117.62999999999998,
+          "end": 118.00999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 118.88999999999999,
+          "end": 118.92999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "close",
+          "start": 118.92999999999998,
+          "end": 119.16999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 119.16999999999999,
+          "end": 119.48999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "drawer,",
+          "start": 119.48999999999998,
+          "end": 119.72999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 120.46999999999998,
+          "end": 120.64999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 120.64999999999998,
+          "end": 120.74999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "pressure",
+          "start": 120.74999999999999,
+          "end": 121.04999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "follows",
+          "start": 121.04999999999998,
+          "end": 121.78999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "you.",
+          "start": 121.78999999999998,
+          "end": 122.06999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "Now",
+          "start": 122.70999999999998,
+          "end": 123.16999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 123.16999999999999,
+          "end": 123.44999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "won't",
+          "start": 123.44999999999999,
+          "end": 123.68999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "draw",
+          "start": 123.68999999999998,
+          "end": 123.86999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "unless",
+          "start": 123.86999999999998,
+          "end": 124.12999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 124.12999999999998,
+          "end": 124.34999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "have",
+          "start": 124.34999999999998,
+          "end": 124.52999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 124.52999999999999,
+          "end": 124.82999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "brilliant",
+          "start": 124.82999999999998,
+          "end": 125.12999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "idea.",
+          "start": 125.12999999999998,
+          "end": 125.86999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 126.72999999999999,
+          "end": 126.80999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "erase",
+          "start": 126.80999999999999,
+          "end": 127.00999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 127.00999999999999,
+          "end": 127.32999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "bird",
+          "start": 127.32999999999998,
+          "end": 127.56999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "before",
+          "start": 127.56999999999998,
+          "end": 128.02999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 128.02999999999997,
+          "end": 128.32999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "has",
+          "start": 128.32999999999998,
+          "end": 128.48999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "wings.",
+          "start": 128.48999999999998,
+          "end": 128.70999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 129.69,
+          "end": 129.85,
+          "asr_matched": true
+        },
+        {
+          "word": "practice",
+          "start": 129.85,
+          "end": 130.10999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "explaining",
+          "start": 130.10999999999999,
+          "end": 130.73,
+          "asr_matched": true
+        },
+        {
+          "word": "why",
+          "start": 130.73,
+          "end": 131.26999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "you're",
+          "start": 131.26999999999998,
+          "end": 131.57,
+          "asr_matched": true
+        },
+        {
+          "word": "not",
+          "start": 131.57,
+          "end": 131.95,
+          "asr_matched": true
+        },
+        {
+          "word": "very",
+          "start": 131.95,
+          "end": 132.23,
+          "asr_matched": true
+        },
+        {
+          "word": "good.",
+          "start": 132.23,
+          "end": 132.54999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "Nobody",
+          "start": 133.52999999999997,
+          "end": 133.96999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "entered",
+          "start": 133.96999999999997,
+          "end": 134.23,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 134.23,
+          "end": 134.45,
+          "asr_matched": true
+        },
+        {
+          "word": "room.",
+          "start": 134.45,
+          "end": 134.70999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "Yet",
+          "start": 135.19,
+          "end": 135.57,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 135.57,
+          "end": 135.85,
+          "asr_matched": true
+        },
+        {
+          "word": "are",
+          "start": 135.85,
+          "end": 136.10999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "already",
+          "start": 136.10999999999999,
+          "end": 136.69,
+          "asr_matched": true
+        },
+        {
+          "word": "drawing",
+          "start": 136.69,
+          "end": 137.30999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "for",
+          "start": 137.30999999999997,
+          "end": 137.92999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 137.92999999999998,
+          "end": 138.04999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "judge.",
+          "start": 138.04999999999998,
+          "end": 138.32999999999998,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "chapter": 5,
+      "words": [
+        {
+          "word": "This",
+          "start": 139.98,
+          "end": 140.51999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 140.51999999999998,
+          "end": 140.67999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "where",
+          "start": 140.67999999999998,
+          "end": 140.84,
+          "asr_matched": true
+        },
+        {
+          "word": "privacy",
+          "start": 140.84,
+          "end": 141.29999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 141.29999999999998,
+          "end": 141.82,
+          "asr_matched": true
+        },
+        {
+          "word": "hiding",
+          "start": 141.82,
+          "end": 142.17999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 142.17999999999998,
+          "end": 142.73999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "feel",
+          "start": 142.73999999999998,
+          "end": 142.95999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "different.",
+          "start": 142.95999999999998,
+          "end": 143.29999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 144.06,
+          "end": 144.26,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 144.26,
+          "end": 144.39999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "keep",
+          "start": 144.39999999999998,
+          "end": 144.57999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "something",
+          "start": 144.57999999999998,
+          "end": 144.92,
+          "asr_matched": true
+        },
+        {
+          "word": "private",
+          "start": 144.92,
+          "end": 145.34,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 145.34,
+          "end": 145.88,
+          "asr_matched": true
+        },
+        {
+          "word": "enjoy",
+          "start": 145.88,
+          "end": 146.14,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 146.14,
+          "end": 146.34,
+          "asr_matched": true
+        },
+        {
+          "word": "freely.",
+          "start": 146.34,
+          "end": 146.6,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 147.38,
+          "end": 147.6,
+          "asr_matched": true
+        },
+        {
+          "word": "don't",
+          "start": 147.6,
+          "end": 147.76,
+          "asr_matched": true
+        },
+        {
+          "word": "owe",
+          "start": 147.76,
+          "end": 148.0,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 148.0,
+          "end": 148.17999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "internet",
+          "start": 148.17999999999998,
+          "end": 148.42,
+          "asr_matched": true
+        },
+        {
+          "word": "your",
+          "start": 148.42,
+          "end": 148.67999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "sketchbook.",
+          "start": 148.67999999999998,
+          "end": 149.26,
+          "asr_matched": true
+        },
+        {
+          "word": "The",
+          "start": 149.82,
+          "end": 150.23999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "problem",
+          "start": 150.23999999999998,
+          "end": 150.54,
+          "asr_matched": true
+        },
+        {
+          "word": "in",
+          "start": 150.54,
+          "end": 150.72,
+          "asr_matched": true
+        },
+        {
+          "word": "this",
+          "start": 150.72,
+          "end": 150.88,
+          "asr_matched": true
+        },
+        {
+          "word": "story",
+          "start": 150.88,
+          "end": 151.23999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "isn't",
+          "start": 151.23999999999998,
+          "end": 151.76,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 151.76,
+          "end": 151.85999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "closed",
+          "start": 151.85999999999999,
+          "end": 152.1,
+          "asr_matched": true
+        },
+        {
+          "word": "drawer.",
+          "start": 152.1,
+          "end": 152.57999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "It's",
+          "start": 153.2,
+          "end": 153.38,
+          "asr_matched": true
+        },
+        {
+          "word": "that",
+          "start": 153.38,
+          "end": 153.5,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 153.5,
+          "end": 153.62,
+          "asr_matched": true
+        },
+        {
+          "word": "person",
+          "start": 153.62,
+          "end": 153.88,
+          "asr_matched": true
+        },
+        {
+          "word": "who",
+          "start": 153.88,
+          "end": 154.07999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "used",
+          "start": 154.07999999999998,
+          "end": 154.23999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 154.23999999999998,
+          "end": 154.39999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "enjoy",
+          "start": 154.39999999999998,
+          "end": 154.66,
+          "asr_matched": true
+        },
+        {
+          "word": "drawing",
+          "start": 154.66,
+          "end": 155.16,
+          "asr_matched": true
+        },
+        {
+          "word": "has",
+          "start": 155.16,
+          "end": 155.51999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "started",
+          "start": 155.51999999999998,
+          "end": 155.73999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "asking",
+          "start": 155.73999999999998,
+          "end": 156.22,
+          "asr_matched": true
+        },
+        {
+          "word": "permission",
+          "start": 156.22,
+          "end": 156.64,
+          "asr_matched": true
+        },
+        {
+          "word": "from",
+          "start": 156.64,
+          "end": 157.14,
+          "asr_matched": true
+        },
+        {
+          "word": "an",
+          "start": 157.14,
+          "end": 157.28,
+          "asr_matched": true
+        },
+        {
+          "word": "imaginary",
+          "start": 157.28,
+          "end": 157.67999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "audience.",
+          "start": 157.67999999999998,
+          "end": 158.45999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "Posting",
+          "start": 159.06,
+          "end": 159.57999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "everything",
+          "start": 159.57999999999998,
+          "end": 159.89999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "wouldn't",
+          "start": 159.89999999999998,
+          "end": 160.35999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "necessarily",
+          "start": 160.35999999999999,
+          "end": 160.76,
+          "asr_matched": true
+        },
+        {
+          "word": "fix",
+          "start": 160.76,
+          "end": 161.22,
+          "asr_matched": true
+        },
+        {
+          "word": "that.",
+          "start": 161.22,
+          "end": 161.56,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 162.06,
+          "end": 162.32,
+          "asr_matched": true
+        },
+        {
+          "word": "could",
+          "start": 162.32,
+          "end": 162.44,
+          "asr_matched": true
+        },
+        {
+          "word": "carry",
+          "start": 162.44,
+          "end": 162.66,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 162.66,
+          "end": 162.85999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "same",
+          "start": 162.85999999999999,
+          "end": 163.07999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "imagined",
+          "start": 163.07999999999998,
+          "end": 163.5,
+          "asr_matched": true
+        },
+        {
+          "word": "judge",
+          "start": 163.5,
+          "end": 163.94,
+          "asr_matched": true
+        },
+        {
+          "word": "into",
+          "start": 163.94,
+          "end": 164.32,
+          "asr_matched": true
+        },
+        {
+          "word": "every",
+          "start": 164.32,
+          "end": 164.67999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "comment",
+          "start": 164.67999999999998,
+          "end": 164.94,
+          "asr_matched": true
+        },
+        {
+          "word": "section.",
+          "start": 164.94,
+          "end": 165.38,
+          "asr_matched": true
+        },
+        {
+          "word": "Of",
+          "start": 165.98,
+          "end": 166.56,
+          "asr_matched": true
+        },
+        {
+          "word": "course,",
+          "start": 166.56,
+          "end": 166.7,
+          "asr_matched": true
+        },
+        {
+          "word": "some",
+          "start": 166.7,
+          "end": 167.01999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "people",
+          "start": 167.01999999999998,
+          "end": 167.26,
+          "asr_matched": true
+        },
+        {
+          "word": "really",
+          "start": 167.26,
+          "end": 167.5,
+          "asr_matched": true
+        },
+        {
+          "word": "are",
+          "start": 167.5,
+          "end": 167.82,
+          "asr_matched": true
+        },
+        {
+          "word": "unkind,",
+          "start": 167.82,
+          "end": 168.32,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 168.73999999999998,
+          "end": 168.76,
+          "asr_matched": true
+        },
+        {
+          "word": "choosing",
+          "start": 168.76,
+          "end": 169.04,
+          "asr_matched": true
+        },
+        {
+          "word": "not",
+          "start": 169.04,
+          "end": 169.35999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 169.35999999999999,
+          "end": 169.51999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "share",
+          "start": 169.51999999999998,
+          "end": 169.76,
+          "asr_matched": true
+        },
+        {
+          "word": "with",
+          "start": 169.76,
+          "end": 169.92,
+          "asr_matched": true
+        },
+        {
+          "word": "them",
+          "start": 169.92,
+          "end": 170.1,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 170.1,
+          "end": 170.29999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "be",
+          "start": 170.29999999999998,
+          "end": 170.44,
+          "asr_matched": true
+        },
+        {
+          "word": "sensible.",
+          "start": 170.44,
+          "end": 170.7,
+          "asr_matched": true
+        },
+        {
+          "word": "Sometimes",
+          "start": 171.62,
+          "end": 172.2,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 172.39999999999998,
+          "end": 172.56,
+          "asr_matched": true
+        },
+        {
+          "word": "simply",
+          "start": 172.56,
+          "end": 172.89999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "prefer",
+          "start": 172.89999999999998,
+          "end": 173.14,
+          "asr_matched": true
+        },
+        {
+          "word": "being",
+          "start": 173.14,
+          "end": 173.45999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "alone.",
+          "start": 173.45999999999998,
+          "end": 173.76,
+          "asr_matched": true
+        },
+        {
+          "word": "The",
+          "start": 174.73999999999998,
+          "end": 174.77999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "useful",
+          "start": 174.77999999999997,
+          "end": 174.94,
+          "asr_matched": true
+        },
+        {
+          "word": "question",
+          "start": 174.94,
+          "end": 175.33999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 175.33999999999997,
+          "end": 175.66,
+          "asr_matched": true
+        },
+        {
+          "word": "whether",
+          "start": 175.66,
+          "end": 175.85999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "keeping",
+          "start": 175.85999999999999,
+          "end": 176.18,
+          "asr_matched": true
+        },
+        {
+          "word": "this",
+          "start": 176.18,
+          "end": 176.48,
+          "asr_matched": true
+        },
+        {
+          "word": "private",
+          "start": 176.48,
+          "end": 176.85999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "leaves",
+          "start": 176.85999999999999,
+          "end": 177.26,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 177.26,
+          "end": 177.51999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "more",
+          "start": 177.51999999999998,
+          "end": 177.88,
+          "asr_matched": true
+        },
+        {
+          "word": "room",
+          "start": 177.88,
+          "end": 178.12,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 178.12,
+          "end": 178.29999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "enjoy",
+          "start": 178.29999999999998,
+          "end": 178.64,
+          "asr_matched": true
+        },
+        {
+          "word": "it,",
+          "start": 178.64,
+          "end": 178.83999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "or",
+          "start": 179.27999999999997,
+          "end": 179.5,
+          "asr_matched": true
+        },
+        {
+          "word": "whether",
+          "start": 179.5,
+          "end": 179.72,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 179.72,
+          "end": 179.88,
+          "asr_matched": true
+        },
+        {
+          "word": "fear",
+          "start": 179.88,
+          "end": 180.22,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 180.22,
+          "end": 180.68,
+          "asr_matched": true
+        },
+        {
+          "word": "shrinking",
+          "start": 180.68,
+          "end": 181.01999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "that",
+          "start": 181.01999999999998,
+          "end": 181.44,
+          "asr_matched": true
+        },
+        {
+          "word": "room.",
+          "start": 181.44,
+          "end": 181.7,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "chapter": 6,
+      "words": [
+        {
+          "word": "So",
+          "start": 183.14999999999998,
+          "end": 183.32999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 183.32999999999998,
+          "end": 183.73,
+          "asr_matched": true
+        },
+        {
+          "word": "try",
+          "start": 183.73,
+          "end": 183.95,
+          "asr_matched": true
+        },
+        {
+          "word": "something",
+          "start": 183.95,
+          "end": 184.23,
+          "asr_matched": true
+        },
+        {
+          "word": "smaller.",
+          "start": 184.23,
+          "end": 184.80999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 185.40999999999997,
+          "end": 185.42999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "open",
+          "start": 185.42999999999998,
+          "end": 185.67,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 185.67,
+          "end": 185.80999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "drawer.",
+          "start": 185.80999999999997,
+          "end": 186.04999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "Set",
+          "start": 186.54999999999998,
+          "end": 186.78999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 186.78999999999996,
+          "end": 186.90999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "timer.",
+          "start": 186.90999999999997,
+          "end": 187.17,
+          "asr_matched": true
+        },
+        {
+          "word": "Draw",
+          "start": 187.60999999999999,
+          "end": 187.82999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "one",
+          "start": 187.82999999999998,
+          "end": 188.20999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "ridiculous",
+          "start": 188.20999999999998,
+          "end": 188.68999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "bird.",
+          "start": 188.68999999999997,
+          "end": 189.30999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "No",
+          "start": 189.95,
+          "end": 189.96999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "photograph.",
+          "start": 189.96999999999997,
+          "end": 190.23,
+          "asr_matched": true
+        },
+        {
+          "word": "No",
+          "start": 190.76999999999998,
+          "end": 191.01,
+          "asr_matched": true
+        },
+        {
+          "word": "plan",
+          "start": 191.01,
+          "end": 191.32999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 191.32999999999998,
+          "end": 191.54999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "improve",
+          "start": 191.54999999999998,
+          "end": 191.74999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "your",
+          "start": 191.74999999999997,
+          "end": 192.08999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "brand.",
+          "start": 192.08999999999997,
+          "end": 192.42999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "Just",
+          "start": 193.06999999999996,
+          "end": 193.07999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "ten",
+          "start": 193.29999999999998,
+          "end": 193.52999999999997,
+          "asr_matched": false
+        },
+        {
+          "word": "minutes",
+          "start": 193.52999999999997,
+          "end": 193.78999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "with",
+          "start": 193.78999999999996,
+          "end": 194.02999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 194.02999999999997,
+          "end": 194.12999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "pencil.",
+          "start": 194.12999999999997,
+          "end": 194.32999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "Then,",
+          "start": 195.18999999999997,
+          "end": 195.30999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "if",
+          "start": 195.30999999999997,
+          "end": 195.73,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 195.73,
+          "end": 195.84999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "want",
+          "start": 195.84999999999997,
+          "end": 196.02999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "company,",
+          "start": 196.02999999999997,
+          "end": 196.32999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 196.86999999999998,
+          "end": 196.96999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "choose",
+          "start": 196.96999999999997,
+          "end": 197.12999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "one",
+          "start": 197.12999999999997,
+          "end": 197.54999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "person",
+          "start": 197.54999999999998,
+          "end": 198.01,
+          "asr_matched": true
+        },
+        {
+          "word": "and",
+          "start": 198.01,
+          "end": 198.36999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "make",
+          "start": 198.36999999999998,
+          "end": 198.51,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 198.51,
+          "end": 198.62999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "different",
+          "start": 198.62999999999997,
+          "end": 198.84999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "invitation.",
+          "start": 198.84999999999997,
+          "end": 199.34999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "Not,",
+          "start": 200.17,
+          "end": 200.17999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "tell",
+          "start": 200.17,
+          "end": 200.76999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "me",
+          "start": 200.76999999999998,
+          "end": 200.89,
+          "asr_matched": true
+        },
+        {
+          "word": "whether",
+          "start": 200.89,
+          "end": 201.17,
+          "asr_matched": true
+        },
+        {
+          "word": "I'm",
+          "start": 201.17,
+          "end": 201.36999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "talented.",
+          "start": 201.36999999999998,
+          "end": 201.72999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "More",
+          "start": 202.52999999999997,
+          "end": 202.58999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "like,",
+          "start": 202.58999999999997,
+          "end": 202.80999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "I",
+          "start": 203.14999999999998,
+          "end": 203.40999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "had",
+          "start": 203.40999999999997,
+          "end": 203.51,
+          "asr_matched": true
+        },
+        {
+          "word": "fun",
+          "start": 203.51,
+          "end": 203.70999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "making",
+          "start": 203.70999999999998,
+          "end": 203.98999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "this.",
+          "start": 203.98999999999998,
+          "end": 204.30999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "Want",
+          "start": 204.98999999999998,
+          "end": 205.02999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "to",
+          "start": 205.02999999999997,
+          "end": 205.14999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "draw",
+          "start": 205.14999999999998,
+          "end": 205.30999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "something",
+          "start": 205.30999999999997,
+          "end": 205.51,
+          "asr_matched": true
+        },
+        {
+          "word": "terrible",
+          "start": 205.51,
+          "end": 205.92999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "together?",
+          "start": 205.92999999999998,
+          "end": 206.26999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "Sharing",
+          "start": 207.51,
+          "end": 207.51999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "can",
+          "start": 207.51,
+          "end": 207.84999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "be",
+          "start": 207.84999999999997,
+          "end": 208.14999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "company,",
+          "start": 208.14999999999998,
+          "end": 208.48999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "without",
+          "start": 208.48999999999998,
+          "end": 209.24999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "becoming",
+          "start": 209.24999999999997,
+          "end": 209.95,
+          "asr_matched": true
+        },
+        {
+          "word": "an",
+          "start": 209.95,
+          "end": 210.20999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "audition.",
+          "start": 210.20999999999998,
+          "end": 210.39,
+          "asr_matched": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "chapter": 7,
+      "words": [
+        {
+          "word": "You",
+          "start": 212.20999999999998,
+          "end": 212.26999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "open",
+          "start": 212.26999999999998,
+          "end": 212.57,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 212.57,
+          "end": 212.73,
+          "asr_matched": true
+        },
+        {
+          "word": "message",
+          "start": 212.73,
+          "end": 213.02999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "again.",
+          "start": 213.02999999999997,
+          "end": 213.30999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "Attach",
+          "start": 213.84999999999997,
+          "end": 214.14999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 214.14999999999998,
+          "end": 214.45,
+          "asr_matched": true
+        },
+        {
+          "word": "drawing.",
+          "start": 214.45,
+          "end": 214.74999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "Your",
+          "start": 215.60999999999999,
+          "end": 215.79,
+          "asr_matched": true
+        },
+        {
+          "word": "thumb",
+          "start": 215.79,
+          "end": 216.02999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "hesitates.",
+          "start": 216.02999999999997,
+          "end": 216.46999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 217.39,
+          "end": 217.57,
+          "asr_matched": true
+        },
+        {
+          "word": "send",
+          "start": 217.57,
+          "end": 217.74999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 217.74999999999997,
+          "end": 217.92999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "invitation",
+          "start": 217.92999999999998,
+          "end": 218.29,
+          "asr_matched": true
+        },
+        {
+          "word": "anyway.",
+          "start": 218.29,
+          "end": 218.76999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "Nothing",
+          "start": 219.54999999999998,
+          "end": 219.92999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "spectacular",
+          "start": 219.92999999999998,
+          "end": 220.46999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "happens.",
+          "start": 220.46999999999997,
+          "end": 221.10999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "The",
+          "start": 221.79,
+          "end": 221.89,
+          "asr_matched": true
+        },
+        {
+          "word": "room",
+          "start": 221.89,
+          "end": 222.10999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "doesn't",
+          "start": 222.10999999999999,
+          "end": 222.54999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "applaud.",
+          "start": 222.54999999999998,
+          "end": 222.82999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "Your",
+          "start": 223.76999999999998,
+          "end": 223.82999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "hand",
+          "start": 223.82999999999998,
+          "end": 224.08999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "still",
+          "start": 224.08999999999997,
+          "end": 224.48999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "shakes",
+          "start": 224.48999999999998,
+          "end": 224.68999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 224.68999999999997,
+          "end": 224.96999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "little.",
+          "start": 224.96999999999997,
+          "end": 225.08999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "But",
+          "start": 225.95,
+          "end": 226.02999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "this",
+          "start": 226.02999999999997,
+          "end": 226.18999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "time,",
+          "start": 226.18999999999997,
+          "end": 226.46999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "you",
+          "start": 226.68999999999997,
+          "end": 226.86999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "don't",
+          "start": 226.86999999999998,
+          "end": 227.07,
+          "asr_matched": true
+        },
+        {
+          "word": "sit",
+          "start": 227.07,
+          "end": 227.23,
+          "asr_matched": true
+        },
+        {
+          "word": "there",
+          "start": 227.23,
+          "end": 227.45,
+          "asr_matched": true
+        },
+        {
+          "word": "refreshing",
+          "start": 227.45,
+          "end": 227.80999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 227.80999999999997,
+          "end": 228.17,
+          "asr_matched": true
+        },
+        {
+          "word": "screen.",
+          "start": 228.17,
+          "end": 228.42999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "You",
+          "start": 229.24999999999997,
+          "end": 229.34999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "turn",
+          "start": 229.34999999999997,
+          "end": 229.51,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 229.51,
+          "end": 229.64999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "phone",
+          "start": 229.64999999999998,
+          "end": 229.86999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "facedown",
+          "start": 230.07,
+          "end": 230.48999999999998,
+          "asr_matched": false
+        },
+        {
+          "word": "and",
+          "start": 230.48999999999998,
+          "end": 231.01,
+          "asr_matched": true
+        },
+        {
+          "word": "pick",
+          "start": 231.01,
+          "end": 231.14999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "up",
+          "start": 231.14999999999998,
+          "end": 231.28999999999996,
+          "asr_matched": true
+        },
+        {
+          "word": "the",
+          "start": 231.28999999999996,
+          "end": 231.40999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "pencil.",
+          "start": 231.40999999999997,
+          "end": 231.60999999999999,
+          "asr_matched": true
+        },
+        {
+          "word": "The",
+          "start": 232.63,
+          "end": 232.68999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "next",
+          "start": 232.68999999999997,
+          "end": 232.82999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "page",
+          "start": 232.82999999999998,
+          "end": 233.13,
+          "asr_matched": true
+        },
+        {
+          "word": "is",
+          "start": 233.13,
+          "end": 233.30999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "still",
+          "start": 233.30999999999997,
+          "end": 233.52999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "blank.",
+          "start": 233.52999999999997,
+          "end": 233.73,
+          "asr_matched": true
+        },
+        {
+          "word": "For",
+          "start": 234.74999999999997,
+          "end": 234.90999999999997,
+          "asr_matched": true
+        },
+        {
+          "word": "once,",
+          "start": 234.90999999999997,
+          "end": 235.20999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "it",
+          "start": 235.73,
+          "end": 235.98999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "doesn't",
+          "start": 235.98999999999998,
+          "end": 236.26999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "feel",
+          "start": 236.26999999999998,
+          "end": 236.48999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "like",
+          "start": 236.48999999999998,
+          "end": 236.76999999999998,
+          "asr_matched": true
+        },
+        {
+          "word": "a",
+          "start": 236.76999999999998,
+          "end": 236.89,
+          "asr_matched": true
+        },
+        {
+          "word": "verdict.",
+          "start": 236.89,
+          "end": 237.08999999999997,
+          "asr_matched": true
+        }
+      ]
+    }
+  ],
+  "limitation": "Automatic recognition comparison and estimated timestamps; not human listening or proof of every pronunciation."
+}

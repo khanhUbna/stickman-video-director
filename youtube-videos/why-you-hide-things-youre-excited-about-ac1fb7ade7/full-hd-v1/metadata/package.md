@@ -1,0 +1,1 @@
+Approved title retained. Top3 candidates: approved title is specific to the hidden excitement; Why You Hide the Things You Love is shorter but broader; You Love It. So Why Hide It? is compact but less clear out of context. Lint scores are not CTR forecasts.

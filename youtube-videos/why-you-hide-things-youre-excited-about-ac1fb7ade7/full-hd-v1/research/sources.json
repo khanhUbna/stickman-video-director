@@ -1,0 +1,20 @@
+[
+  {
+    "id": "S1",
+    "title": "Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being",
+    "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+    "kind": "Peer-reviewed theoretical/research review, Ryan & Deci 2000",
+    "access_status": "read",
+    "sections_read": "pp69\u201371 and p74; see brief and saved text line locators",
+    "limitations": "Not a hobby-disclosure experiment. Autonomy is not secrecy; supportive feedback may help motivation."
+  },
+  {
+    "id": "S2",
+    "title": "Motivation and Creativity: Effects of Motivational Orientation on Creative Writers",
+    "url": "https://pages.pomona.edu/~ajr04747/fall2008/math58/papers/amabile_1985_psp-48-2-393.pdf",
+    "kind": "Original laboratory experiment, Amabile1985",
+    "access_status": "read",
+    "sections_read": "Abstract and introductory intrinsic/extrinsic distinction; research delegate read methods/results",
+    "limitations": "Selected creative-writing young adults and judged poems. Does not test hiding hobbies, tab closure, disclosure, praise or clinical outcomes. No numerical result used in narration."
+  }
+]

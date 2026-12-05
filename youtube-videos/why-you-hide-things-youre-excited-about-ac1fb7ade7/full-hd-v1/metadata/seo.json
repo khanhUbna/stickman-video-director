@@ -1,0 +1,12 @@
+{
+  "note": "Suggested queries, not measured search-volume data. Tags are secondary to topic, packaging and viewer response.",
+  "queries": [
+    "why do I hide my hobbies",
+    "why am I afraid to share my work",
+    "why do I hide things I am excited about"
+  ],
+  "sources": [
+    "S1"
+  ],
+  "chapter_timing": "derived from native accepted speech word alignment"
+}

@@ -1,0 +1,103 @@
+{
+  "duration": 241.0,
+  "native_speech_rate_preserved": true,
+  "level_changes_only": [
+    {
+      "chapter": 0,
+      "active_rms_before": 0.1517342929519095,
+      "level_gain": 0.7908561582583884
+    },
+    {
+      "chapter": 1,
+      "active_rms_before": 0.1907857958101635,
+      "level_gain": 0.6289776421270005
+    },
+    {
+      "chapter": 2,
+      "active_rms_before": 0.17261300122214224,
+      "level_gain": 0.6951967647301807
+    },
+    {
+      "chapter": 3,
+      "active_rms_before": 0.18898835382505377,
+      "level_gain": 0.6349597611241369
+    },
+    {
+      "chapter": 4,
+      "active_rms_before": 0.1669101332739013,
+      "level_gain": 0.7189497584492291
+    },
+    {
+      "chapter": 5,
+      "active_rms_before": 0.21434951821499723,
+      "level_gain": 0.559833308697421
+    },
+    {
+      "chapter": 6,
+      "active_rms_before": 0.18907324600221412,
+      "level_gain": 0.6346746699350301
+    },
+    {
+      "chapter": 7,
+      "active_rms_before": 0.18015287093122492,
+      "level_gain": 0.6661009584788196
+    }
+  ],
+  "new_tts_calls": 7,
+  "reused_opening": true,
+  "estimated_new_voice_usd": 0.048541,
+  "music": "Original locally synthesized sparse instrumental, no external recordings or paid generation.",
+  "foley": "Original deterministic local synthesis, keyed to actual shots/actions.",
+  "events": [
+    {
+      "time": 0.3,
+      "sound": "typing"
+    },
+    {
+      "time": 0.48,
+      "sound": "typing"
+    },
+    {
+      "time": 0.6599999999999999,
+      "sound": "typing"
+    },
+    {
+      "time": 0.8400000000000001,
+      "sound": "typing"
+    },
+    {
+      "time": 1.02,
+      "sound": "typing"
+    },
+    {
+      "time": 1.2,
+      "sound": "typing"
+    },
+    {
+      "time": 1.3800000000000001,
+      "sound": "typing"
+    },
+    {
+      "time": 1.56,
+      "sound": "typing"
+    },
+    {
+      "time": 11.232000000000001,
+      "sound": "drawer/book contact"
+    },
+    {
+      "time": 71.9464,
+      "sound": "drawer/book contact"
+    },
+    {
+      "time": 119.6048,
+      "sound": "drawer/book contact"
+    },
+    {
+      "time": 186.2392,
+      "sound": "drawer/book contact"
+    }
+  ],
+  "raw_peak": 0.6519307149461154,
+  "paid_music_or_effects_calls": 0
+}

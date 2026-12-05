@@ -1,0 +1,309 @@
+[
+  {
+    "chapter": 0,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algieba",
+    "text_sha256": "ecc87c85eb6e4bcba15a922fb870e1c929cd259d6571ee9d6f40657b7dff14d6",
+    "characters": 213,
+    "max_output_tokens": 555,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 54,
+      "candidatesTokenCount": 429,
+      "totalTokenCount": 483,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 54
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 429
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 17.14,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0,
+    "invoice_verified": false,
+    "wav_sha256": "18e68668f4ff6c6a3e41cc00f536d843b251a4d026778d0c08a553953939eb0a",
+    "reused": true,
+    "original_estimated_usd": 0.003888,
+    "source": "../hide-excitement-20s-v1/audio/chapter-00.wav"
+  },
+  {
+    "chapter": 1,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algieba",
+    "text_sha256": "6ab68ba150be231dd43617b23985133ab6c339fb8f5c252fb91218f1cdc5b5cd",
+    "characters": 400,
+    "max_output_tokens": 1292,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 91,
+      "candidatesTokenCount": 627,
+      "totalTokenCount": 718,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 91
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 627
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 25.05,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.0056885,
+    "invoice_verified": false,
+    "wav_sha256": "4c19067d57246fa02c9c50d496db5b0f4420f155075290b6c2e4e40f280f986f"
+  },
+  {
+    "chapter": 2,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algieba",
+    "text_sha256": "aa7f74c1877dc52b8b5ba00616680843c1a422138083dcbd31c5ebfd594d46e7",
+    "characters": 552,
+    "max_output_tokens": 1748,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 111,
+      "candidatesTokenCount": 808,
+      "totalTokenCount": 919,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 111
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 808
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 32.29,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.0073275,
+    "invoice_verified": false,
+    "wav_sha256": "03c05584514e0aa110d04c0a599dd83da82a391c69a326ed76d662214ae0ddcf"
+  },
+  {
+    "chapter": 3,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algieba",
+    "text_sha256": "2def92300e680ab52da245e48f522c6188785fb682b1e7d3c47f7fd4d3b88f1b",
+    "characters": 469,
+    "max_output_tokens": 1406,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 88,
+      "candidatesTokenCount": 781,
+      "totalTokenCount": 869,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 88
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 781
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 31.22,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.007073,
+    "invoice_verified": false,
+    "wav_sha256": "9e04c917d483cb337a0cf25bd0de9c71beee797adb0a88a372ae92109a4f1341"
+  },
+  {
+    "chapter": 4,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algieba",
+    "text_sha256": "a5ed2d5e068c446b8ec9fc26531f22d00e728e463f5889d300b5e92e187d5782",
+    "characters": 392,
+    "max_output_tokens": 1292,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 90,
+      "candidatesTokenCount": 739,
+      "totalTokenCount": 829,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 90
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 739
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 29.53,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.006696,
+    "invoice_verified": false,
+    "wav_sha256": "3990875df6aaa4bf6388d7feecfcb3041104540fbcc8d396fe1df38ef9bae5d4"
+  },
+  {
+    "chapter": 5,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algieba",
+    "text_sha256": "dd192951a174b60ac60bcc42f6f2f138e1f2b6c0b33ef2009af662582ff67766",
+    "characters": 688,
+    "max_output_tokens": 2166,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 136,
+      "candidatesTokenCount": 1057,
+      "totalTokenCount": 1193,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 136
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 1057
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 42.27,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.009581,
+    "invoice_verified": false,
+    "wav_sha256": "b9990f23c0abff3669603a52aa054d82ff58f11cd195c7a422e81ddc586ffedc"
+  },
+  {
+    "chapter": 6,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algieba",
+    "text_sha256": "03067083ec1b83922d4f669bafad5b3299187be49850f7d1c00dc2eedd50547c",
+    "characters": 414,
+    "max_output_tokens": 1349,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 91,
+      "candidatesTokenCount": 704,
+      "totalTokenCount": 795,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 91
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 704
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 28.16,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.0063815,
+    "invoice_verified": false,
+    "wav_sha256": "743bef304d8504a761106b30dfbbab913be3a561019a54543b7ff3f5fb09c4f4"
+  },
+  {
+    "chapter": 7,
+    "state": "saved",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algieba",
+    "text_sha256": "9f10faaa1a0ca3ec9b29ef58c0bb221b5165578c7990df47b279dea745214244",
+    "characters": 371,
+    "max_output_tokens": 1200,
+    "automatic_retry": false,
+    "usage": {
+      "promptTokenCount": 85,
+      "candidatesTokenCount": 639,
+      "totalTokenCount": 724,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 85
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "AUDIO",
+          "tokenCount": 639
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reasons": [
+      "STOP"
+    ],
+    "native_mime": "audio/wav",
+    "duration": 25.54,
+    "sample_rate": 24000,
+    "channels": 1,
+    "estimated_usd": 0.0057935,
+    "invoice_verified": false,
+    "wav_sha256": "8f5303c238285cd99a9ddf611dbf1d3f43f9fd7fe204e04b258d18cca094a109"
+  }
+]

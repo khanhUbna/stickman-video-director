@@ -1,0 +1,11 @@
+__pycache__/
+output/
+assets/mix-raw.wav
+assets/narration.wav
+checks/pose-*.jpg
+checks/shot-*.jpg
+checks/hip-fixed-*.jpg
+checks/final-style-*.jpg
+checks/preflight-contact-sheet.jpg
+research/sources/
+research/gemini-pricing.html

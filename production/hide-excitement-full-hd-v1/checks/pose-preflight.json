@@ -1,0 +1,237 @@
+[
+  [
+    "hide_book",
+    1,
+    "hero:arm:right: unreachable 214.788/207.900"
+  ],
+  [
+    "hide_book",
+    1.4,
+    "hero:arm:right: unreachable 216.748/207.900"
+  ],
+  [
+    "drawer_close",
+    1,
+    "hero:arm:right: unreachable 214.788/207.900"
+  ],
+  [
+    "drawer_close",
+    1.4,
+    "hero:arm:right: unreachable 216.748/207.900"
+  ],
+  [
+    "draw_tree",
+    0,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_tree",
+    0.3,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_tree",
+    0.7,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_tree",
+    1,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_tree",
+    1.4,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_tree",
+    2,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_tree",
+    3,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_tree",
+    4.9,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_bird",
+    0,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_bird",
+    0.3,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_bird",
+    0.7,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_bird",
+    1,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_bird",
+    1.4,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_bird",
+    2,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_bird",
+    3,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_bird",
+    4.9,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_free",
+    0,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_free",
+    0.3,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_free",
+    0.7,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_free",
+    1,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_free",
+    1.4,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_free",
+    2,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_free",
+    3,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "draw_free",
+    4.9,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "new_page",
+    0,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "new_page",
+    0.3,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "new_page",
+    0.7,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "new_page",
+    1,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "new_page",
+    1.4,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "new_page",
+    2,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "new_page",
+    3,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "new_page",
+    4.9,
+    "hero:arm:left: unreachable 241.967/207.900"
+  ],
+  [
+    "shop_close",
+    1.4,
+    "hero:arm:right: unreachable 208.650/207.900"
+  ],
+  [
+    "shop_close",
+    2,
+    "hero:arm:right: unreachable 208.650/207.900"
+  ],
+  [
+    "shop_close",
+    3,
+    "hero:arm:right: unreachable 208.650/207.900"
+  ],
+  [
+    "shop_close",
+    4.9,
+    "hero:arm:right: unreachable 208.650/207.900"
+  ],
+  [
+    "phone_down",
+    1,
+    "hero:arm:right: unreachable 251.351/207.900"
+  ],
+  [
+    "phone_down",
+    1.4,
+    "hero:arm:right: unreachable 271.469/207.900"
+  ],
+  [
+    "phone_down",
+    2,
+    "hero:arm:right: unreachable 271.469/207.900"
+  ],
+  [
+    "phone_down",
+    3,
+    "hero:arm:right: unreachable 271.469/207.900"
+  ],
+  [
+    "phone_down",
+    4.9,
+    "hero:arm:right: unreachable 271.469/207.900"
+  ],
+  [
+    "pencil_pickup",
+    0,
+    "hero:arm:right: unreachable 224.217/207.900"
+  ],
+  [
+    "pencil_pickup",
+    0.3,
+    "hero:arm:right: unreachable 221.487/207.900"
+  ]
+]

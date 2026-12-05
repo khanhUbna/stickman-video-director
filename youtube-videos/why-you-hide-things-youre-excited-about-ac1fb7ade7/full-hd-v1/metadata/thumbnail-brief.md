@@ -1,0 +1,1 @@
+Bright blue-clothed painted stickman guarding a sketchbook, expressive worried face, one dominant close silhouette. Warm cream/daylight home in soft focus. Two-word text DON'T LOOK complements title without explaining the reason or ending. No diagnosis, fake scientific number, or identity from another channel.

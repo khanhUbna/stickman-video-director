@@ -1,0 +1,27 @@
+{
+  "worker": 1,
+  "frames": 2410,
+  "max_bone_error": 2.2737367544323206e-13,
+  "max_prop_grip_error": 0.0,
+  "max_stance_drift_world_px": 0.0,
+  "max_same_shot_joint_step_px": 11.851036096955887,
+  "actions": {
+    "inspect_art": 156,
+    "judge_self": 630,
+    "choice": 113,
+    "deadline": 180,
+    "draw_free": 254,
+    "thoughtful": 191,
+    "phone_empty": 118,
+    "shop": 161,
+    "drawer_close": 110,
+    "walk_away": 67,
+    "hesitate": 121,
+    "erase": 88,
+    "empty_room": 49,
+    "boundary": 122,
+    "comments": 50
+  },
+  "phone_send_seen": false,
+  "last_time": 160.63333333333333
+}

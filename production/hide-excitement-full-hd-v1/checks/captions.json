@@ -1,0 +1,8 @@
+{
+  "en_cues": 89,
+  "vi_cues": 90,
+  "english_all_words": true,
+  "timing": "English: local ASR exact-script alignment. Vietnamese: translation by corresponding sentence, subclause times interpolated within that English sentence.",
+  "embedded_in_main": false,
+  "overlap": false
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "local_name": "ryan-deci-2000.txt",
+    "sha256": "4aaf8810ab0e07c4cf2facb9753195086dd488cdf0ecd4c9c12f47846a322e21",
+    "distributed": false,
+    "reason": "Read for research; full article text excluded from public source archive. See research/sources.json for original URLs."
+  },
+  {
+    "local_name": "amabile-1985.txt",
+    "sha256": "420a6a1d2c6c120346bdb82bc84fd890fae32fdda183b4ab90f2c8a0e23f6759",
+    "distributed": false,
+    "reason": "Read for research; full article text excluded from public source archive. See research/sources.json for original URLs."
+  }
+]

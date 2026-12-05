@@ -1,0 +1,67 @@
+[
+  {
+    "hook": "Why is your favorite drawing the one you never show anyone?",
+    "properties": {
+      "SPECIFICITY": 34,
+      "ADDRESS": 96,
+      "STAKES": 48,
+      "CURIOSITY": 59,
+      "BREVITY": 100
+    },
+    "verdict": 54,
+    "band": "WEAK",
+    "formula": "The Question"
+  },
+  {
+    "hook": "You hide your sketchbook before anyone can say a word.",
+    "properties": {
+      "SPECIFICITY": 34,
+      "ADDRESS": 96,
+      "STAKES": 48,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 52,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  },
+  {
+    "hook": "Nobody has seen your drawing. Why are you already hiding it?",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 96,
+      "STAKES": 22,
+      "CURIOSITY": 76,
+      "BREVITY": 100
+    },
+    "verdict": 49,
+    "band": "WEAK",
+    "formula": "The Question"
+  },
+  {
+    "hook": "You love what you made. Why does sharing it feel dangerous?",
+    "properties": {
+      "SPECIFICITY": 40,
+      "ADDRESS": 96,
+      "STAKES": 22,
+      "CURIOSITY": 76,
+      "BREVITY": 100
+    },
+    "verdict": 49,
+    "band": "WEAK",
+    "formula": "The Question"
+  },
+  {
+    "hook": "You type, I made this. Then hit delete.",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 76,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 89
+    },
+    "verdict": 40,
+    "band": "WEAK",
+    "formula": "Unclassified"
+  }
+]

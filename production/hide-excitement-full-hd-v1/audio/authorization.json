@@ -1,0 +1,8 @@
+{
+  "user_request": "tôi đồng ý. hoàn thiện và làm video cho tôi để tôi đăng lên kênh",
+  "approved_plan": "Full 2D stickman episode, blue clothing, bright new home, 1920x1080, Gemini Algieba, EN plus VI sidecars.",
+  "scope": "Complete the approved plan directly; no YouTube publication. Reuse accepted opening speech; record remaining wording once.",
+  "agent_execution_ceiling_usd": 0.15,
+  "user_set_numeric_budget": false,
+  "other_paid_api_calls": false
+}

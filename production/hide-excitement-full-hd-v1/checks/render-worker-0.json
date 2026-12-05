@@ -1,0 +1,31 @@
+{
+  "worker": 0,
+  "frames": 2410,
+  "max_bone_error": 2.8421709430404007e-13,
+  "max_prop_grip_error": 0.0,
+  "max_stance_drift_world_px": 0.0,
+  "max_same_shot_joint_step_px": 20.88539400823067,
+  "actions": {
+    "phone_delete": 132,
+    "proud_hold": 95,
+    "inspect_art": 386,
+    "hide_book": 57,
+    "relief": 56,
+    "phone_empty": 141,
+    "walk_in": 96,
+    "draw_tree": 158,
+    "bird_detail": 60,
+    "enjoy_hold": 134,
+    "phone_photo": 70,
+    "judge_self": 127,
+    "friend_show": 185,
+    "friend_kind": 36,
+    "shop": 151,
+    "deadline": 237,
+    "shop_close": 67,
+    "thoughtful": 106,
+    "drawer_close": 116
+  },
+  "phone_send_seen": false,
+  "last_time": 80.3
+}

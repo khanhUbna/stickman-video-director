@@ -1,0 +1,64 @@
+
+  "You Love It. So Why Hide It?"
+  28 chars   score 98/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              28 characters, inside the 60-character desktop cut
+    ok              open question in the title
+    ok              thumbnail and title carry different words
+
+  "Why You Hide Things You’re Excited About"
+  40 chars   score 94/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              40 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Why You Hide the Things You Love"
+  32 chars   score 94/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              32 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Why Sharing Your Hobby Feels So Hard"
+  36 chars   score 94/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              36 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Why You Keep Your Excitement to Yourself"
+  40 chars   score 94/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              40 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "The Drawing You Never Sent"
+  26 chars   score 94/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              26 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Why You Hide What You’re Proud Of"
+  33 chars   score 94/100
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              33 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Why You Delete the Things You Want to Share"
+  43 chars   score 80/100
+    x  mobile       a mobile feed shows about "Why You Delete the Things You Want to..." - check the subject survives
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              43 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Why Your Favorite Hobby Feels Like a Test"
+  41 chars   score 80/100
+    x  mobile       a mobile feed shows about "Why Your Favorite Hobby Feels Like a..." - check the subject survives
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              41 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "When Your Hobby Starts Feeling Like Homework"
+  44 chars   score 80/100
+    x  mobile       a mobile feed shows about "When Your Hobby Starts Feeling Like..." - check the subject survives
+    x  no-number    no figure - if there is a real number, name or date for this, use it
+    ok              44 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
