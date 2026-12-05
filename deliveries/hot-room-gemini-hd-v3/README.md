@@ -33,3 +33,9 @@ word alignment and eight native WAV chapters (audio archive) are preserved.
 Run assemble.py and qa.py using the existing local media environment. Do not
 rerun generation to change scenes. record_gemini.py guards every attempted call;
 never automatically retry an uncertain response. No YouTube upload/publication.
+
+## Revised thumbnail
+
+Use thumbnail.jpg (1280×720, under 2 MB) for upload. thumbnail.png is the
+original generated artwork. See thumbnail-notes.md for the complementary title
+recommendation. The completed video and approved narration remain unchanged.
