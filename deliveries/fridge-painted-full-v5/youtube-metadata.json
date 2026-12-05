@@ -71,5 +71,7 @@
   "illustrated_frames": 34,
   "cuts": 62,
   "subtitle_delivery": "Separate English and Vietnamese SRT files, optional in YouTube player.",
-  "new_paid_tts_calls": 0
+  "new_paid_tts_calls": 0,
+  "thumbnail_text": "BOTH BAD?!",
+  "thumbnail_file": "thumbnail.jpg"
 }

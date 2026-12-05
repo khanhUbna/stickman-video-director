@@ -4,10 +4,11 @@ P=Path(__file__).resolve().parent;R=P.parents[1];D=R/'deliveries/fridge-painted-
 Q=json.loads((D/'reports/qa.json').read_text());assert Q['full_decode']=='PASS'
 for n in ['image-resolution.json','revision-plan.md','av-review.md']:shutil.copy2(P/'checks'/n,D/'reports'/n)
 # Thumbnail is a downscaled copy of approved original artwork, never a small panel.
-subprocess.run(['ffmpeg','-v','error','-y','-i',str(P/'assets/01-midnight-accusation.png'),'-vf','scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720','-frames:v','1','-q:v','2',str(D/'thumbnail.jpg')],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-i',str(P/'assets/thumbnail-curiosity-v6.png'),'-vf','scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720','-frames:v','1','-q:v','2',str(D/'thumbnail.jpg')],check=True)
 meta=json.loads((D/'youtube-metadata.json').read_text());meta.update(resolution='1920x1080',native_illustration_resolution=False,visual_format='Individual full-frame painted illustrations, story-led cuts. No burned-in subtitles.',illustrated_frames=34,cuts=Q['cuts'],subtitle_delivery='Separate English and Vietnamese SRT files, optional in YouTube player.',voice_provider='Google Gemini Flash TTS',voice='Puck',voice_speed='Original native speed, exact accepted AAC soundtrack reused.',new_paid_tts_calls=0)
 (D/'youtube-metadata.json').write_text(json.dumps(meta,indent=2)+'\n')
 rights={'images':'31 newly generated individual full-frame painted illustrations plus 3 creator-approved review images; built-in image generation, no external paid image API. Original sources preserved in production/fridge-painted-full-v5/assets/.','native_image_dimensions':'1672×941 or approximately that aspect/size; 1920×1080 video output is resampled. Not native Full-HD artwork. No small multi-panel crops.','voices':'Approved Google Gemini Flash/Puck narration reused as the exact accepted AAC packet stream; single storyteller reads all roles.','new_paid_tts_calls':0,'new_other_paid_api_calls':0,'voice_time_stretch':False,'music':'Accepted original locally synthesized music and tones, unchanged.','subtitle_policy':'No burned subtitles. English/Vietnamese SRTs provided separately.'}
+rights['thumbnail']='New original curiosity thumbnail created with the built-in image tool in the approved painted style; no new paid external image API.'
 (D/'rights.json').write_text(json.dumps(rights,indent=2)+'\n')
 shutil.copytree(OLD/'licenses',D/'licenses',dirs_exist_ok=True)
 (D/'licenses/ATTRIBUTION.md').write_text('''# Attribution
@@ -49,6 +50,11 @@ The entire encoded accepted audio stream is unchanged; no new paid voice calls.
 Previous narration cost estimate $0.075483, not a new charge for this revision.
 No external paid image API/transcription/HeyGen service and no YouTube upload.
 
+## Thumbnail revision
+
+Use thumbnail.jpg, text BOTH BAD?!, with the unchanged approved title.
+See thumbnail-notes.md for the visual question and editorial rationale.
+
 ## Sources and rebuilding
 
 All original full-frame PNGs, accepted audio, alignment, manifests, scripts and
@@ -67,7 +73,7 @@ with zipfile.ZipFile(D/'rebuild-code-and-audio.zip','w',zipfile.ZIP_DEFLATED) as
   z.write(P/n,n)
  z.writestr('ORIGINAL-ARTWORK.txt','Original full-frame PNGs are in production/fridge-painted-full-v5/assets/ in the same repository. This small bundle contains code/audio, not the PNG originals.\n')
 with zipfile.ZipFile(D/'fridge-painted-upload-kit.zip','w',zipfile.ZIP_DEFLATED) as z:
- for n in ['fridge-painted-1080p-clean.mp4','captions-en.srt','captions-vi.srt','thumbnail.jpg','description-en.txt','youtube-metadata.json','script-en.md','script-vi.md','sources.json','factcheck.md','rights.json','README.md']:
+ for n in ['fridge-painted-1080p-clean.mp4','captions-en.srt','captions-vi.srt','thumbnail.jpg','description-en.txt','youtube-metadata.json','script-en.md','script-vi.md','sources.json','factcheck.md','rights.json','README.md','thumbnail-notes.md']:
   z.write(D/n,n)
  for folder in ['reports','licenses']:
   for f in (D/folder).rglob('*'):

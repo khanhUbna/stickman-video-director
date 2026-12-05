@@ -6,5 +6,6 @@
   "new_other_paid_api_calls": 0,
   "voice_time_stretch": false,
   "music": "Accepted original locally synthesized music and tones, unchanged.",
-  "subtitle_policy": "No burned subtitles. English/Vietnamese SRTs provided separately."
+  "subtitle_policy": "No burned subtitles. English/Vietnamese SRTs provided separately.",
+  "thumbnail": "New original curiosity thumbnail created with the built-in image tool in the approved painted style; no new paid external image API."
 }

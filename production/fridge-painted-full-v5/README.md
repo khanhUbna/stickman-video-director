@@ -28,6 +28,11 @@ The entire encoded accepted audio stream is unchanged; no new paid voice calls.
 Previous narration cost estimate $0.075483, not a new charge for this revision.
 No external paid image API/transcription/HeyGen service and no YouTube upload.
 
+## Thumbnail revision
+
+Use thumbnail.jpg, text BOTH BAD?!, with the unchanged approved title.
+See thumbnail-notes.md for the visual question and editorial rationale.
+
 ## Sources and rebuilding
 
 All original full-frame PNGs, accepted audio, alignment, manifests, scripts and
