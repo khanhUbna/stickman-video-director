@@ -1,0 +1,356 @@
+{
+  "duration": 340.8,
+  "shots": 60,
+  "panels": 48,
+  "hook_end": 3.45,
+  "files": {
+    "en": {
+      "duration": "340.800000",
+      "width": 1920,
+      "height": 1080,
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "fps": "30/1",
+      "frames": "10224",
+      "full_decode": "PASS",
+      "bytes": 22662744,
+      "sha256": "25c1bb3c813fcc89c00d4e4659f3e64fbb6669d09d890a2fe51091fd437b16d9"
+    },
+    "vi": {
+      "duration": "340.800000",
+      "width": 1920,
+      "height": 1080,
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "fps": "30/1",
+      "frames": "10224",
+      "full_decode": "PASS",
+      "bytes": 22563238,
+      "sha256": "26f8439232394608c4959fb578c7273bba559b0a1cac88fd8b555ec74fd7b89d"
+    }
+  },
+  "caption_checks": {
+    "en": {
+      "cues": 116,
+      "source_text_coverage": "EXACT",
+      "ordered_nonoverlap": true,
+      "minimum_cue_seconds": 0.85
+    },
+    "vi": {
+      "cues": 117,
+      "source_text_coverage": "EXACT",
+      "ordered_nonoverlap": true,
+      "minimum_cue_seconds": 0.542
+    }
+  },
+  "decoded_composition_checks": [
+    {
+      "shot": 0,
+      "midpoint": 1.25,
+      "normalized_mean_absolute_error": 0.02427
+    },
+    {
+      "shot": 1,
+      "midpoint": 3.7666666666666666,
+      "normalized_mean_absolute_error": 0.0141
+    },
+    {
+      "shot": 2,
+      "midpoint": 6.833333333333333,
+      "normalized_mean_absolute_error": 0.01338
+    },
+    {
+      "shot": 3,
+      "midpoint": 9.733333333333334,
+      "normalized_mean_absolute_error": 0.01785
+    },
+    {
+      "shot": 4,
+      "midpoint": 13.25,
+      "normalized_mean_absolute_error": 0.01624
+    },
+    {
+      "shot": 5,
+      "midpoint": 16.78333333333333,
+      "normalized_mean_absolute_error": 0.01852
+    },
+    {
+      "shot": 6,
+      "midpoint": 20.799999999999997,
+      "normalized_mean_absolute_error": 0.01996
+    },
+    {
+      "shot": 7,
+      "midpoint": 26.6,
+      "normalized_mean_absolute_error": 0.01887
+    },
+    {
+      "shot": 8,
+      "midpoint": 32.38333333333333,
+      "normalized_mean_absolute_error": 0.02347
+    },
+    {
+      "shot": 9,
+      "midpoint": 39.15,
+      "normalized_mean_absolute_error": 0.01539
+    },
+    {
+      "shot": 10,
+      "midpoint": 45.53333333333333,
+      "normalized_mean_absolute_error": 0.01826
+    },
+    {
+      "shot": 11,
+      "midpoint": 50.53333333333333,
+      "normalized_mean_absolute_error": 0.01888
+    },
+    {
+      "shot": 12,
+      "midpoint": 57.483333333333334,
+      "normalized_mean_absolute_error": 0.02034
+    },
+    {
+      "shot": 13,
+      "midpoint": 65.38333333333333,
+      "normalized_mean_absolute_error": 0.02341
+    },
+    {
+      "shot": 14,
+      "midpoint": 72.28333333333333,
+      "normalized_mean_absolute_error": 0.01762
+    },
+    {
+      "shot": 15,
+      "midpoint": 80.5,
+      "normalized_mean_absolute_error": 0.02153
+    },
+    {
+      "shot": 16,
+      "midpoint": 88.46666666666667,
+      "normalized_mean_absolute_error": 0.02331
+    },
+    {
+      "shot": 17,
+      "midpoint": 94.85,
+      "normalized_mean_absolute_error": 0.01839
+    },
+    {
+      "shot": 18,
+      "midpoint": 100.65,
+      "normalized_mean_absolute_error": 0.01998
+    },
+    {
+      "shot": 19,
+      "midpoint": 107.11666666666667,
+      "normalized_mean_absolute_error": 0.01839
+    },
+    {
+      "shot": 20,
+      "midpoint": 115.75,
+      "normalized_mean_absolute_error": 0.02411
+    },
+    {
+      "shot": 21,
+      "midpoint": 123.19999999999999,
+      "normalized_mean_absolute_error": 0.01638
+    },
+    {
+      "shot": 22,
+      "midpoint": 128.54999999999998,
+      "normalized_mean_absolute_error": 0.02005
+    },
+    {
+      "shot": 23,
+      "midpoint": 134.56666666666666,
+      "normalized_mean_absolute_error": 0.01586
+    },
+    {
+      "shot": 24,
+      "midpoint": 141.23333333333335,
+      "normalized_mean_absolute_error": 0.02026
+    },
+    {
+      "shot": 25,
+      "midpoint": 147.66666666666669,
+      "normalized_mean_absolute_error": 0.0229
+    },
+    {
+      "shot": 26,
+      "midpoint": 154.31666666666666,
+      "normalized_mean_absolute_error": 0.01586
+    },
+    {
+      "shot": 27,
+      "midpoint": 161.33333333333334,
+      "normalized_mean_absolute_error": 0.02291
+    },
+    {
+      "shot": 28,
+      "midpoint": 168.25,
+      "normalized_mean_absolute_error": 0.02132
+    },
+    {
+      "shot": 29,
+      "midpoint": 175.91666666666666,
+      "normalized_mean_absolute_error": 0.01814
+    },
+    {
+      "shot": 30,
+      "midpoint": 184.36666666666667,
+      "normalized_mean_absolute_error": 0.0196
+    },
+    {
+      "shot": 31,
+      "midpoint": 191.21666666666667,
+      "normalized_mean_absolute_error": 0.0221
+    },
+    {
+      "shot": 32,
+      "midpoint": 197.78333333333333,
+      "normalized_mean_absolute_error": 0.01866
+    },
+    {
+      "shot": 33,
+      "midpoint": 202.43333333333334,
+      "normalized_mean_absolute_error": 0.01513
+    },
+    {
+      "shot": 34,
+      "midpoint": 206.89999999999998,
+      "normalized_mean_absolute_error": 0.02262
+    },
+    {
+      "shot": 35,
+      "midpoint": 213.61666666666667,
+      "normalized_mean_absolute_error": 0.02381
+    },
+    {
+      "shot": 36,
+      "midpoint": 219.51666666666665,
+      "normalized_mean_absolute_error": 0.01762
+    },
+    {
+      "shot": 37,
+      "midpoint": 225.1,
+      "normalized_mean_absolute_error": 0.02205
+    },
+    {
+      "shot": 38,
+      "midpoint": 230.35,
+      "normalized_mean_absolute_error": 0.01966
+    },
+    {
+      "shot": 39,
+      "midpoint": 237.8,
+      "normalized_mean_absolute_error": 0.01718
+    },
+    {
+      "shot": 40,
+      "midpoint": 245.2,
+      "normalized_mean_absolute_error": 0.02718
+    },
+    {
+      "shot": 41,
+      "midpoint": 250.75,
+      "normalized_mean_absolute_error": 0.02205
+    },
+    {
+      "shot": 42,
+      "midpoint": 256.73333333333335,
+      "normalized_mean_absolute_error": 0.02405
+    },
+    {
+      "shot": 43,
+      "midpoint": 262.8,
+      "normalized_mean_absolute_error": 0.01891
+    },
+    {
+      "shot": 44,
+      "midpoint": 268.93333333333334,
+      "normalized_mean_absolute_error": 0.02186
+    },
+    {
+      "shot": 45,
+      "midpoint": 274.9666666666667,
+      "normalized_mean_absolute_error": 0.02457
+    },
+    {
+      "shot": 46,
+      "midpoint": 280.8833333333333,
+      "normalized_mean_absolute_error": 0.02204
+    },
+    {
+      "shot": 47,
+      "midpoint": 286.7833333333333,
+      "normalized_mean_absolute_error": 0.02682
+    },
+    {
+      "shot": 48,
+      "midpoint": 290.85,
+      "normalized_mean_absolute_error": 0.0223
+    },
+    {
+      "shot": 49,
+      "midpoint": 293.5833333333333,
+      "normalized_mean_absolute_error": 0.0192
+    },
+    {
+      "shot": 50,
+      "midpoint": 298.1166666666667,
+      "normalized_mean_absolute_error": 0.02479
+    },
+    {
+      "shot": 51,
+      "midpoint": 303.95000000000005,
+      "normalized_mean_absolute_error": 0.0272
+    },
+    {
+      "shot": 52,
+      "midpoint": 309.43333333333334,
+      "normalized_mean_absolute_error": 0.02826
+    },
+    {
+      "shot": 53,
+      "midpoint": 314.55,
+      "normalized_mean_absolute_error": 0.01856
+    },
+    {
+      "shot": 54,
+      "midpoint": 320.1666666666667,
+      "normalized_mean_absolute_error": 0.0223
+    },
+    {
+      "shot": 55,
+      "midpoint": 326.3,
+      "normalized_mean_absolute_error": 0.02228
+    },
+    {
+      "shot": 56,
+      "midpoint": 332.43333333333334,
+      "normalized_mean_absolute_error": 0.02085
+    },
+    {
+      "shot": 57,
+      "midpoint": 336.3833333333333,
+      "normalized_mean_absolute_error": 0.02221
+    },
+    {
+      "shot": 58,
+      "midpoint": 337.7,
+      "normalized_mean_absolute_error": 0.01664
+    },
+    {
+      "shot": 59,
+      "midpoint": 339.4666666666667,
+      "normalized_mean_absolute_error": 0.02105
+    }
+  ],
+  "identical_english_audio_in_both_editions": true,
+  "native_voice_wpm": 152.95,
+  "audio_stream_hashes": {
+    "en": "SHA256=ffb5c8da83f95cf130d78d3d91e30ed7c0b3baa1bd4b0aaebc4d8d859446a5f8",
+    "vi": "SHA256=ffb5c8da83f95cf130d78d3d91e30ed7c0b3baa1bd4b0aaebc4d8d859446a5f8"
+  }
+}

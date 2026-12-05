@@ -1,0 +1,489 @@
+{
+  "duration": 340.8,
+  "shots": [
+    {
+      "start": 0.0,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s0-p0.jpg",
+      "turn": 0,
+      "scene": 0,
+      "panel": 0,
+      "end": 2.5
+    },
+    {
+      "start": 2.5,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s0-p1.jpg",
+      "turn": 0,
+      "scene": 0,
+      "panel": 1,
+      "end": 5.033333333333333
+    },
+    {
+      "start": 5.033333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s0-p2.jpg",
+      "turn": 1,
+      "scene": 0,
+      "panel": 2,
+      "end": 8.633333333333333
+    },
+    {
+      "start": 8.633333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s0-p3.jpg",
+      "turn": 2,
+      "scene": 0,
+      "panel": 3,
+      "end": 10.833333333333334
+    },
+    {
+      "start": 10.833333333333334,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s0-p4.jpg",
+      "turn": 2,
+      "scene": 0,
+      "panel": 4,
+      "end": 15.666666666666666
+    },
+    {
+      "start": 15.666666666666666,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s0-p5.jpg",
+      "turn": 4,
+      "scene": 0,
+      "panel": 5,
+      "end": 17.9
+    },
+    {
+      "start": 17.9,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s1-p0.jpg",
+      "turn": 5,
+      "scene": 1,
+      "panel": 0,
+      "end": 23.7
+    },
+    {
+      "start": 23.7,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s1-p2.jpg",
+      "turn": 5,
+      "scene": 1,
+      "panel": 2,
+      "end": 29.5
+    },
+    {
+      "start": 29.5,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s1-p3.jpg",
+      "turn": 5,
+      "scene": 1,
+      "panel": 3,
+      "end": 35.266666666666666
+    },
+    {
+      "start": 35.266666666666666,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s1-p1.jpg",
+      "turn": 6,
+      "scene": 1,
+      "panel": 1,
+      "end": 43.03333333333333
+    },
+    {
+      "start": 43.03333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s1-p4.jpg",
+      "turn": 8,
+      "scene": 1,
+      "panel": 4,
+      "end": 48.03333333333333
+    },
+    {
+      "start": 48.03333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s1-p2.jpg",
+      "turn": 8,
+      "scene": 1,
+      "panel": 2,
+      "end": 53.03333333333333
+    },
+    {
+      "start": 53.03333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s1-p5.jpg",
+      "turn": 8,
+      "scene": 1,
+      "panel": 5,
+      "end": 61.93333333333333
+    },
+    {
+      "start": 61.93333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s2-p0.jpg",
+      "turn": 11,
+      "scene": 2,
+      "panel": 0,
+      "end": 68.83333333333333
+    },
+    {
+      "start": 68.83333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s2-p1.jpg",
+      "turn": 11,
+      "scene": 2,
+      "panel": 1,
+      "end": 75.73333333333333
+    },
+    {
+      "start": 75.73333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s2-p2.jpg",
+      "turn": 12,
+      "scene": 2,
+      "panel": 2,
+      "end": 85.26666666666667
+    },
+    {
+      "start": 85.26666666666667,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s2-p3.jpg",
+      "turn": 15,
+      "scene": 2,
+      "panel": 3,
+      "end": 91.66666666666667
+    },
+    {
+      "start": 91.66666666666667,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s2-p4.jpg",
+      "turn": 15,
+      "scene": 2,
+      "panel": 4,
+      "end": 98.03333333333333
+    },
+    {
+      "start": 98.03333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s0-p4.jpg",
+      "turn": 16,
+      "scene": 0,
+      "panel": 4,
+      "end": 103.26666666666667
+    },
+    {
+      "start": 103.26666666666667,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s2-p4.jpg",
+      "turn": 16,
+      "scene": 2,
+      "panel": 4,
+      "end": 110.96666666666667
+    },
+    {
+      "start": 110.96666666666667,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s3-p0.jpg",
+      "turn": 18,
+      "scene": 3,
+      "panel": 0,
+      "end": 120.53333333333333
+    },
+    {
+      "start": 120.53333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s3-p1.jpg",
+      "turn": 19,
+      "scene": 3,
+      "panel": 1,
+      "end": 125.86666666666666
+    },
+    {
+      "start": 125.86666666666666,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s3-p2.jpg",
+      "turn": 19,
+      "scene": 3,
+      "panel": 2,
+      "end": 131.23333333333332
+    },
+    {
+      "start": 131.23333333333332,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s3-p3.jpg",
+      "turn": 20,
+      "scene": 3,
+      "panel": 3,
+      "end": 137.9
+    },
+    {
+      "start": 137.9,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s3-p2.jpg",
+      "turn": 20,
+      "scene": 3,
+      "panel": 2,
+      "end": 144.56666666666666
+    },
+    {
+      "start": 144.56666666666666,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s3-p5.jpg",
+      "turn": 21,
+      "scene": 3,
+      "panel": 5,
+      "end": 150.76666666666668
+    },
+    {
+      "start": 150.76666666666668,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s3-p3.jpg",
+      "turn": 23,
+      "scene": 3,
+      "panel": 3,
+      "end": 157.86666666666667
+    },
+    {
+      "start": 157.86666666666667,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s3-p5.jpg",
+      "turn": 23,
+      "scene": 3,
+      "panel": 5,
+      "end": 164.8
+    },
+    {
+      "start": 164.8,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/detail-027.jpg",
+      "turn": 23,
+      "scene": 3,
+      "panel": 5,
+      "detail": true,
+      "end": 171.7
+    },
+    {
+      "start": 171.7,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s1-p4.jpg",
+      "turn": 26,
+      "scene": 1,
+      "panel": 4,
+      "end": 180.13333333333333
+    },
+    {
+      "start": 180.13333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s4-p0.jpg",
+      "turn": 26,
+      "scene": 4,
+      "panel": 0,
+      "end": 188.6
+    },
+    {
+      "start": 188.6,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s4-p1.jpg",
+      "turn": 27,
+      "scene": 4,
+      "panel": 1,
+      "end": 193.83333333333334
+    },
+    {
+      "start": 193.83333333333334,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s4-p2.jpg",
+      "turn": 27,
+      "scene": 4,
+      "panel": 2,
+      "end": 201.73333333333332
+    },
+    {
+      "start": 201.73333333333332,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s4-p3.jpg",
+      "turn": 29,
+      "scene": 4,
+      "panel": 3,
+      "end": 203.13333333333333
+    },
+    {
+      "start": 203.13333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s4-p4.jpg",
+      "turn": 30,
+      "scene": 4,
+      "panel": 4,
+      "end": 210.66666666666666
+    },
+    {
+      "start": 210.66666666666666,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s4-p5.jpg",
+      "turn": 30,
+      "scene": 4,
+      "panel": 5,
+      "end": 216.56666666666666
+    },
+    {
+      "start": 216.56666666666666,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/detail-034.jpg",
+      "turn": 30,
+      "scene": 4,
+      "panel": 5,
+      "detail": true,
+      "end": 222.46666666666667
+    },
+    {
+      "start": 222.46666666666667,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s5-p0.jpg",
+      "turn": 33,
+      "scene": 5,
+      "panel": 0,
+      "end": 227.73333333333332
+    },
+    {
+      "start": 227.73333333333332,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s5-p1.jpg",
+      "turn": 33,
+      "scene": 5,
+      "panel": 1,
+      "end": 232.96666666666667
+    },
+    {
+      "start": 232.96666666666667,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s5-p2.jpg",
+      "turn": 33,
+      "scene": 5,
+      "panel": 2,
+      "end": 242.63333333333333
+    },
+    {
+      "start": 242.63333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s5-p3.jpg",
+      "turn": 35,
+      "scene": 5,
+      "panel": 3,
+      "end": 247.76666666666668
+    },
+    {
+      "start": 247.76666666666668,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s5-p0.jpg",
+      "turn": 36,
+      "scene": 5,
+      "panel": 0,
+      "end": 253.73333333333332
+    },
+    {
+      "start": 253.73333333333332,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s5-p4.jpg",
+      "turn": 36,
+      "scene": 5,
+      "panel": 4,
+      "end": 259.73333333333335
+    },
+    {
+      "start": 259.73333333333335,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s5-p5.jpg",
+      "turn": 36,
+      "scene": 5,
+      "panel": 5,
+      "end": 265.8666666666667
+    },
+    {
+      "start": 265.8666666666667,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/detail-041.jpg",
+      "turn": 36,
+      "scene": 5,
+      "panel": 5,
+      "detail": true,
+      "end": 272.0
+    },
+    {
+      "start": 272.0,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s6-p0.jpg",
+      "turn": 39,
+      "scene": 6,
+      "panel": 0,
+      "end": 277.93333333333334
+    },
+    {
+      "start": 277.93333333333334,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s6-p1.jpg",
+      "turn": 39,
+      "scene": 6,
+      "panel": 1,
+      "end": 283.8333333333333
+    },
+    {
+      "start": 283.8333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s6-p2.jpg",
+      "turn": 39,
+      "scene": 6,
+      "panel": 2,
+      "end": 289.73333333333335
+    },
+    {
+      "start": 289.73333333333335,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s6-p0.jpg",
+      "turn": 40,
+      "scene": 6,
+      "panel": 0,
+      "end": 291.96666666666664
+    },
+    {
+      "start": 291.96666666666664,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s6-p2.jpg",
+      "turn": 41,
+      "scene": 6,
+      "panel": 2,
+      "end": 295.2
+    },
+    {
+      "start": 295.2,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s6-p3.jpg",
+      "turn": 42,
+      "scene": 6,
+      "panel": 3,
+      "end": 301.03333333333336
+    },
+    {
+      "start": 301.03333333333336,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s6-p4.jpg",
+      "turn": 42,
+      "scene": 6,
+      "panel": 4,
+      "end": 306.8666666666667
+    },
+    {
+      "start": 306.8666666666667,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s6-p5.jpg",
+      "turn": 42,
+      "scene": 6,
+      "panel": 5,
+      "end": 312.0
+    },
+    {
+      "start": 312.0,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/detail-049.jpg",
+      "turn": 42,
+      "scene": 6,
+      "panel": 5,
+      "detail": true,
+      "end": 317.1
+    },
+    {
+      "start": 317.1,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s7-p0.jpg",
+      "turn": 45,
+      "scene": 7,
+      "panel": 0,
+      "end": 323.23333333333335
+    },
+    {
+      "start": 323.23333333333335,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s7-p1.jpg",
+      "turn": 45,
+      "scene": 7,
+      "panel": 1,
+      "end": 329.3666666666667
+    },
+    {
+      "start": 329.3666666666667,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s7-p3.jpg",
+      "turn": 45,
+      "scene": 7,
+      "panel": 3,
+      "end": 335.5
+    },
+    {
+      "start": 335.5,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s7-p2.jpg",
+      "turn": 46,
+      "scene": 7,
+      "panel": 2,
+      "end": 337.26666666666665
+    },
+    {
+      "start": 337.26666666666665,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s7-p4.jpg",
+      "turn": 47,
+      "scene": 7,
+      "panel": 4,
+      "end": 338.1333333333333
+    },
+    {
+      "start": 338.1333333333333,
+      "image": "/workspace/stickman-video-director/production/fridge-gemini-hd-v2/assets/s7-p5.jpg",
+      "turn": 47,
+      "scene": 7,
+      "panel": 5,
+      "end": 340.8
+    }
+  ]
+}

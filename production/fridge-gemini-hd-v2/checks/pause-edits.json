@@ -1,0 +1,37 @@
+[
+  {
+    "at_native_master_seconds": 12.660333333333334,
+    "added_seconds": 0.24,
+    "after_turn": 2,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.00026568930479697883
+  },
+  {
+    "at_native_master_seconds": 34.572,
+    "added_seconds": 0.24,
+    "after_turn": 5,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.0008674949640408158
+  },
+  {
+    "at_native_master_seconds": 167.19733333333335,
+    "added_seconds": 0.09,
+    "after_turn": 24,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.00012199081538710743
+  },
+  {
+    "at_native_master_seconds": 288.93920833333334,
+    "added_seconds": 0.19,
+    "after_turn": 39,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.00020052609033882618
+  },
+  {
+    "at_native_master_seconds": 290.8265,
+    "added_seconds": 0.11,
+    "after_turn": 40,
+    "reason": "Brief natural reaction/transition pause at verified low-energy gap",
+    "rms_at_cut": 0.0002194522530771792
+  }
+]

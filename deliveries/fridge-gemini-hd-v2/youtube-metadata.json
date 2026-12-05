@@ -1,0 +1,71 @@
+{
+  "title": "Your Fridge Is Cold. So Why Is Your Food Going Bad?",
+  "description": "The fridge feels cold. The strawberries disagree.\n\nMaya opens a midnight investigation into a refrigerator with an alibi. A\nthermometer, a crowded shelf and an old receipt keep changing the case.\nBut fixing the temperature is only part of the answer.\n\nA funny illustrated story about refrigerator temperature, air circulation,\nfood storage history, and why looking fine does not prove food is safe.\n\nCHAPTERS\n0:00 The cold witness\n0:17 The first honest witness\n1:02 The missing airspace\n1:55 The drawer with a past\n2:51 The innocent-looking container\n3:42 Before the refrigerator\n4:32 An actual result\n5:17 Case closed\n\nSource: FDA \u2014 Are You Storing Food Safely?\nhttps://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely\n\nFictional educational storytelling. Characters, temperature readings and service\noutcomes are illustrative, not a real product test or a diagnosis of your fridge.\nFollow your appliance instructions and the storage instructions for your food.\n\nAI-generated English narration: Google Gemini Flash TTS, Puck.\nOriginal illustrated story and original background music.\n\n#FoodScience #Explained #FoodStorage\n",
+  "language": "en-US",
+  "category_id": "27",
+  "category_name": "Education",
+  "made_for_kids": false,
+  "audience_note": "General educational audience; creator retains final upload settings.",
+  "duration_seconds": 340.8,
+  "resolution": "1920x1080",
+  "native_illustration_resolution": false,
+  "visual_format": "Still original illustrations with story-led cuts, not articulated body animation.",
+  "voice_provider": "Google Gemini Flash TTS",
+  "voice": "Puck",
+  "voice_speed": "Native default, no time-stretch; brief verified low-energy reaction pauses.",
+  "tags": [
+    "refrigerator",
+    "why food spoils in fridge",
+    "food storage",
+    "fridge temperature",
+    "food safety",
+    "refrigerator air circulation",
+    "illustrated science",
+    "funny explainer",
+    "mold in fridge",
+    "food spoilage"
+  ],
+  "chapters": [
+    {
+      "time_seconds": 0,
+      "time": "0:00",
+      "title": "The cold witness"
+    },
+    {
+      "time_seconds": 17,
+      "time": "0:17",
+      "title": "The first honest witness"
+    },
+    {
+      "time_seconds": 62,
+      "time": "1:02",
+      "title": "The missing airspace"
+    },
+    {
+      "time_seconds": 115,
+      "time": "1:55",
+      "title": "The drawer with a past"
+    },
+    {
+      "time_seconds": 171,
+      "time": "2:51",
+      "title": "The innocent-looking container"
+    },
+    {
+      "time_seconds": 222,
+      "time": "3:42",
+      "title": "Before the refrigerator"
+    },
+    {
+      "time_seconds": 272,
+      "time": "4:32",
+      "title": "An actual result"
+    },
+    {
+      "time_seconds": 317,
+      "time": "5:17",
+      "title": "Case closed"
+    }
+  ],
+  "status": "Draft upload metadata; no YouTube upload performed."
+}

@@ -1,0 +1,14 @@
+{
+  "runtime_seconds": 340.8,
+  "cuts": 60,
+  "cost_estimate_usd": 0.075483,
+  "files": {
+    "fridge-gemini-1080p-en.mp4": 22662744,
+    "fridge-gemini-1080p-vi.mp4": 22563238,
+    "fridge-gemini-upload-kit.zip": 21871665,
+    "source-project.zip": 38812574,
+    "thumbnail.jpg": 78584,
+    "captions-en.srt": 8965,
+    "captions-vi.srt": 10522
+  }
+}

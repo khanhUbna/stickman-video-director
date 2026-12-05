@@ -1,0 +1,7 @@
+# Rebuild assets are preserved in deliveries/fridge-gemini-hd-v2/source-project.zip.
+assets/
+audio/*.wav
+__pycache__/
+checks/*.progress
+checks/build.log
+checks/qa.log

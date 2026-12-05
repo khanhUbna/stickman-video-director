@@ -1,0 +1,7 @@
+{
+  "english_and_vietnamese_source": "EXACTLY_UNCHANGED",
+  "turns": 48,
+  "local_asr_token_similarity": 0.9900058788947678,
+  "targeted_repeat_review": "Second local base ASR on both suspicious phrases finds no extra refrigerator/instead; no paid revoice or speculative splice.",
+  "review_scope": "Source text preservation and automated recognition; not a human listening review."
+}

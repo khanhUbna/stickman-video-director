@@ -1,0 +1,14 @@
+{
+  "duration": 340.8,
+  "shots": 60,
+  "generated_panels": 48,
+  "unused_panels": [
+    "s2-p5 countertop thermometer",
+    "s3-p4 ambiguous old photograph"
+  ],
+  "paid_api_calls": 8,
+  "voice_provider": "Gemini Flash",
+  "voice": "Puck",
+  "speech_time_stretch": false,
+  "hook_end": 3.45
+}

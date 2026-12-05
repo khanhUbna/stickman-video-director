@@ -1,0 +1,148 @@
+[
+  {
+    "range": [
+      86.5,
+      92
+    ],
+    "segments": [
+      {
+        "text": " Maya consults the instructions for her refrigerator and makes room around its air openings.",
+        "words": [
+          {
+            "word": " Maya",
+            "start": 86.5,
+            "end": 87.74
+          },
+          {
+            "word": " consults",
+            "start": 87.74,
+            "end": 88.24
+          },
+          {
+            "word": " the",
+            "start": 88.24,
+            "end": 88.32
+          },
+          {
+            "word": " instructions",
+            "start": 88.32,
+            "end": 88.72
+          },
+          {
+            "word": " for",
+            "start": 88.72,
+            "end": 88.96
+          },
+          {
+            "word": " her",
+            "start": 88.96,
+            "end": 89.1
+          },
+          {
+            "word": " refrigerator",
+            "start": 89.1,
+            "end": 89.6
+          },
+          {
+            "word": " and",
+            "start": 89.6,
+            "end": 89.94
+          },
+          {
+            "word": " makes",
+            "start": 89.94,
+            "end": 90.1
+          },
+          {
+            "word": " room",
+            "start": 90.1,
+            "end": 90.38
+          },
+          {
+            "word": " around",
+            "start": 90.38,
+            "end": 90.72
+          },
+          {
+            "word": " its",
+            "start": 90.72,
+            "end": 90.96
+          },
+          {
+            "word": " air",
+            "start": 90.96,
+            "end": 91.1
+          },
+          {
+            "word": " openings.",
+            "start": 91.1,
+            "end": 91.44
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "range": [
+      297.6,
+      302
+    ],
+    "segments": [
+      {
+        "text": " Fresh groceries arrive instead.",
+        "words": [
+          {
+            "word": " Fresh",
+            "start": 297.6,
+            "end": 298.44
+          },
+          {
+            "word": " groceries",
+            "start": 298.44,
+            "end": 298.82000000000005
+          },
+          {
+            "word": " arrive",
+            "start": 298.82000000000005,
+            "end": 299.26000000000005
+          },
+          {
+            "word": " instead.",
+            "start": 299.26000000000005,
+            "end": 299.8
+          }
+        ]
+      },
+      {
+        "text": " Maya leaves room for air.",
+        "words": [
+          {
+            "word": " Maya",
+            "start": 300.38,
+            "end": 300.76000000000005
+          },
+          {
+            "word": " leaves",
+            "start": 300.76000000000005,
+            "end": 300.98
+          },
+          {
+            "word": " room",
+            "start": 300.98,
+            "end": 301.24
+          },
+          {
+            "word": " for",
+            "start": 301.24,
+            "end": 301.42
+          },
+          {
+            "word": " air.",
+            "start": 301.42,
+            "end": 301.76000000000005
+          }
+        ]
+      }
+    ]
+  }
+]

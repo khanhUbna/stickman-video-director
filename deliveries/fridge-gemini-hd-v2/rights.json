@@ -1,0 +1,13 @@
+{
+  "images": "Approved original still illustrations retained from fridge-midnight-full-v1; output upscaled to 1920\u00d71080.",
+  "voice_provider": "Google Gemini Flash TTS",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Puck",
+  "voice_roles": "One synthetic storyteller reads narrator, Maya and fridge dialogue.",
+  "music": "Original locally synthesized mystery/comedy plucks and tones.",
+  "paid_api_calls": 8,
+  "estimated_voice_usd": 0.075483,
+  "invoice_verified": false,
+  "other_paid_services": false,
+  "automatic_retries": false
+}
