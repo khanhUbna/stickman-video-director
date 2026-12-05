@@ -1,0 +1,191 @@
+[
+ {
+  "title": "Your Food Looks Fine. Can You Trust It?",
+  "chars": 39,
+  "score": 98,
+  "issues": [
+   [
+    "no-number",
+    "no figure - if there is a real number, name or date for this, use it"
+   ]
+  ],
+  "good": [
+   "39 characters, inside the 60-character desktop cut",
+   "open question in the title",
+   "thumbnail and title carry different words"
+  ]
+ },
+ {
+  "title": "Why Your Food Spoils Even in the Fridge",
+  "chars": 39,
+  "score": 94,
+  "issues": [
+   [
+    "no-number",
+    "no figure - if there is a real number, name or date for this, use it"
+   ]
+  ],
+  "good": [
+   "39 characters, inside the 60-character desktop cut",
+   "thumbnail and title carry different words"
+  ]
+ },
+ {
+  "title": "Why Cold Doesn't Always Mean Safe",
+  "chars": 33,
+  "score": 94,
+  "issues": [
+   [
+    "no-number",
+    "no figure - if there is a real number, name or date for this, use it"
+   ]
+  ],
+  "good": [
+   "33 characters, inside the 60-character desktop cut",
+   "thumbnail and title carry different words"
+  ]
+ },
+ {
+  "title": "Your Fridge Feels Cold. Is Your Food Safe?",
+  "chars": 42,
+  "score": 84,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"Your Fridge Feels Cold. Is Your Food...\" - check the subject survives"
+   ],
+   [
+    "no-number",
+    "no figure - if there is a real number, name or date for this, use it"
+   ]
+  ],
+  "good": [
+   "42 characters, inside the 60-character desktop cut",
+   "open question in the title",
+   "thumbnail and title carry different words"
+  ]
+ },
+ {
+  "title": "Your Fridge Feels Cold. So What's Going Wrong?",
+  "chars": 46,
+  "score": 84,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"Your Fridge Feels Cold. So What's Going...\" - check the subject survives"
+   ],
+   [
+    "no-number",
+    "no figure - if there is a real number, name or date for this, use it"
+   ]
+  ],
+  "good": [
+   "46 characters, inside the 60-character desktop cut",
+   "open question in the title",
+   "thumbnail and title carry different words"
+  ]
+ },
+ {
+  "title": "Cold Doesn't Always Mean Safe. Here's Why",
+  "chars": 41,
+  "score": 80,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"Cold Doesn't Always Mean Safe. Here's...\" - check the subject survives"
+   ],
+   [
+    "no-number",
+    "no figure - if there is a real number, name or date for this, use it"
+   ]
+  ],
+  "good": [
+   "41 characters, inside the 60-character desktop cut",
+   "thumbnail and title carry different words"
+  ]
+ },
+ {
+  "title": "The Food in Your Fridge Might Not Be Safe",
+  "chars": 41,
+  "score": 80,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"The Food in Your Fridge Might Not Be...\" - check the subject survives"
+   ],
+   [
+    "no-number",
+    "no figure - if there is a real number, name or date for this, use it"
+   ]
+  ],
+  "good": [
+   "41 characters, inside the 60-character desktop cut",
+   "thumbnail and title carry different words"
+  ]
+ },
+ {
+  "title": "Your Fridge Can't Tell You If Your Food Is Safe",
+  "chars": 47,
+  "score": 80,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"Your Fridge Can't Tell You If Your Food...\" - check the subject survives"
+   ],
+   [
+    "no-number",
+    "no figure - if there is a real number, name or date for this, use it"
+   ]
+  ],
+  "good": [
+   "47 characters, inside the 60-character desktop cut",
+   "thumbnail and title carry different words"
+  ]
+ },
+ {
+  "title": "Your Fridge Is Cold. So Why Is Your Food Going Bad?",
+  "chars": 51,
+  "score": 66,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"Your Fridge Is Cold. So Why Is Your...\" - check the subject survives"
+   ],
+   [
+    "no-number",
+    "no figure - if there is a real number, name or date for this, use it"
+   ],
+   [
+    "duplicate",
+    "thumbnail repeats the title on bad - the thumbnail should say what the title does not"
+   ]
+  ],
+  "good": [
+   "51 characters, inside the 60-character desktop cut",
+   "open question in the title"
+  ]
+ },
+ {
+  "title": "You Put It in the Fridge. Why Did It Go Bad?",
+  "chars": 44,
+  "score": 66,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"You Put It in the Fridge. Why Did It Go...\" - check the subject survives"
+   ],
+   [
+    "no-number",
+    "no figure - if there is a real number, name or date for this, use it"
+   ],
+   [
+    "duplicate",
+    "thumbnail repeats the title on bad - the thumbnail should say what the title does not"
+   ]
+  ],
+  "good": [
+   "44 characters, inside the 60-character desktop cut",
+   "open question in the title"
+  ]
+ }
+]
